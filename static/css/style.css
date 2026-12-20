@@ -61,3 +61,4 @@ a.news-item:hover strong{color:var(--blue)}
 .member .grade{background:#fdebe7;color:#b9442f}
 .group-title{border-left-color:var(--coral)}
 .cta .btn{background:var(--coral);color:#fff}.cta .btn:hover{background:#fff;color:var(--navy)}
+.qr-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px}.qr-row figure{margin:0;text-align:center}.qr-row img{width:140px;height:140px;border:1px solid var(--line);border-radius:12px;background:#fff}.qr-row figcaption{font-size:.85rem;font-weight:800;color:var(--navy)}
