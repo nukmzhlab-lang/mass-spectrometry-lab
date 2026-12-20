@@ -49,6 +49,16 @@ jobs:
         run: |
           BASE="${{ steps.pages.outputs.base_url }}"
           hugo --gc --minify ${BASE:+--baseURL "$BASE/"}
+      - name: Build preview (pull requests only)
+        if: github.event_name == 'pull_request'
+        run: hugo --minify --relativeURLs --uglyURLs --baseURL "https://preview.invalid/" -d preview
+      - name: Upload preview
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-preview
+          path: ./preview
+          retention-days: 14
       - name: Upload artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
