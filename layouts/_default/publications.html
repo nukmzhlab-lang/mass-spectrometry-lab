@@ -6,11 +6,11 @@
   <p class="muted">{{ i18n "pubs_auto_note" }} <a href="https://orcid.org/{{ .Site.Params.orcid }}">ORCID</a> · <a href="{{ .Site.Params.scholar }}">Google Scholar</a></p>
   <h2>{{ i18n "journal_articles" }} <small class="muted">({{ len $d.items }})</small></h2>
   {{- if $d.items }}
-  {{- $byYear := dict }}
-  {{- range $d.items }}{{ $y := string (.year | default "—") }}{{ $byYear = merge $byYear (dict $y ((index $byYear $y | default slice) | append .)) }}{{ end }}
-  {{- range $y := sort (keys $byYear) "value" "desc" }}
+  {{- $years := slice }}
+  {{- range $d.items }}{{ with .year }}{{ $years = $years | append . }}{{ end }}{{ end }}
+  {{- range $y := sort ($years | uniq) "value" "desc" }}
     <h3 class="year">{{ $y }}</h3>
-    <ol class="pubs">{{ range index $byYear $y }}{{ partial "pub-item.html" (dict "p" . "names" $ex.highlight_names) }}{{ end }}</ol>
+    <ol class="pubs">{{ range where $d.items "year" $y }}{{ partial "pub-item.html" (dict "p" . "names" $ex.highlight_names) }}{{ end }}</ol>
   {{- end }}
   {{- else }}<p>{{ i18n "pubs_empty" }}</p>{{ end }}
   <h2>{{ i18n "books" }}</h2>

@@ -1,5 +1,8 @@
 """Update data/publications.json from ORCID, enriched with Crossref metadata.
 
+Papers listed in data/publications_manual.json that are not on ORCID are
+kept, so an incomplete ORCID record never shrinks the list.
+
 Run by GitHub Actions before each build and once a week.
 If ORCID cannot be reached, the existing data/publications.json is kept,
 so the site still builds.
@@ -16,6 +19,7 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "publications.json"
+MANUAL = ROOT / "data" / "publications_manual.json"
 CONFIG = ROOT / "hugo.toml"
 EXTRA = ROOT / "data" / "publications_extra.yaml"
 UA = "nuk-ms-lab-website/1.0 (publication list updater)"
@@ -73,12 +77,52 @@ def crossref(doi):
     }
 
 
+def norm(text):
+    return re.sub(r"[^a-z0-9]", "", (text or "").lower())
+
+
+def merge_manual(items):
+    """Add manual entries that do not match any ORCID item."""
+    manual = json.loads(MANUAL.read_text(encoding="utf-8")).get("items", [])
+    keys = []
+    for it in items:
+        keys.append((norm(it.get("title"))[:60], norm(str(it.get("pages", ""))), it.get("year")))
+    extra = []
+    for m in manual:
+        c = norm(m.get("citation"))
+        hit = False
+        for title, pages, year in keys:
+            if title and len(title) > 20 and title in c:
+                hit = True
+            elif pages and len(pages) >= 5 and pages in c and year == m.get("year"):
+                hit = True
+            if hit:
+                break
+        if not hit:
+            extra.append(m)
+    return items + extra
+
+
+def write(items, source):
+    items.sort(key=lambda x: (x.get("year") or 0), reverse=True)
+    OUT.write_text(
+        json.dumps(
+            {"source": source, "updated": time.strftime("%Y-%m-%d"), "items": items},
+            ensure_ascii=False,
+            indent=1,
+        ),
+        encoding="utf-8",
+    )
+    print(f"wrote {len(items)} works to {OUT}")
+
+
 def main():
     oid = orcid_id()
     try:
         works = get_json(f"https://pub.orcid.org/v3.0/{oid}/works")
     except Exception as e:  # noqa: BLE001
-        print(f"ORCID not reachable ({e}); keeping existing {OUT.name}")
+        print(f"ORCID not reachable ({e}); using the manual list only")
+        write(merge_manual([]), "manual")
         return
     skip = excluded_dois()
     items, seen = [], set()
@@ -107,20 +151,10 @@ def main():
             item.update({k: v for k, v in crossref(doi).items() if v})
             time.sleep(0.2)
         items.append(item)
-    if not items:
-        print("ORCID returned no works; keeping existing file")
-        return
-    items.sort(key=lambda x: (x["year"] or 0), reverse=True)
-    OUT.write_text(
-        json.dumps(
-            {"source": f"ORCID {oid}", "updated": time.strftime("%Y-%m-%d"), "items": items},
-            ensure_ascii=False,
-            indent=1,
-        ),
-        encoding="utf-8",
-    )
-    print(f"wrote {len(items)} works to {OUT}")
-
+    orcid_count = len(items)
+    items = merge_manual(items)
+    print(f"ORCID works: {orcid_count}; added from manual list: {len(items) - orcid_count}")
+    write(items, f"ORCID {oid} + manual list")
 
 if __name__ == "__main__":
     main()

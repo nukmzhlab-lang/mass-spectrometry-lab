@@ -20,6 +20,7 @@ data/                      中英共用的結構化資料
   instruments.yaml         儀器與技術
   resources.yaml           教學與科普
   publications.json        期刊論文（自動產生，請勿手改）
+  publications_manual.json ORCID 上沒有的論文從這裡補上（系網清單）
   publications_extra.yaml  代表論文、專書、專利、獲獎
 static/images/             所有圖片
 layouts/                   版面模板（一般維護不需要動）

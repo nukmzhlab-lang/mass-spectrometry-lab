@@ -36,6 +36,7 @@
 - 若要手動立即更新：到 Actions → Build and deploy site → Run workflow。
 - 代表論文、專書、專利、獲獎在 `data/publications_extra.yaml`，可在 GitHub 網頁上直接編輯（點檔案 → 鉛筆圖示）。
 - 新論文沒出現？請老師確認 ORCID 已收錄該論文。
+- ORCID 上沒有的舊論文會從 `data/publications_manual.json` 補上，所以清單不會因 ORCID 不完整而變少。
 
 ## 四、修改頁面文字
 
