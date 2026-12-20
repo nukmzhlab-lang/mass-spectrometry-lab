@@ -8,7 +8,6 @@ description: From ion sources and sampling devices to integrated analytical plat
 - **Rapid analytical method development**: fast MS methods with minimal sample preparation for food safety, the environment (for example PFAS in water), toxicology and drugs, and biomedical samples.
 - **Custom ion sources and sampling devices**: design, machining and testing of dedicated ion sources, sampling probes and sample introduction interfaces for your samples and settings.
 - **Integrated and automated analytical platforms**: combining sampling, sample preparation, fast separation and MS detection into one system with automated workflows.
-- **Data analysis and AI-assisted interpretation**: automated interpretation and classification models for MS data, shortening the path from data to decisions.
 - **Consulting and training**: MS and chromatography consulting, instrument selection, and in-house training courses.
 
 ## Why work with us
