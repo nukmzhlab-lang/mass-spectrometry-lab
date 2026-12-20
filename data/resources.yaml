@@ -20,6 +20,7 @@
   desc_zh: 用動畫與影片把看不見的分子世界與分析化學說清楚的教育平台。
   desc_en: An education platform that uses animation and video to make molecules and analytical chemistry visible.
   url: https://minzong38-coder.github.io/seeing-molecules/
+  logo: images/partners/seeing-molecules.png
 - group: simulator
   title_zh: ESI 電噴灑游離模擬器
   title_en: ESI (electrospray ionization) simulator
