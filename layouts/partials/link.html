@@ -1,0 +1,4 @@
+{{- /* 站內頁面網址（自動對應目前語言）。用法：partial "link.html" "about" */ -}}
+{{- $u := relLangURL (printf "%s/" .) -}}
+{{- with site.GetPage (printf "/%s" .) }}{{ $u = .RelPermalink }}{{ end -}}
+{{- return $u -}}

@@ -1,14 +1,14 @@
 {{- $p := . -}}
 {{- $nav := slice
-  (dict "k" "nav_about" "u" "about/")
-  (dict "k" "nav_research" "u" "research/")
-  (dict "k" "nav_members" "u" "members/")
-  (dict "k" "nav_publications" "u" "publications/")
-  (dict "k" "nav_instruments" "u" "instruments/")
-  (dict "k" "nav_teaching" "u" "teaching/")
-  (dict "k" "nav_news" "u" "news/")
-  (dict "k" "nav_join" "u" "join/")
-  (dict "k" "nav_contact" "u" "contact/") -}}
+  (dict "k" "nav_about" "u" "about")
+  (dict "k" "nav_research" "u" "research")
+  (dict "k" "nav_members" "u" "members")
+  (dict "k" "nav_publications" "u" "publications")
+  (dict "k" "nav_instruments" "u" "instruments")
+  (dict "k" "nav_teaching" "u" "teaching")
+  (dict "k" "nav_news" "u" "news")
+  (dict "k" "nav_join" "u" "join")
+  (dict "k" "nav_contact" "u" "contact") -}}
 <a class="skip" href="#main">{{ i18n "skip" }}</a>
 <header class="topbar">
   <nav class="container" aria-label="Main">
@@ -16,7 +16,7 @@
     <button class="menu" type="button" aria-label="{{ i18n "menu_open" }}" data-open="{{ i18n "menu_open" }}" data-close="{{ i18n "menu_close" }}" aria-expanded="false" aria-controls="site-nav">☰</button>
     <div class="navlinks" id="site-nav">
       {{- range $nav }}
-      {{- $url := .u | relLangURL }}
+      {{- $url := partial "link.html" .u }}
       {{- $active := hasPrefix $p.RelPermalink $url }}
       <a href="{{ $url }}"{{ if $active }} class="active" aria-current="page"{{ end }}>{{ i18n .k }}</a>
       {{- end }}

@@ -3,6 +3,6 @@
 <section><div class="container content narrow">
   {{ with .Params.image }}<img class="rounded" src="{{ . | relURL }}" alt="">{{ end }}
   {{ .Content }}
-  <p><a class="more" href="{{ "news/" | relLangURL }}">← {{ i18n "all_news" }}</a></p>
+  <p><a class="more" href="{{ partial "link.html" "news" }}">← {{ i18n "all_news" }}</a></p>
 </div></section>
 {{ end }}

@@ -21,4 +21,4 @@ Centered on the sample-to-answer concept, we integrate smart sampling, green sam
 - **Mid term (design and development):** smart sampling and fast separation modules.
 - **Long term (independent integration):** ion transfer and integrated MS systems.
 
-[Meet the PI →](../pi/)
+[Meet the PI →]({{< relref "pi" >}})

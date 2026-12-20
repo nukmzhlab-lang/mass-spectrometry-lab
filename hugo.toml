@@ -3,6 +3,7 @@ baseURL = "https://nukmzhlab-lang.github.io/mass-spectrometry-lab/"
 defaultContentLanguage = "zh-tw"
 defaultContentLanguageInSubdir = false
 enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
 timeZone = "Asia/Taipei"
 
 [params]
