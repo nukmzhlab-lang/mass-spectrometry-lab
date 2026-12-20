@@ -5,6 +5,7 @@
       {{- range where (where .Site.RegularPages "Section" "research") "Kind" "page" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a><br>{{ end }}</div>
     <div><strong>{{ i18n "nav_contact" }}</strong><br>
       <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a><br>
+      <a href="{{ partial "link.html" "collaboration" }}">{{ i18n "nav_collab" }}</a><br>
       <a href="https://orcid.org/{{ .Site.Params.orcid }}">ORCID</a> · <a href="{{ .Site.Params.scholar }}">Google Scholar</a></div>
   </div>
   <div class="container copyright">© {{ now.Year }} {{ .Site.Title }}</div>

@@ -44,3 +44,4 @@ join_cta: Join us
 grade_master: "M{{ .Count }}"
 grade_undergrad: "Year {{ .Count }}"
 simulators_note: The Seeing Molecules site hosts more than 180 interactive tools across analytical chemistry, including spectroscopy, chromatography, electrochemistry, titration and data analysis. Only the mass spectrometry ionization simulators are listed here; explore the rest on the <a href="https://minzong38-coder.github.io/seeing-molecules/">Seeing Molecules site</a>.
+nav_collab: Collaboration

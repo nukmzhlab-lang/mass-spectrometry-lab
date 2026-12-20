@@ -50,6 +50,6 @@
 
 <section class="cta"><div class="container cta-inner">
   <div><h2>{{ .Params.cta_title }}</h2><p>{{ .Params.cta_text }}</p></div>
-  <a class="btn" href="{{ partial "link.html" "join" }}">{{ i18n "join_cta" }} →</a>
+  <div class="actions"><a class="btn" href="{{ partial "link.html" "join" }}">{{ i18n "join_cta" }} →</a><a class="btn alt" href="{{ partial "link.html" "collaboration" }}">{{ i18n "nav_collab" }} →</a></div>
 </div></section>
 {{ end }}
