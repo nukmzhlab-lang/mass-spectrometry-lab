@@ -4,6 +4,7 @@
   <div class="contact-box">
     <h2>{{ .Site.Title }}</h2>
     <p><strong>{{ i18n "contact_email" }}：</strong><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
+    {{- with .Site.Params.phone }}<p><strong>{{ i18n "contact_phone" }}：</strong><a href="tel:{{ . }}">{{ i18n "contact_phone_display" }}</a>{{ with $.Site.Params.phoneExt }}{{ i18n "contact_phone_ext" . }}{{ end }}</p>{{ end }}
     <p><strong>{{ i18n "contact_office" }}：</strong>{{ .Params.office }}</p>
     <p><strong>{{ i18n "contact_lab" }}：</strong>{{ .Params.lab }}</p>
     <p><strong>{{ i18n "contact_address" }}：</strong>{{ .Site.Params.address }}</p>
