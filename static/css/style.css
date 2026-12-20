@@ -49,3 +49,15 @@ a.news-item:hover strong{color:var(--blue)}
 @media(max-width:900px){.hero-inner,.topic-row,.pi-card{grid-template-columns:1fr}.hero-figure{max-width:420px}.gallery{grid-template-columns:1fr 1fr}.gallery figure.group{grid-column:span 2}}
 @media(max-width:560px){.gallery{grid-template-columns:1fr}.gallery figure.group{grid-column:auto}.pi-card{padding:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+/* ===== 珊瑚紅點綴（呼應 logo；色碼待 logo 檔案到後以 logo 實際色碼取代） ===== */
+:root{--coral:#ef6a54}
+.num{color:var(--coral)}
+.kicker:before{background:var(--coral)}
+.navlinks a:hover,.navlinks a.active{border-color:var(--coral)}
+.btn{transition:background .2s,color .2s}
+.btn:hover{background:var(--coral);color:#fff}
+.btn.alt:hover{border-color:var(--coral)}
+.member .grade{background:#fdebe7;color:#b9442f}
+.group-title{border-left-color:var(--coral)}
+.cta .btn{background:var(--coral);color:#fff}.cta .btn:hover{background:#fff;color:var(--navy)}
