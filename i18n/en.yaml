@@ -43,3 +43,4 @@ pi_title: Principal Investigator
 join_cta: Join us
 grade_master: "M{{ .Count }}"
 grade_undergrad: "Year {{ .Count }}"
+contact_dept: Department

@@ -3,6 +3,7 @@
 <section><div class="container contact-grid">
   <div class="contact-box">
     <h2>{{ .Site.Title }}</h2>
+    <p><strong>{{ i18n "contact_dept" }}：</strong>{{ .Site.Params.department }}</p>
     <p><strong>{{ i18n "contact_email" }}：</strong><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
     <p><strong>{{ i18n "contact_office" }}：</strong>{{ .Params.office }}</p>
     <p><strong>{{ i18n "contact_lab" }}：</strong>{{ .Params.lab }}</p>
