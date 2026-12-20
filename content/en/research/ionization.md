@@ -13,3 +13,5 @@ The ionization source is where every mass spectrometric analysis begins, and it 
 For ion transfer, we develop ion funnels and ion optics that improve transmission from atmospheric pressure into vacuum and further increase sensitivity.
 
 **Keywords:** ESI / APCI / APPI, thermal desorption electrospray ionization (TD-ESI), electrospray laser desorption ionization (ELDI), ion funnel
+
+{{< video "video/logo-taylorcone.mp4" "video/logo-taylorcone.jpg" "The Taylor cone: where electrospray ionization begins, and the lab’s secondary mark" >}}

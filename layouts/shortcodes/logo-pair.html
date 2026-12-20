@@ -1,0 +1,3 @@
+{{- /* 主標誌與輔助標誌並列 */ -}}
+{{- $en := eq .Page.Language.Lang "en" -}}
+<div class="logo-pair"><img src="{{ "images/logo/icon_color.svg" | relURL }}" alt="{{ cond $en "Peak M logo" "峰形 M 標誌" }}"><img src="{{ "images/logo/taylor_icon_color.svg" | relURL }}" alt="{{ cond $en "Taylor cone logo" "泰勒錐標誌" }}"></div>

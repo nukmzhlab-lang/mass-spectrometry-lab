@@ -13,3 +13,5 @@ gallery: ["images/research/ion-source-device.jpg", "images/research/ion-funnel.j
 在離子傳輸方面，我們發展離子漏斗（ion funnel）與離子光學設計，提升離子從大氣壓進入真空的傳輸效率，進一步提高偵測靈敏度。
 
 **關鍵字**：ESI／APCI／APPI、熱脫附電噴灑游離（TD-ESI）、電噴灑雷射脫附游離（ELDI）、離子漏斗
+
+{{< video "video/logo-taylorcone.mp4" "video/logo-taylorcone.jpg" "泰勒錐：電噴灑游離的起點，也是本實驗室的輔助標誌" >}}

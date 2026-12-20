@@ -1,0 +1,2 @@
+{{- /* 用法：{{< video "video/logo-peakm.mp4" "video/logo-peakm.jpg" "說明文字" >}}；靜音自動循環播放，按控制列可開聲音 */ -}}
+<figure class="figure video"><video src="{{ .Get 0 | relURL }}" poster="{{ .Get 1 | relURL }}" autoplay muted loop playsinline controls preload="metadata"></video>{{ with .Get 2 }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>

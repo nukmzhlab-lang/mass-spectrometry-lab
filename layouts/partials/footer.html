@@ -1,6 +1,6 @@
 <footer>
   <div class="container footer-grid">
-    <div><div class="footer-title"><strong>{{ .Site.Title }}</strong></div>{{ .Site.Params.department }}<br>{{ .Site.Params.address }}</div>
+    <div><img class="footer-logo" src="{{ "images/logo/horizontal_reversed_white.svg" | relURL }}" alt="{{ .Site.Title }}" width="288" height="100"><div class="footer-title"><strong>{{ .Site.Title }}</strong></div>{{ .Site.Params.department }}<br>{{ .Site.Params.address }}</div>
     <div><strong>{{ i18n "nav_research" }}</strong><br>
       {{- range where (where .Site.RegularPages "Section" "research") "Kind" "page" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a><br>{{ end }}</div>
     <div><strong>{{ i18n "nav_contact" }}</strong><br>
