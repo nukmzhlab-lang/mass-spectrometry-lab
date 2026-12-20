@@ -6,7 +6,7 @@ description: We welcome students passionate about analytical chemistry, instrume
 ## Why join us
 
 - **Understand instruments, not just use them**: we design, machine and assemble our own ion sources and sampling devices, and the PI holds 13 patents. You will see what happens inside a mass spectrometer.
-- **Industry-relevant training**: the PI previously served as R&D director and technical deputy manager at testing and biomedical companies of the Foxconn group. Our projects start from real analytical needs, and the training resembles industrial R&D.
+- **Industry-relevant training**: the PI previously served as an industrial R&D manager. Our projects start from real analytical needs, and the training resembles industrial R&D.
 - **A new lab where you matter**: the lab was founded recently, so every member takes part in building instruments and methods from the ground up.
 
 ## Who we are looking for
