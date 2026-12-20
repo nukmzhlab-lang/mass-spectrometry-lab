@@ -17,19 +17,14 @@ description: We welcome students passionate about analytical chemistry, instrume
 
 You do not need prior experience with mass spectrometers. Curiosity and enthusiasm matter most.
 
-## Current projects you can join
+## What you will learn
 
-- **Ion source design**: electrospray, thermal desorption, laser desorption and plasma-assisted ionization.
-- **Smart sampling and sample preparation**: sampling probes and coated SPME needles, for example rapid detection of PFAS in water.
-- **Fast separation and integrated instruments**: combining sampling, thermal desorption, short-column separation and MS into one system.
-- **AI and automation**: automated interpretation of MS data and workflow automation.
-- **Real-time reaction monitoring**: following organic and photocatalytic reactions by MS as they happen.
+- Design, fabrication and integration of ionization sources and analytical systems
+- Chromatography–MS method development and data interpretation
+- Interdisciplinary collaboration and publishing research
+- Experience with industry collaboration and practical applications
 
-## Skills you will take with you
-
-- Hands-on operation, tuning and troubleshooting of MS and chromatography instruments
-- Instrument development from drawings and machining to assembly and testing
-- Experimental design, data analysis, scientific writing and presentation
+Every member has their own research project, tailored to their interests, strengths and the skills they want to build.
 
 These skills lead to careers in testing and certification labs, semiconductor and materials analysis, biomedical and pharmaceutical companies, analytical instrument companies and research institutes.
 
