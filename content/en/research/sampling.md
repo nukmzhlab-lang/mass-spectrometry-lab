@@ -4,8 +4,7 @@ short: "Sampling"
 kicker: "Sampling & Sample Preparation"
 description: "Integrated sampling, preconcentration and rapid introduction for solid, liquid, gaseous and aerosol samples."
 weight: 2
-image: "images/research/sampling-probes.jpg"
-gallery: ["images/research/microbeads-sem.jpg"]
+image: "images/illustrations/sampling.svg"
 ---
 
 Real samples often come with complex matrices and very low analyte levels. We develop sampling probes that work directly with solid, liquid, gaseous and aerosol samples, and combine them with green preparation techniques such as solid-phase extraction (SPE), solid-phase microextraction (SPME) and stir bar sorptive extraction (SBSE), so that preconcentration and clean-up happen during sampling.

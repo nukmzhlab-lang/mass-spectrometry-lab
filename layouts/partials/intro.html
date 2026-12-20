@@ -9,10 +9,9 @@
 (function () {
   var KEY = 'msLabIntroSeen';
   var box = document.getElementById('intro');
-  try {
-    if (localStorage.getItem(KEY) || matchMedia('(prefers-reduced-motion: reduce)').matches) { box.remove(); return; }
-    localStorage.setItem(KEY, '1');
-  } catch (e) { box.remove(); return; }
+  var seen = false;
+  try { seen = !!localStorage.getItem(KEY); localStorage.setItem(KEY, '1'); } catch (e) {}
+  if (seen || matchMedia('(prefers-reduced-motion: reduce)').matches) { box.remove(); return; }
   var v = box.querySelector('video'), done = false;
   document.documentElement.classList.add('intro-on');
   box.hidden = false;

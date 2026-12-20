@@ -4,7 +4,7 @@ short: "場域應用"
 kicker: "Real-world Applications"
 description: "將質譜平台應用於食品安全、毒藥物、生醫、刑事鑑識、材料與環境監測。"
 weight: 5
-image: "images/research/esi-spray-plume.jpg"
+image: "images/illustrations/applications.svg"
 ---
 
 我們的目標是讓質譜技術走出實驗室。研究平台已應用於：

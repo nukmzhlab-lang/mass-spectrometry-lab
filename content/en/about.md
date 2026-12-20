@@ -11,7 +11,7 @@ We emphasize addressing real-world needs through analytical technologies. Our pl
 
 ## The AIMS research blueprint
 
-{{< img "images/research/aims-blueprint.jpg" "AIMS research blueprint" >}}
+{{< img "images/illustrations/aims-blueprint-en.svg" "AIMS research blueprint" >}}
 
 Centered on the sample-to-answer concept, we integrate smart sampling, green sample preparation, fast separation, multimode ionization, efficient ion transfer, mass spectrometric detection and AI-assisted data interpretation.
 

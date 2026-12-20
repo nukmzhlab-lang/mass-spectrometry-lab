@@ -11,7 +11,7 @@
         <a class="btn alt" href="{{ partial "link.html" "join" }}">{{ i18n "join_cta" }}</a>
       </div>
     </div>
-    <figure class="hero-figure"><img src="{{ .Site.Params.heroImage | relURL }}" alt="{{ .Params.hero_alt }}" width="794" height="680"></figure>
+    <figure class="hero-figure"><img src="{{ .Site.Params.heroImage | relURL }}" alt="{{ .Params.hero_alt }}" width="1200" height="1030"></figure>
   </div>
 </section>
 <div class="stats"><div class="container stat-grid">
@@ -31,7 +31,7 @@
 </div></section>
 
 <section class="soft"><div class="container split">
-  <div class="aims-figure"><img src="{{ "images/research/aims-blueprint.jpg" | relURL }}" alt="AIMS research blueprint" loading="lazy"></div>
+  <div class="aims-figure"><img src="{{ printf "images/illustrations/aims-blueprint-%s.svg" (cond (eq $lang "en") "en" "zh") | relURL }}" alt="AIMS research blueprint" loading="lazy"></div>
   <div><div class="eyebrow">Sample-to-Answer</div><h2>{{ .Params.about_title }}</h2>{{ .Content }}
   <a class="more" href="{{ partial "link.html" "about" }}">{{ i18n "more" }} →</a></div>
 </div></section>

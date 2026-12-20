@@ -4,7 +4,7 @@ short: "Applications"
 kicker: "Real-world Applications"
 description: "Applying our MS platforms to food safety, toxicology, biomedicine, forensics, materials and environmental monitoring."
 weight: 5
-image: "images/research/esi-spray-plume.jpg"
+image: "images/illustrations/applications.svg"
 ---
 
 Our goal is to take mass spectrometry out of the laboratory. Our platforms have been applied to:

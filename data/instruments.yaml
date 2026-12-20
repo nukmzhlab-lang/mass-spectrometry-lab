@@ -2,25 +2,25 @@
 - name_zh: 自製大氣壓游離源
   name_en: Home-built ambient ionization source
   category: homemade
-  image: images/research/ion-source-device.jpg
+  image: images/illustrations/inst-ion-source.svg
   desc_zh: 實驗室自行設計、加工與組裝的游離源模組，可依樣品型態切換游離模式。
   desc_en: Ionization source module designed, machined and assembled in house, with switchable ionization modes for different sample types.
 - name_zh: 熱脫附與快速分離整合系統
   name_en: Integrated thermal desorption and fast separation system
   category: homemade
-  image: images/research/td-system.jpg
+  image: images/illustrations/inst-td-system.svg
   desc_zh: 整合取樣探針、熱脫附單元與短管柱快速分離，直接連接質譜進樣。
   desc_en: Combines a sampling probe, a thermal desorption unit and a short column for fast separation, coupled directly to the mass spectrometer.
 - name_zh: 離子漏斗離子傳輸模組
   name_en: Ion funnel ion transfer module
   category: homemade
-  image: images/research/ion-funnel.jpg
+  image: images/illustrations/inst-ion-funnel.svg
   desc_zh: 提升大氣壓到真空介面的離子傳輸效率，用於提高靈敏度。
   desc_en: Improves ion transmission from atmospheric pressure into vacuum to increase sensitivity.
 - name_zh: 取樣探針
   name_en: Sampling probes
   category: homemade
-  image: images/research/sampling-probes.jpg
+  image: images/illustrations/inst-probes.svg
   desc_zh: 可用於固體、液體與氣體樣品的直接取樣與快速進樣。
   desc_en: Probes for direct sampling and rapid introduction of solid, liquid and gaseous samples.
 # 商用儀器請依下列格式補上（型號、照片、用途）：
