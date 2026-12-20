@@ -1,0 +1,127 @@
+# Pages CMS 後台設定（https://app.pagescms.org 用 GitHub 帳號登入即可編輯）
+media:
+  input: static/images
+  output: images
+
+content:
+  - name: members
+    label: 成員
+    type: file
+    path: data/members.yaml
+    list: true
+    fields:
+      - { name: name_zh, label: 中文姓名, type: string, required: true }
+      - { name: name_en, label: 英文姓名, type: string }
+      - name: role
+        label: 身分
+        type: select
+        required: true
+        options:
+          values:
+            - { value: master, label: 碩士班 }
+            - { value: undergrad, label: 專題生 }
+            - { value: assistant, label: 研究助理 }
+      - { name: enroll_year, label: 入學學年（西元，例如 2026）, type: number, required: true }
+      - { name: photo, label: 照片（直式 3:4）, type: image }
+      - { name: direction_zh, label: 實驗方向（中文一行）, type: string }
+      - { name: direction_en, label: 實驗方向（英文一行）, type: string }
+      - name: topics
+        label: 研究主題標籤
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: ionization, label: 游離與離子傳輸 }
+            - { value: sampling, label: 取樣與前處理 }
+            - { value: separation, label: 快速分離 }
+            - { value: ai-automation, label: AI 與自動化 }
+            - { value: applications, label: 場域應用 }
+      - { name: graduated, label: 畢業年（填了就移到校友區）, type: number }
+      - { name: destination_zh, label: 畢業去向（中文）, type: string }
+      - { name: destination_en, label: 畢業去向（英文）, type: string }
+
+  - name: gallery
+    label: 團體照與活動照
+    type: file
+    path: data/gallery.yaml
+    list: true
+    fields:
+      - { name: image, label: 照片, type: image, required: true }
+      - name: kind
+        label: 類型
+        type: select
+        options:
+          values:
+            - { value: group, label: 團體照 }
+            - { value: activity, label: 活動照 }
+      - { name: date, label: 日期, type: date }
+      - { name: caption_zh, label: 說明（中文）, type: string }
+      - { name: caption_en, label: 說明（英文）, type: string }
+
+  - name: news_zh
+    label: 最新消息（中文）
+    type: collection
+    path: content/zh/news
+    view:
+      fields: [title, date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: 標題, type: string, required: true }
+      - { name: date, label: 日期, type: date, required: true }
+      - { name: description, label: 一句話摘要, type: string }
+      - { name: image, label: 圖片, type: image }
+      - { name: body, label: 內文, type: rich-text }
+
+  - name: news_en
+    label: 最新消息（英文）
+    type: collection
+    path: content/en/news
+    view:
+      fields: [title, date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: description, label: Summary, type: string }
+      - { name: image, label: Image, type: image }
+      - { name: body, label: Body, type: rich-text }
+
+  - name: instruments
+    label: 儀器與技術
+    type: file
+    path: data/instruments.yaml
+    list: true
+    fields:
+      - { name: name_zh, label: 名稱（中文）, type: string, required: true }
+      - { name: name_en, label: 名稱（英文）, type: string }
+      - name: category
+        label: 類別
+        type: select
+        options:
+          values:
+            - { value: homemade, label: 自製／自組 }
+            - { value: commercial, label: 商用儀器 }
+      - { name: model, label: 型號, type: string }
+      - { name: image, label: 照片, type: image }
+      - { name: desc_zh, label: 說明（中文）, type: text }
+      - { name: desc_en, label: 說明（英文）, type: text }
+
+  - name: resources
+    label: 教學與科普
+    type: file
+    path: data/resources.yaml
+    list: true
+    fields:
+      - name: group
+        label: 分組
+        type: select
+        options:
+          values:
+            - { value: course, label: 課程 }
+            - { value: outreach, label: 看見分子 }
+            - { value: simulator, label: 模擬器 }
+      - { name: title_zh, label: 名稱（中文）, type: string, required: true }
+      - { name: title_en, label: 名稱（英文）, type: string }
+      - { name: desc_zh, label: 說明（中文）, type: text }
+      - { name: desc_en, label: 說明（英文）, type: text }
+      - { name: url, label: 連結, type: string }

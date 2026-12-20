@@ -1,0 +1,34 @@
+# 教學與科普資源。group：course（課程）、outreach（看見分子）、simulator（模擬器）
+- group: course
+  title_zh: 分析化學
+  title_en: Analytical Chemistry
+  desc_zh: 化學分析的原理、方法與數據處理。
+  desc_en: Principles, methods and data treatment in chemical analysis.
+- group: course
+  title_zh: 儀器分析
+  title_en: Instrumental Analysis
+  desc_zh: 光譜、層析與質譜等現代分析儀器的原理與應用。
+  desc_en: Principles and applications of spectroscopic, chromatographic and mass spectrometric instruments.
+- group: course
+  title_zh: 質譜學
+  title_en: Mass Spectrometry
+  desc_zh: 游離方法、質量分析器、偵測與圖譜解析。
+  desc_en: Ionization methods, mass analyzers, detection and spectral interpretation.
+- group: outreach
+  title_zh: 看見分子 Seeing Molecules
+  title_en: Seeing Molecules
+  desc_zh: 用動畫與影片把看不見的分子世界與分析化學說清楚的教育平台。
+  desc_en: An education platform that uses animation and video to make molecules and analytical chemistry visible.
+  url: https://minzong38-coder.github.io/seeing-molecules/
+- group: simulator
+  title_zh: ESI 電噴灑游離模擬器
+  title_en: ESI (electrospray ionization) simulator
+  desc_zh: 以互動方式理解電噴灑游離（ESI）的過程。
+  desc_en: An interactive way to understand how electrospray ionization works.
+  url: https://minzong38-coder.github.io/seeing-molecules/
+- group: simulator
+  title_zh: APCI 大氣壓化學游離模擬器
+  title_en: APCI (atmospheric pressure chemical ionization) simulator
+  desc_zh: 以互動方式理解大氣壓化學游離（APCI）的過程。
+  desc_en: An interactive way to understand how atmospheric pressure chemical ionization works.
+  url: https://minzong38-coder.github.io/seeing-molecules/

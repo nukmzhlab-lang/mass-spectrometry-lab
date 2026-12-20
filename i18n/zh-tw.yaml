@@ -1,0 +1,45 @@
+nav_home: 首頁
+nav_about: 關於我們
+nav_pi: 主持人
+nav_research: 研究主題
+nav_members: 成員
+nav_publications: 論文與成果
+nav_instruments: 儀器與技術
+nav_teaching: 教學與科普
+nav_news: 最新消息
+nav_join: 加入我們
+nav_contact: 聯絡我們
+skip: 跳到主要內容
+menu_open: 開啟選單
+menu_close: 關閉選單
+lang_switch: English
+not_translated: 此頁尚無中文版本。
+more: 了解更多
+all_news: 所有消息
+featured_pubs: 代表論文
+latest_news: 最新消息
+research_focus: 研究主題
+masters: 碩士班
+undergrads: 專題生
+assistants: 研究助理
+alumni: 校友
+gallery: 團隊與活動
+members_empty: 成員資料整理中，敬請期待。
+graduated: 畢業
+journal_articles: 期刊論文
+patents: 專利
+books: 專書與專刊
+awards: 獲獎
+pubs_auto_note: 期刊論文由 ORCID 自動更新。
+pubs_empty: 論文清單建置中，請先參考 ORCID 或 Google Scholar。
+courses: 課程
+outreach: 看見分子 Seeing Molecules
+simulators: 互動模擬器
+contact_email: Email
+contact_office: 研究室
+contact_lab: 實驗室
+contact_address: 地址
+pi_title: 主持人
+join_cta: 加入我們
+grade_master: 碩{{ .Count }}
+grade_undergrad: 大{{ .Count }}

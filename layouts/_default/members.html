@@ -1,0 +1,43 @@
+{{ define "main" }}
+{{- $lang := .Site.Language.Lang -}}
+{{- $all := .Site.Data.members | default slice -}}
+{{- $current := where $all "graduated" "==" nil -}}
+{{ partial "page-hero.html" . }}
+<section><div class="container">
+  {{- with .Site.GetPage "/pi" }}
+  <a class="pi-card" href="{{ .RelPermalink }}">
+    <img src="{{ (.Params.photo | default "images/members/placeholder.svg") | relURL }}" alt="{{ .Title }}">
+    <div><div class="eyebrow">{{ i18n "pi_title" }}</div><h2>{{ .Params.name }}</h2><p>{{ .Params.position }}</p><p class="muted">{{ .Description }}</p><span class="more">{{ i18n "more" }} →</span></div>
+  </a>
+  {{- end }}
+
+  {{- range $grp := slice (dict "role" "master" "k" "masters") (dict "role" "undergrad" "k" "undergrads") (dict "role" "assistant" "k" "assistants") }}
+    {{- $people := sort (where $current "role" $grp.role) "enroll_year" "asc" }}
+    {{- if $people }}
+    <h2 class="group-title">{{ i18n $grp.k }}</h2>
+    <div class="member-grid">
+      {{- range $people }}{{ partial "member-card.html" (dict "m" . "lang" $lang) }}{{ end }}
+    </div>
+    {{- end }}
+  {{- end }}
+  {{- if not $current }}<p class="muted empty">{{ i18n "members_empty" }}</p>{{ end }}
+
+  {{- $gal := .Site.Data.gallery | default slice }}
+  {{- if $gal }}
+  <h2 class="group-title">{{ i18n "gallery" }}</h2>
+  <div class="gallery">
+    {{- range sort (sort $gal "date" "desc") "kind" "desc" }}
+    <figure class="{{ .kind }}"><img src="{{ .image | relURL }}" alt="{{ partial "tr" (dict "o" . "k" "caption" "lang" $lang) }}" loading="lazy"><figcaption>{{ partial "tr" (dict "o" . "k" "caption" "lang" $lang) }}</figcaption></figure>
+    {{- end }}
+  </div>
+  {{- end }}
+
+  {{- $alumni := sort (where $all "graduated" "!=" nil) "graduated" "desc" }}
+  {{- if $alumni }}
+  <h2 class="group-title">{{ i18n "alumni" }}</h2>
+  <ul class="alumni">{{ range $alumni }}
+    <li><strong>{{ partial "tr" (dict "o" . "k" "name" "lang" $lang) }}</strong> · {{ i18n (cond (eq .role "master") "masters" "undergrads") }} · {{ i18n "graduated" }} {{ .graduated }}{{ with partial "tr" (dict "o" . "k" "destination" "lang" $lang) }} · {{ . }}{{ end }}</li>
+  {{ end }}</ul>
+  {{- end }}
+</div></section>
+{{ end }}

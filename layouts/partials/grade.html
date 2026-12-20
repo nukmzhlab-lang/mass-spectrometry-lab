@@ -1,0 +1,8 @@
+{{- /* 依入學學年自動計算級別。學年從 8 月開始。 */ -}}
+{{- $y := now.Year -}}{{- $m := int now.Month -}}
+{{- $ay := cond (ge $m 8) $y (sub $y 1) -}}
+{{- $n := add (sub $ay (int .m.enroll_year)) 1 -}}
+{{- $label := "" -}}
+{{- if eq .m.role "master" }}{{ $label = i18n "grade_master" $n }}
+{{- else if eq .m.role "undergrad" }}{{ $label = i18n "grade_undergrad" $n }}{{ end -}}
+{{- return $label -}}

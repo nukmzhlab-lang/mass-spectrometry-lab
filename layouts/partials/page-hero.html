@@ -1,0 +1,5 @@
+<section class="page-hero"><div class="container">
+  {{ with .Params.kicker }}<div class="kicker">{{ . }}</div>{{ end }}
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p>{{ . }}</p>{{ end }}
+</div></section>

@@ -1,0 +1,52 @@
+# 論文頁的手動補充（期刊論文本身由 ORCID 每週自動更新，不必在這裡輸入）。
+# featured：代表論文的 DOI，會顯示在首頁與研究主題頁。
+featured:
+  - 10.1016/j.greeac.2025.100269
+# highlight_names：在作者列加粗的名字（實驗室成員可加入英文姓名縮寫格式）
+highlight_names:
+  - "Huang, M. Z."
+  - "Huang, M Z."
+  - "Huang, Min-Zong"
+  - "Min-Zong Huang"
+# exclude_dois：ORCID 上有、但不想顯示的項目
+exclude_dois: []
+books:
+  - year: 2013
+    citation: 'Huang, M. Z.; Jhang, S. S.; Chan, Y. T.; Cheng, S. C.; Cheng, C. N.; Shiea, J.* "Electrospray Laser Desorption Ionization." In Ambient Ionization Mass Spectrometry, Chapter 13, 2013, 372.'
+  - year: 2013
+    citation: 'Huang, M. Z.; Jhang, S. S.; Shiea, J.* "Electrospray Laser Desorption Ionization (ELDI) Mass Spectrometry for Molecular Imaging of Small Molecules on Tissues." Springer Methods in Molecular Biology, 2013, 107.'
+  - year: 2013
+    citation: '黃明宗、鄭思齊、鄭儲念、張修獻、謝建台，〈現場即時檢測食品中所含不法化學添加物之大氣質譜儀〉，科儀新知 2013, 35, 74.'
+  - year: 2012
+    citation: 'Cheng, C. N.; Lai, J. H.; Huang, M. Z.; Oung, J. N.; Shiea, J. "Analysis of Polar Components in Crude Oil by Ambient Mass Spectrometry." In Crude Oil, Book 3, InTech, 2012, 6, 107.'
+  - year: 2011
+    citation: '黃明宗、鄭儲念、謝建台，〈大氣壓力游離質譜法近期發展〉，化學 2011, 69, 25.'
+  - year: 2011
+    citation: '周志強、黃明宗、謝建台，〈利用大氣壓力游離質譜法進行快速化學分析〉，科儀新知 2011, 33, 4.'
+patents:
+  - citation: 'Min-Zong Huang, "Sample introduction device, system and method for mass spectrometry," US 2020/0066503 A1.'
+  - citation: '黃明宗，質譜儀之進樣裝置、進樣系統及進樣方法，中華民國專利 I663402。'
+  - citation: '黃明宗，採樣探針及其採樣裝置，中華民國專利 M562394。'
+  - citation: '黃明宗，具無破壞與保存特性之化學分析採樣裝置，中國專利 7824557。'
+  - citation: '黃明宗，採集裝置，中華民國專利 M585349。'
+  - citation: '吳良襄、黃明宗，採樣器，中華民國專利 M532563。'
+  - citation: '吳良襄、黃明宗，採樣器，中國專利 5712939。'
+  - citation: '謝建台、黃明宗，具有多重固相微萃取探針的熱脫附游離裝置、質譜系統，及質譜分析方法，中華民國專利 TW201521081A。'
+  - citation: '謝建台、黃明宗，以直接探針電噴灑游離質譜法快速鑑別植物病源之分析方法，中華民國專利 I442051。'
+  - citation: '謝建台、黃明宗，經電噴灑輔助之熱脫附游離裝置、質譜儀，以及質譜分析方法，中華民國專利 I435366。'
+  - citation: '謝建台、黃明宗，經電噴灑輔助之雷射脫附游離裝置、質譜儀以及質譜分析方法，中華民國專利 I271771。'
+  - citation: 'Jentaie Shiea; Min-Zong Huang, "Electrospray-Assisted Laser Desorption Ionization Device, Mass Spectrometer, and Method for Mass Spectrometry," US 7696475 B2.'
+  - citation: '潘正堂、謝建台、顏仲崑、黃明宗、張建忠，一種具有微機電與射出技術噴孔片之微型霧化器，中華民國專利 I292341。'
+awards:
+  - year: 2013
+    title_zh: 臺灣綜合大學系統 青年科學家銅獎
+    title_en: Young Scientist Bronze Award, Taiwan Comprehensive University System
+  - year: 2013
+    title_zh: 亞太質譜年會 青年科學家論壇獎
+    title_en: Young Scientist Forum Award, Asia-Oceania Mass Spectrometry Conference
+  - year: 2010
+    title_zh: 經濟部 國家發明創作獎銀牌
+    title_en: National Invention and Creation Award (Silver), Ministry of Economic Affairs
+  - year: 2008
+    title_zh: 化學年會 最佳論文獎
+    title_en: Excellent Thesis Award, Annual Meeting of the Chemical Society Located in Taipei

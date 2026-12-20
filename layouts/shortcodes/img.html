@@ -1,0 +1,2 @@
+{{- /* 用法：{{< img "images/research/xxx.jpg" "說明文字" >}} */ -}}
+<figure class="figure"><img src="{{ .Get 0 | relURL }}" alt="{{ .Get 1 }}" loading="lazy">{{ with .Get 1 }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>

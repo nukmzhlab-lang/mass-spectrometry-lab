@@ -1,0 +1,6 @@
+{{- /* 取出雙語欄位：英文頁優先用 <key>_en，空白時退回 <key>_zh。用法：partial "tr" (dict "o" . "k" "name" "lang" $.Site.Language.Lang) */ -}}
+{{- $zh := index .o (printf "%s_zh" .k) | default "" -}}
+{{- $en := index .o (printf "%s_en" .k) | default "" -}}
+{{- $v := $zh -}}
+{{- if and (eq .lang "en") $en }}{{ $v = $en }}{{ end -}}
+{{- return $v -}}

@@ -1,0 +1,8 @@
+{{ define "main" }}
+{{ partial "page-hero.html" . }}
+<section><div class="container split research-detail">
+  <div class="content">{{ .Content }}</div>
+  <div>{{ with .Params.image }}<img class="rounded" src="{{ . | relURL }}" alt="{{ $.Title }}">{{ end }}
+    {{ with .Params.gallery }}<div class="mini-gallery">{{ range . }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}</div>{{ end }}</div>
+</div></section>
+{{ end }}

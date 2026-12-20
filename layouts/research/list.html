@@ -1,0 +1,14 @@
+{{ define "main" }}
+{{ partial "page-hero.html" . }}
+<section><div class="container">
+  <div class="content">{{ .Content }}</div>
+  <div class="topic-list">
+  {{- range $i, $p := .Pages.ByWeight }}
+    <article class="topic-row">
+      {{ with $p.Params.image }}<img src="{{ . | relURL }}" alt="{{ $p.Title }}" loading="lazy">{{ end }}
+      <div><div class="num">0{{ add $i 1 }} · {{ $p.Params.kicker }}</div><h2><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h2><p>{{ $p.Description }}</p><a class="more" href="{{ $p.RelPermalink }}">{{ i18n "more" }} →</a></div>
+    </article>
+  {{- end }}
+  </div>
+</div></section>
+{{ end }}

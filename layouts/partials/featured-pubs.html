@@ -1,0 +1,9 @@
+{{- $ex := .Site.Data.publications_extra -}}
+{{- $items := .Site.Data.publications.items -}}
+{{- $list := slice -}}
+{{- range $ex.featured }}{{ $d := lower . }}{{ range $items }}{{ if eq (lower (.doi | default "")) $d }}{{ $list = $list | append . }}{{ end }}{{ end }}{{ end -}}
+{{- if $list }}
+<ol class="pubs">{{ range $list }}{{ partial "pub-item.html" (dict "p" . "names" $ex.highlight_names) }}{{ end }}</ol>
+{{- else }}
+<ul class="pubs">{{ range $ex.featured }}<li class="pub-item"><a href="https://doi.org/{{ . }}">https://doi.org/{{ . }}</a></li>{{ end }}</ul>
+{{- end }}

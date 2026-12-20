@@ -1,0 +1,14 @@
+{{ define "main" }}
+{{ partial "page-hero.html" . }}
+<section><div class="container contact-grid">
+  <div class="contact-box">
+    <h2>{{ .Site.Title }}</h2>
+    <p><strong>{{ i18n "contact_email" }}：</strong><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
+    <p><strong>{{ i18n "contact_office" }}：</strong>{{ .Params.office }}</p>
+    <p><strong>{{ i18n "contact_lab" }}：</strong>{{ .Params.lab }}</p>
+    <p><strong>{{ i18n "contact_address" }}：</strong>{{ .Site.Params.address }}</p>
+    {{ .Content }}
+  </div>
+  <div class="contact-box map"><iframe title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%E5%9C%8B%E7%AB%8B%E9%AB%98%E9%9B%84%E5%A4%A7%E5%AD%B8%E7%90%86%E5%AD%B8%E9%99%A2&output=embed"></iframe></div>
+</div></section>
+{{ end }}

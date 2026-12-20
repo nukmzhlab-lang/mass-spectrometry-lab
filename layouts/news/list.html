@@ -1,0 +1,6 @@
+{{ define "main" }}
+{{ partial "page-hero.html" . }}
+<section><div class="container news">
+{{ range .Pages }}<a class="news-item" href="{{ .RelPermalink }}"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time><div><strong>{{ .Title }}</strong>{{ with .Description }}<br><span class="muted">{{ . }}</span>{{ end }}</div><span class="arrow" aria-hidden="true">→</span></a>{{ end }}
+</div></section>
+{{ end }}

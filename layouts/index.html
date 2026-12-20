@@ -1,0 +1,55 @@
+{{ define "main" }}
+{{- $lang := .Site.Language.Lang -}}
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <div class="kicker">{{ .Params.kicker }}</div>
+      <h1>{{ .Params.headline }}<span>{{ .Params.subline }}</span></h1>
+      <p>{{ .Description }}</p>
+      <div class="actions">
+        <a class="btn" href="{{ "research/" | relLangURL }}">{{ i18n "nav_research" }} →</a>
+        <a class="btn alt" href="{{ "join/" | relLangURL }}">{{ i18n "join_cta" }}</a>
+      </div>
+    </div>
+    <figure class="hero-figure"><img src="{{ .Site.Params.heroImage | relURL }}" alt="{{ .Params.hero_alt }}" width="794" height="680"></figure>
+  </div>
+</section>
+<div class="stats"><div class="container stat-grid">
+  {{- range .Params.stats }}<div class="stat"><b>{{ .value }}</b><span>{{ .label }}</span></div>{{ end }}
+</div></div>
+
+<section><div class="container">
+  <div class="section-head"><div><div class="eyebrow">AIMS</div><h2>{{ i18n "research_focus" }}</h2></div><p>{{ .Params.research_intro }}</p></div>
+  <div class="grid3 topics">
+  {{- range $i, $p := where .Site.RegularPages "Section" "research" }}
+    <a class="card topic" href="{{ $p.RelPermalink }}">
+      {{ with $p.Params.image }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+      <div class="num">0{{ add $i 1 }}</div><h3>{{ $p.Title }}</h3><p>{{ $p.Description }}</p>
+    </a>
+  {{- end }}
+  </div>
+</div></section>
+
+<section class="soft"><div class="container split">
+  <div class="aims-figure"><img src="{{ "images/research/aims-blueprint.jpg" | relURL }}" alt="AIMS research blueprint" loading="lazy"></div>
+  <div><div class="eyebrow">Sample-to-Answer</div><h2>{{ .Params.about_title }}</h2>{{ .Content }}
+  <a class="more" href="{{ "about/" | relLangURL }}">{{ i18n "more" }} →</a></div>
+</div></section>
+
+<section><div class="container">
+  <div class="section-head"><div><div class="eyebrow">Publications</div><h2>{{ i18n "featured_pubs" }}</h2></div><p><a class="more" href="{{ "publications/" | relLangURL }}">{{ i18n "nav_publications" }} →</a></p></div>
+  {{ partial "featured-pubs.html" . }}
+</div></section>
+
+<section class="soft"><div class="container">
+  <div class="section-head"><div><div class="eyebrow">News</div><h2>{{ i18n "latest_news" }}</h2></div><p><a class="more" href="{{ "news/" | relLangURL }}">{{ i18n "all_news" }} →</a></p></div>
+  <div class="news">{{ range first 3 (where .Site.RegularPages "Section" "news") }}
+    <a class="news-item" href="{{ .RelPermalink }}"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01" }}</time><div><strong>{{ .Title }}</strong>{{ with .Description }}<br><span class="muted">{{ . }}</span>{{ end }}</div><span class="arrow" aria-hidden="true">→</span></a>
+  {{ end }}</div>
+</div></section>
+
+<section class="cta"><div class="container cta-inner">
+  <div><h2>{{ .Params.cta_title }}</h2><p>{{ .Params.cta_text }}</p></div>
+  <a class="btn" href="{{ "join/" | relLangURL }}">{{ i18n "join_cta" }} →</a>
+</div></section>
+{{ end }}

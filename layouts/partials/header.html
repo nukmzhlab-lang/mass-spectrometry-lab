@@ -1,0 +1,29 @@
+{{- $p := . -}}
+{{- $nav := slice
+  (dict "k" "nav_about" "u" "about/")
+  (dict "k" "nav_research" "u" "research/")
+  (dict "k" "nav_members" "u" "members/")
+  (dict "k" "nav_publications" "u" "publications/")
+  (dict "k" "nav_instruments" "u" "instruments/")
+  (dict "k" "nav_teaching" "u" "teaching/")
+  (dict "k" "nav_news" "u" "news/")
+  (dict "k" "nav_join" "u" "join/")
+  (dict "k" "nav_contact" "u" "contact/") -}}
+<a class="skip" href="#main">{{ i18n "skip" }}</a>
+<header class="topbar">
+  <nav class="container" aria-label="Main">
+    <a class="brand" href="{{ "" | relLangURL }}"><span class="mark" aria-hidden="true"></span><span>{{ cond (eq .Site.Language.Lang "en") "MS Technology Innovation & Applications Lab" .Site.Title }}<small>{{ cond (eq .Site.Language.Lang "en") "National University of Kaohsiung" "Mass Spectrometry Technology Innovation and Applications Laboratory" }}</small></span></a>
+    <button class="menu" type="button" aria-label="{{ i18n "menu_open" }}" data-open="{{ i18n "menu_open" }}" data-close="{{ i18n "menu_close" }}" aria-expanded="false" aria-controls="site-nav">☰</button>
+    <div class="navlinks" id="site-nav">
+      {{- range $nav }}
+      {{- $url := .u | relLangURL }}
+      {{- $active := hasPrefix $p.RelPermalink $url }}
+      <a href="{{ $url }}"{{ if $active }} class="active" aria-current="page"{{ end }}>{{ i18n .k }}</a>
+      {{- end }}
+      {{- $other := "" }}
+      {{- range .Translations }}{{ $other = .RelPermalink }}{{ end }}
+      {{- if not $other }}{{ range .Sites }}{{ if ne .Language.Lang $p.Site.Language.Lang }}{{ $other = .Home.RelPermalink }}{{ end }}{{ end }}{{ end }}
+      <a class="lang" href="{{ $other }}" lang="{{ cond (eq .Site.Language.Lang "en") "zh-Hant" "en" }}">{{ i18n "lang_switch" }}</a>
+    </div>
+  </nav>
+</header>

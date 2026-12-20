@@ -1,0 +1,45 @@
+nav_home: Home
+nav_about: About
+nav_pi: PI
+nav_research: Research
+nav_members: People
+nav_publications: Publications
+nav_instruments: Facilities
+nav_teaching: Teaching & Outreach
+nav_news: News
+nav_join: Join Us
+nav_contact: Contact
+skip: Skip to main content
+menu_open: Open menu
+menu_close: Close menu
+lang_switch: 中文
+not_translated: "English version coming soon. The Chinese version is shown below."
+more: Learn more
+all_news: All news
+featured_pubs: Selected publications
+latest_news: Latest news
+research_focus: Research themes
+masters: Master's students
+undergrads: Undergraduate researchers
+assistants: Research assistants
+alumni: Alumni
+gallery: Team & activities
+members_empty: Member profiles are coming soon.
+graduated: Graduated
+journal_articles: Journal articles
+patents: Patents
+books: Books & book chapters
+awards: Awards
+pubs_auto_note: Journal articles are updated automatically from ORCID.
+pubs_empty: The publication list is being prepared. Please see ORCID or Google Scholar.
+courses: Courses
+outreach: Seeing Molecules
+simulators: Interactive simulators
+contact_email: Email
+contact_office: Office
+contact_lab: Laboratory
+contact_address: Address
+pi_title: Principal Investigator
+join_cta: Join us
+grade_master: "M{{ .Count }}"
+grade_undergrad: "Year {{ .Count }}"

@@ -1,0 +1,12 @@
+<footer>
+  <div class="container footer-grid">
+    <div><div class="footer-title"><strong>{{ .Site.Title }}</strong></div>{{ .Site.Params.department }}<br>{{ .Site.Params.address }}</div>
+    <div><strong>{{ i18n "nav_research" }}</strong><br>
+      {{- range where (where .Site.RegularPages "Section" "research") "Kind" "page" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a><br>{{ end }}</div>
+    <div><strong>{{ i18n "nav_contact" }}</strong><br>
+      <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a><br>
+      <a href="https://orcid.org/{{ .Site.Params.orcid }}">ORCID</a> · <a href="{{ .Site.Params.scholar }}">Google Scholar</a></div>
+  </div>
+  <div class="container copyright">© {{ now.Year }} {{ .Site.Title }}</div>
+</footer>
+<script src="{{ "js/main.js" | relURL }}"></script>
