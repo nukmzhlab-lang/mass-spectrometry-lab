@@ -4,7 +4,7 @@ kicker: National University of Kaohsiung · Applied Chemistry
 headline: 以質譜連結創新分析技術與真實世界檢測需求
 subline: 簡單・快速・即時・可靠・綠色
 description: 致力於發展整合式質譜技術，從關鍵元件研發到 AI 輔助自動化平台，推進 Sample-to-Answer 真實場域分析。
-hero_alt: 實驗室自製電噴灑游離源的噴霧照片
+hero_alt: 電噴灑游離、離子漏斗到質譜圖的示意插圖
 research_intro: 以 AIMS 研究藍圖串起取樣、前處理、快速分離、游離與離子傳輸，再由 AI 與自動化整合成完整平台。
 about_title: 從樣品到答案
 stats:

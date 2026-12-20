@@ -4,7 +4,7 @@ kicker: National University of Kaohsiung · Applied Chemistry
 headline: Connecting innovative mass spectrometry with real-world analytical needs
 subline: Simple · Fast · Real-time · Reliable · Green
 description: We develop integrated mass spectrometry technologies, from key hardware components to AI-assisted automated platforms, for sample-to-answer analysis in real-world settings.
-hero_alt: Electrospray plume from a home-built ionization source
+hero_alt: Illustration of electrospray ionization, an ion funnel and a mass spectrum
 research_intro: The AIMS research blueprint links sampling, sample preparation, fast separation, ionization and ion transfer, integrated into complete platforms through AI and automation.
 about_title: From sample to answer
 stats:
