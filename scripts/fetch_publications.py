@@ -97,7 +97,8 @@ def merge_manual(items):
             if i in used:
                 continue
             mt, mp = norm(m.get("title"))[:60], norm(str(m.get("pages", "")))
-            if (t and len(t) > 20 and t == mt) or (
+            same_doi = it.get("doi") and it.get("doi", "").lower() == (m.get("doi") or "").lower()
+            if same_doi or (t and len(t) > 20 and t == mt) or (
                 pg and len(pg) >= 5 and pg == mp and it.get("year") == m.get("year")
             ):
                 used.add(i)

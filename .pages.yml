@@ -125,3 +125,22 @@ content:
       - { name: desc_zh, label: 說明（中文）, type: text }
       - { name: desc_en, label: 說明（英文）, type: text }
       - { name: url, label: 連結, type: string }
+
+  - name: publications
+    label: 期刊論文（手動清單）
+    type: file
+    path: data/publications_manual.json
+    fields:
+      - { name: note, label: 說明, type: text }
+      - name: items
+        label: 論文
+        type: object
+        list: true
+        fields:
+          - { name: year, label: 年份, type: number, required: true }
+          - { name: authors, label: "作者（Huang, M. Z.; Shiea, J.* 這種格式，通訊作者後面加 *）", type: string, required: true }
+          - { name: title, label: 標題, type: string }
+          - { name: journal, label: "期刊縮寫（例如 Anal. Chem.）", type: string, required: true }
+          - { name: volume, label: 卷, type: string }
+          - { name: pages, label: 頁碼或文章編號, type: string }
+          - { name: doi, label: "DOI（例如 10.1021/acs.analchem.xxxx，不含 https://doi.org/）", type: string }

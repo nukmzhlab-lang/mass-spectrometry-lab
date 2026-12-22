@@ -10,6 +10,13 @@
   {{ with $a }}<span class="authors">{{ . | safeHTML }}</span> {{ end }}
   {{- with $p.title }}<span class="ptitle">{{ strings.TrimSuffix "." . }}.</span> {{ end }}
   <em>{{ $p.journal }}</em>{{ with $p.year }} <b>{{ . }}</b>{{ end }}{{ with $p.volume }}, <em>{{ . }}</em>{{ end }}{{ with $p.pages }}, {{ . }}{{ end }}.
+  {{- if $.role }}
+    {{- $first := false }}{{ $corr := false }}
+    {{- range $names }}{{ if hasPrefix ($p.authors | default "") . }}{{ $first = true }}{{ end }}{{ if in ($p.authors | default "") (printf "%s*" .) }}{{ $corr = true }}{{ end }}{{ end }}
+    {{- if and $first $corr }} <span class="role">{{ i18n "pub_role_both" }}</span>
+    {{- else if $first }} <span class="role">{{ i18n "pub_role_first" }}</span>
+    {{- else if $corr }} <span class="role">{{ i18n "pub_role_corr" }}</span>{{ end }}
+  {{- end }}
   {{ with $p.doi }}<a class="doi" href="https://doi.org/{{ . }}">DOI</a>{{ end }}
 {{- end }}
 </li>
