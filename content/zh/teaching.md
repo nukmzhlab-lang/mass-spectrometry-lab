@@ -1,5 +1,5 @@
 ---
-title: 教學與科普
+title: 教學科普
 layout: teaching
 kicker: Teaching & Outreach
 description: 課程、看見分子教育平台與互動模擬器。

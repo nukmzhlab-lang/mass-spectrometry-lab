@@ -18,7 +18,7 @@
       {{- range $nav }}
       {{- $url := partial "link.html" .u }}
       {{- $active := hasPrefix $p.RelPermalink $url }}
-      <a href="{{ $url }}"{{ if $active }} class="active" aria-current="page"{{ end }}>{{ i18n .k }}</a>
+      <a href="{{ $url }}"{{ if $active }} class="active" aria-current="page"{{ end }}>{{ partial "nav-icon.html" .u }}{{ i18n .k }}</a>
       {{- end }}
       {{- $other := "" }}
       {{- range .Translations }}{{ $other = .RelPermalink }}{{ end }}

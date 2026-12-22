@@ -5,7 +5,7 @@ media:
 
 content:
   - name: members
-    label: 成員
+    label: 團隊成員
     type: file
     path: data/members.yaml
     list: true
@@ -95,7 +95,7 @@ content:
       - { name: body, label: Body, type: rich-text }
 
   - name: instruments
-    label: 儀器與技術
+    label: 儀器技術
     type: file
     path: data/instruments.yaml
     list: true
@@ -115,7 +115,7 @@ content:
       - { name: desc_en, label: 說明（英文）, type: text }
 
   - name: resources
-    label: 教學與科普
+    label: 教學科普
     type: file
     path: data/resources.yaml
     list: true

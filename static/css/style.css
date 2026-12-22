@@ -111,3 +111,6 @@ a.news-item:hover strong{color:var(--blue)}
 .pi .qr-row figure img{width:120px;height:120px}
 @media(max-width:900px){.pi-card{grid-template-columns:96px 1fr;gap:18px}.pi-card .pi-photo img{width:96px;height:96px}.split.pi{grid-template-columns:1fr;gap:28px}.pi > div:first-child{text-align:center}.pi > div:first-child > img.rounded{width:150px;margin:0 auto}.pi .pi-facts{text-align:center}.pi .qr-row{justify-content:center}}
 @media(max-width:560px){.pi-card{grid-template-columns:1fr;text-align:center;justify-items:center}.pi-links{justify-content:center}}
+/* 選單小圖示：只在手機直式選單顯示 */
+.nav-ic{display:none}
+@media(max-width:900px){.navlinks a{display:flex;align-items:center;gap:12px}.nav-ic{display:block;flex:none;color:var(--coral)}.navlinks a.active .nav-ic{color:var(--navy)}}

@@ -1,5 +1,5 @@
 ---
-title: 儀器與技術
+title: 儀器技術
 layout: instruments
 kicker: Facilities
 description: 自製游離源、自組整合系統與商用儀器。
