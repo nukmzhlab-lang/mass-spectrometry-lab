@@ -1,0 +1,47 @@
+# 教學與科普資源。group：course（課程）、outreach（看見分子）、simulator（模擬器）
+- group: course
+  title_zh: 分析化學
+  title_en: Analytical Chemistry
+  desc_zh: 化學分析的原理、方法與數據處理。
+  desc_en: Principles, methods and data treatment in chemical analysis.
+- group: course
+  title_zh: 儀器分析
+  title_en: Instrumental Analysis
+  desc_zh: 光譜、層析與質譜等現代分析儀器的原理與應用。
+  desc_en: Principles and applications of spectroscopic, chromatographic and mass spectrometric instruments.
+- group: course
+  title_zh: 質譜學
+  title_en: Mass Spectrometry
+  desc_zh: 游離方法、質量分析器、偵測與圖譜解析。
+  desc_en: Ionization methods, mass analyzers, detection and spectral interpretation.
+- group: outreach
+  title_zh: 看見分子 Seeing Molecules
+  title_en: Seeing Molecules
+  desc_zh: 用動畫與影片把看不見的分子世界與分析化學說清楚的教育平台。
+  desc_en: An education platform that uses animation and video to make molecules and analytical chemistry visible.
+  url: https://minzong38-coder.github.io/seeing-molecules/
+  logo: images/partners/seeing-molecules.png
+- group: simulator
+  title_zh: ESI 電噴灑游離模擬器
+  title_en: ESI (electrospray ionization) simulator
+  desc_zh: 調整電壓、流速與溶劑，看泰勒錐、液滴分裂到離子生成的過程。
+  desc_en: Adjust voltage, flow rate and solvent, and watch the Taylor cone, droplet fission and ion formation.
+  url_zh: https://minzong38-coder.github.io/seeing-molecules/esi-zh/
+  url_en: https://minzong38-coder.github.io/seeing-molecules/esi/
+  logo: images/partners/seeing-molecules.png
+- group: simulator
+  title_zh: APCI 大氣壓化學游離模擬器
+  title_en: APCI (atmospheric pressure chemical ionization) simulator
+  desc_zh: 從加熱霧化、電暈放電到質子轉移，一步步看懂大氣壓化學游離。
+  desc_en: From heated nebulization and corona discharge to proton transfer, step by step.
+  url_zh: https://minzong38-coder.github.io/seeing-molecules/apci-zh/
+  url_en: https://minzong38-coder.github.io/seeing-molecules/apci/
+  logo: images/partners/seeing-molecules.png
+- group: simulator
+  title_zh: 常壓游離技術地圖（Ambient Ionization）
+  title_en: The Ambient Ionization Map
+  desc_zh: 一張圖比較 DESI、DART、紙噴灑等常壓游離技術的原理與適用樣品（英文介面）。
+  desc_en: Compare ambient ionization techniques such as DESI, DART and paper spray by mechanism and sample type.
+  url_zh: https://minzong38-coder.github.io/seeing-molecules/ambient-map/
+  url_en: https://minzong38-coder.github.io/seeing-molecules/ambient-map/
+  logo: images/partners/seeing-molecules.png

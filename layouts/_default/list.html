@@ -1,0 +1,6 @@
+{{ define "main" }}
+{{ partial "page-hero.html" . }}
+<section><div class="container content">{{ .Content }}
+  <div class="grid3">{{ range .Pages }}<article class="card"><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Summary | plainify | truncate 120 }}</p></article>{{ end }}</div>
+</div></section>
+{{ end }}

@@ -1,0 +1,8 @@
+# 團體照與活動照。kind：group（團體照）或 activity（活動照）
+# 範例：
+# - image: images/gallery/2026-group.jpg
+#   kind: group
+#   date: 2026-09-15
+#   caption_zh: 2026 年實驗室合照
+#   caption_en: Lab photo, 2026
+[]

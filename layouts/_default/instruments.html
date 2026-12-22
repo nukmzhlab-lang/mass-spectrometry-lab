@@ -1,0 +1,16 @@
+{{ define "main" }}
+{{- $lang := .Site.Language.Lang -}}
+{{ partial "page-hero.html" . }}
+<section><div class="container">
+  <div class="content">{{ .Content }}</div>
+  <div class="instrument-grid">
+  {{- range .Site.Data.instruments }}
+    <article class="card instrument">
+      <div class="visual">{{ with .image }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}</div>
+      <div class="body"><div class="num">{{ cond (eq .category "commercial") "COMMERCIAL" "HOME-BUILT" }}{{ with .model }} · {{ . }}{{ end }}</div>
+      <h3>{{ partial "tr" (dict "o" . "k" "name" "lang" $lang) }}</h3><p>{{ partial "tr" (dict "o" . "k" "desc" "lang" $lang) }}</p></div>
+    </article>
+  {{- end }}
+  </div>
+</div></section>
+{{ end }}

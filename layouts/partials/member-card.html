@@ -1,0 +1,8 @@
+{{- $m := .m -}}{{- $lang := .lang -}}
+<article class="member">
+  <img src="{{ ($m.photo | default "images/members/placeholder.svg") | relURL }}" alt="{{ $m.name_zh }}" loading="lazy">
+  <h3>{{ partial "tr" (dict "o" $m "k" "name" "lang" $lang) }}{{ if and (ne $lang "en") $m.name_en }} <small>{{ $m.name_en }}</small>{{ end }}</h3>
+  {{ with partial "grade.html" (dict "m" $m) }}<p class="grade">{{ . }}</p>{{ end }}
+  {{ with partial "tr" (dict "o" $m "k" "direction" "lang" $lang) }}<p class="direction">{{ . }}</p>{{ end }}
+  {{ with $m.topics }}<div class="tags">{{ range . }}{{ with site.GetPage (printf "/research/%s" .) }}<a class="tag" href="{{ .RelPermalink }}">{{ .Params.short | default .Title }}</a>{{ end }}{{ end }}</div>{{ end }}
+</article>

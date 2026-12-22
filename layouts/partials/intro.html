@@ -1,0 +1,31 @@
+{{- /* 首次進站開場動畫：每位訪客只播一次，可略過；偏好減少動態的訪客不播放 */ -}}
+<div id="intro" class="intro" hidden>
+  <video muted playsinline preload="auto" poster="{{ "video/logo-peakm.jpg" | relURL }}" aria-hidden="true">
+    <source src="{{ "video/logo-peakm.mp4" | relURL }}" type="video/mp4">
+  </video>
+  <button type="button" class="intro-skip">{{ cond (eq .Site.Language.Lang "en") "Skip" "略過" }} ›</button>
+</div>
+<script>
+(function () {
+  var KEY = 'msLabIntroSeen';
+  var box = document.getElementById('intro');
+  var seen = false;
+  try { seen = !!localStorage.getItem(KEY); localStorage.setItem(KEY, '1'); } catch (e) {}
+  if (seen || matchMedia('(prefers-reduced-motion: reduce)').matches) { box.remove(); return; }
+  var v = box.querySelector('video'), done = false;
+  document.documentElement.classList.add('intro-on');
+  box.hidden = false;
+  function close() {
+    if (done) return; done = true;
+    box.classList.add('out');
+    document.documentElement.classList.remove('intro-on');
+    setTimeout(function () { box.remove(); }, 700);
+  }
+  v.addEventListener('ended', close);
+  v.addEventListener('error', close, true);
+  box.querySelector('.intro-skip').addEventListener('click', close);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  var p = v.play(); if (p && p.catch) p.catch(close);
+  setTimeout(close, 10000);
+})();
+</script>

@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{- $lang := .Site.Language.Lang -}}{{- $ex := .Site.Data.publications_extra -}}
+{{ partial "page-hero.html" . }}
+<section><div class="container split pi">
+  <div><img class="rounded" src="{{ (.Params.photo | default "images/members/placeholder.svg") | relURL }}" alt="{{ .Params.name }}">
+    <ul class="pi-facts">
+      <li><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></li>
+      <li><a href="https://orcid.org/{{ .Site.Params.orcid }}">ORCID {{ .Site.Params.orcid }}</a></li>
+      <li><a href="{{ .Site.Params.scholar }}">Google Scholar</a></li>
+    </ul>
+    <div class="qr-row">
+      <figure><img src="{{ "images/qr/qr-orcid.png" | relURL }}" alt="ORCID QR code" width="160" height="160" loading="lazy"><figcaption>ORCID</figcaption></figure>
+      <figure><img src="{{ "images/qr/qr-google-scholar.png" | relURL }}" alt="Google Scholar QR code" width="160" height="160" loading="lazy"><figcaption>Google Scholar</figcaption></figure>
+    </div></div>
+  <div class="content">{{ .Content }}
+    <h2>{{ i18n "awards" }}</h2>
+    <ul>{{ range $ex.awards }}<li>{{ .year }}　{{ partial "tr" (dict "o" . "k" "title" "lang" $lang) }}</li>{{ end }}</ul>
+  </div>
+</div></section>
+{{ end }}

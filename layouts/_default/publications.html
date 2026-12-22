@@ -1,0 +1,21 @@
+{{ define "main" }}
+{{- $ex := .Site.Data.publications_extra -}}{{- $d := .Site.Data.publications -}}
+{{ partial "page-hero.html" . }}
+<section><div class="container content">
+  {{ .Content }}
+  <p class="muted">{{ i18n "pubs_auto_note" }} <a href="https://orcid.org/{{ .Site.Params.orcid }}">ORCID</a> · <a href="{{ .Site.Params.scholar }}">Google Scholar</a></p>
+  <h2>{{ i18n "journal_articles" }} <small class="muted">({{ len $d.items }})</small></h2>
+  {{- if $d.items }}
+  {{- $years := slice }}
+  {{- range $d.items }}{{ with .year }}{{ $years = $years | append . }}{{ end }}{{ end }}
+  {{- range $y := sort ($years | uniq) "value" "desc" }}
+    <h3 class="year">{{ $y }}</h3>
+    <ol class="pubs">{{ range where $d.items "year" $y }}{{ partial "pub-item.html" (dict "p" . "names" $ex.highlight_names) }}{{ end }}</ol>
+  {{- end }}
+  {{- else }}<p>{{ i18n "pubs_empty" }}</p>{{ end }}
+  <h2>{{ i18n "books" }}</h2>
+  <ol class="pubs">{{ range $ex.books }}{{ partial "pub-item.html" (dict "p" . "names" $ex.highlight_names) }}{{ end }}</ol>
+  <h2>{{ i18n "patents" }}</h2>
+  <ol class="pubs">{{ range $ex.patents }}{{ partial "pub-item.html" (dict "p" . "names" (slice)) }}{{ end }}</ol>
+</div></section>
+{{ end }}

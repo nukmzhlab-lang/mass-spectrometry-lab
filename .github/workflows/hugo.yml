@@ -1,0 +1,84 @@
+# 建置並發布網站。
+# - push 到 main：更新論文清單 → 建置 → 發布到 GitHub Pages
+# - Pull Request：只建置檢查，不發布
+# - 每週一早上（台灣時間 8:00）自動重新建置，抓取 ORCID 最新論文
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  HUGO_VERSION: 0.140.2
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update publication list from ORCID
+        run: python scripts/fetch_publications.py
+        continue-on-error: true
+      - name: Install Hugo
+        run: |
+          wget -q -O "${{ runner.temp }}/hugo.deb" "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
+          sudo dpkg -i "${{ runner.temp }}/hugo.deb"
+      - name: Configure Pages
+        id: pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+      - name: Build
+        env:
+          TZ: Asia/Taipei
+        run: |
+          BASE="${{ steps.pages.outputs.base_url }}"
+          hugo --gc --minify ${BASE:+--baseURL "$BASE/"}
+      - name: Build preview (pull requests only)
+        if: github.event_name == 'pull_request'
+        env:
+          HUGO_RELATIVEURLS: "true"
+          HUGO_UGLYURLS: "true"
+        run: hugo --minify --baseURL "https://preview.invalid/" -d preview
+      - name: Push preview to the site-preview branch
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          cd preview
+          git init -q -b site-preview
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Preview of ${GITHUB_SHA}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" site-preview
+      - name: Upload artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

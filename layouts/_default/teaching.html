@@ -1,0 +1,21 @@
+{{ define "main" }}
+{{- $lang := .Site.Language.Lang -}}
+{{ partial "page-hero.html" . }}
+<section><div class="container">
+  <div class="content">{{ .Content }}</div>
+  {{- range $g := slice (dict "g" "outreach" "k" "outreach") (dict "g" "simulator" "k" "simulators") (dict "g" "course" "k" "courses") }}
+    {{- $items := where $.Site.Data.resources "group" $g.g }}
+    {{- if $items }}
+    <h2 class="group-title">{{ i18n $g.k }}</h2>
+    {{- if eq $g.g "simulator" }}<p class="group-note">{{ i18n "simulators_note" | safeHTML }}</p>{{ end }}
+    <div class="grid3">{{ range $items }}
+      {{- $t := partial "tr" (dict "o" . "k" "title" "lang" $lang) }}
+      {{- $u := .url | default (partial "tr" (dict "o" . "k" "url" "lang" $lang)) }}
+      {{ if $u }}<a class="card resource" href="{{ $u }}">{{ else }}<article class="card resource">{{ end }}
+        {{ with .logo }}<img class="resource-logo" src="{{ . | relURL }}" alt="" width="64" height="64">{{ end }}<h3>{{ $t }}</h3><p>{{ partial "tr" (dict "o" . "k" "desc" "lang" $lang) }}</p>{{ if $u }}<span class="more">{{ i18n "more" }} ↗</span>{{ end }}
+      {{ if $u }}</a>{{ else }}</article>{{ end }}
+    {{ end }}</div>
+    {{- end }}
+  {{- end }}
+</div></section>
+{{ end }}
