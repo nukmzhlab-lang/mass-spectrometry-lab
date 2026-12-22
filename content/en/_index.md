@@ -7,15 +7,6 @@ description: We develop integrated mass spectrometry technologies, from key hard
 hero_alt: Illustration of electrospray ionization, an ion funnel and a mass spectrum
 research_intro: The AIMS research blueprint links sampling, sample preparation, fast separation, ionization and ion transfer, integrated into complete platforms through AI and automation.
 about_title: From sample to answer
-stats:
-  - value: "30+"
-    label: Journal articles
-  - value: "13"
-    label: MS-related patents
-  - value: "6"
-    label: Books and chapters
-  - value: "100+"
-    label: Conference papers
 cta_title: Join us
 cta_text: Graduate and undergraduate students who are passionate about analytical chemistry, instrument development and solving practical problems are welcome to contact us.
 ---

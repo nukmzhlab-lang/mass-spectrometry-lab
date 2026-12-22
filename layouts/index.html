@@ -14,10 +14,6 @@
     <figure class="hero-figure"><img src="{{ .Site.Params.heroImage | relURL }}" alt="{{ .Params.hero_alt }}" width="1200" height="1030"></figure>
   </div>
 </section>
-<div class="stats"><div class="container stat-grid">
-  {{- range .Params.stats }}<div class="stat"><b>{{ .value }}</b><span>{{ .label }}</span></div>{{ end }}
-</div></div>
-
 <section><div class="container">
   <div class="section-head"><div><div class="eyebrow">AIMS</div><h2>{{ i18n "research_focus" }}</h2></div><p>{{ .Params.research_intro }}</p></div>
   <div class="grid3 topics">

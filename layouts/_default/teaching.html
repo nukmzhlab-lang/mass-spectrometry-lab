@@ -3,10 +3,10 @@
 {{ partial "page-hero.html" . }}
 <section><div class="container">
   <div class="content">{{ .Content }}</div>
-  {{- range $g := slice (dict "g" "outreach" "k" "outreach") (dict "g" "simulator" "k" "simulators") (dict "g" "course" "k" "courses") }}
+  {{- range $g := slice (dict "g" "outreach" "k" "outreach" "ic" "eye") (dict "g" "simulator" "k" "simulators" "ic" "ionization") (dict "g" "course" "k" "courses" "ic" "book") }}
     {{- $items := where $.Site.Data.resources "group" $g.g }}
     {{- if $items }}
-    <h2 class="group-title">{{ i18n $g.k }}</h2>
+    <h2 class="group-title">{{ partial "icon.html" (dict "k" $g.ic "class" "h-ic") }}{{ i18n $g.k }}</h2>
     {{- if eq $g.g "simulator" }}<p class="group-note">{{ i18n "simulators_note" | safeHTML }}</p>{{ end }}
     <div class="grid3">{{ range $items }}
       {{- $t := partial "tr" (dict "o" . "k" "title" "lang" $lang) }}

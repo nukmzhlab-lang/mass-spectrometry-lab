@@ -3,11 +3,15 @@
 <section><div class="container contact-grid">
   <div class="contact-box">
     <h2>{{ .Site.Title }}</h2>
-    <p><strong>{{ i18n "contact_email" }}：</strong><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
-    {{- with .Site.Params.phone }}<p><strong>{{ i18n "contact_phone" }}：</strong><a href="tel:{{ . }}">{{ i18n "contact_phone_display" }}</a>{{ with $.Site.Params.phoneExt }}{{ i18n "contact_phone_ext" . }}{{ end }}</p>{{ end }}
-    <p><strong>{{ i18n "contact_office" }}：</strong>{{ .Params.office }}</p>
-    <p><strong>{{ i18n "contact_lab" }}：</strong>{{ .Params.lab }}</p>
-    <p><strong>{{ i18n "contact_address" }}：</strong>{{ .Site.Params.address }}</p>
+    <ul class="points contact-points">
+      <li>{{ partial "icon.html" (dict "k" "contact" "class" "pt-ic") }}<strong>{{ i18n "contact_email" }}</strong><span><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></span></li>
+      {{- with .Site.Params.phone }}
+      <li>{{ partial "icon.html" (dict "k" "phone" "class" "pt-ic") }}<strong>{{ i18n "contact_phone" }}</strong><span><a href="tel:{{ . }}">{{ i18n "contact_phone_display" }}</a>{{ with $.Site.Params.phoneExt }}{{ i18n "contact_phone_ext" . }}{{ end }}</span></li>
+      {{- end }}
+      <li>{{ partial "icon.html" (dict "k" "office" "class" "pt-ic") }}<strong>{{ i18n "contact_office" }}</strong><span>{{ .Params.office }}</span></li>
+      <li>{{ partial "icon.html" (dict "k" "research" "class" "pt-ic") }}<strong>{{ i18n "contact_lab" }}</strong><span>{{ .Params.lab }}</span></li>
+      <li>{{ partial "icon.html" (dict "k" "address" "class" "pt-ic") }}<strong>{{ i18n "contact_address" }}</strong>{{ partial "address.html" . }}</li>
+    </ul>
     {{ .Content }}
     <p><a class="more" href="{{ partial "link.html" "collaboration" }}">{{ i18n "nav_collab" }} →</a></p>
   </div>

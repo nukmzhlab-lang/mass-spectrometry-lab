@@ -1,0 +1,4 @@
+{{- /* 地址分兩行：第一行單位、第二行地址。每一段 nowrap，只會在段與段之間換行。 */ -}}
+{{- with site.Params.address_lines -}}
+<span class="addr">{{ range . }}<span class="addr-line">{{ range $i, $c := . }}{{ if $i }} {{ end }}<span class="nb">{{ $c }}</span>{{ end }}</span>{{ end }}</span>
+{{- else -}}{{ site.Params.address }}{{- end -}}

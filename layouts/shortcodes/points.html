@@ -1,0 +1,12 @@
+{{- /* 對齊的條列：每行「圖示 | 短標題 | 說明」；說明可省略。圖示名稱見 partials/icon.html。
+       例：{{< points >}}
+           tool | 懂得儀器 | 實驗室自己設計、加工與組裝游離源…
+           {{< /points >}} */ -}}
+<ul class="points">
+{{- range split (trim .Inner "\n") "\n" }}
+  {{- $c := split . "|" }}
+  {{- if ge (len $c) 2 }}
+  <li>{{ partial "icon.html" (dict "k" (trim (index $c 0) " ") "class" "pt-ic") }}<strong>{{ trim (index $c 1) " " }}</strong>{{ if ge (len $c) 3 }}<span>{{ trim (index $c 2) " " | markdownify }}</span>{{ end }}</li>
+  {{- end }}
+{{- end }}
+</ul>

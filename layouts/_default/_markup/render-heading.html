@@ -1,0 +1,2 @@
+{{- /* 標題前的線條圖示：Markdown 寫成「## 我們特色 {icon="star"}」 */ -}}
+<h{{ .Level }} id="{{ .Anchor }}"{{ with .Attributes.class }} class="{{ . }}"{{ end }}>{{ with .Attributes.icon }}{{ partial "icon.html" (dict "k" . "class" "h-ic") }}{{ end }}{{ .Text | safeHTML }}</h{{ .Level }}>

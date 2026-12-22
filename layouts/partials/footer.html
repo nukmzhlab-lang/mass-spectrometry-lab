@@ -9,7 +9,7 @@
       </ul></div>
     <div><strong class="footer-head">{{ i18n "nav_contact" }}</strong>
       <ul class="footer-list">
-        <li>{{ partial "icon.html" (dict "k" "address") }}<span>{{ .Site.Params.address }}</span></li>
+        <li>{{ partial "icon.html" (dict "k" "address") }}{{ partial "address.html" . }}</li>
         <li><a href="mailto:{{ .Site.Params.email }}">{{ partial "icon.html" (dict "k" "contact") }}<span>{{ .Site.Params.email }}</span></a></li>
         {{- with .Site.Params.phone }}
         <li><a href="tel:{{ . }}">{{ partial "icon.html" (dict "k" "phone") }}<span>{{ i18n "contact_phone_display" }}{{ with $.Site.Params.phoneExt }}{{ i18n "contact_phone_ext" . }}{{ end }}</span></a></li>
