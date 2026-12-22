@@ -25,7 +25,7 @@ timeZone = "Asia/Taipei"
     [languages.zh-tw.params]
       description = "國立高雄大學應用化學系質譜技術創新與應用實驗室：發展簡單、快速、即時、可靠、綠色的整合式質譜技術，推進 Sample-to-Answer 真實場域分析。"
       department = "國立高雄大學 應用化學系"
-      address = "81148 高雄市楠梓區高雄大學路 700 號 理學院"
+      address = "81148 高雄市楠梓區高雄大學路 700 號 國立高雄大學 應用化學系"
   [languages.en]
     languageName = "English"
     languageCode = "en"
@@ -35,7 +35,7 @@ timeZone = "Asia/Taipei"
     [languages.en.params]
       description = "Mass Spectrometry Technology Innovation and Applications Laboratory, Department of Applied Chemistry, National University of Kaohsiung."
       department = "Department of Applied Chemistry, National University of Kaohsiung"
-      address = "College of Science, No. 700, Kaohsiung University Rd., Nanzih District, Kaohsiung 81148, Taiwan"
+      address = "Department of Applied Chemistry, National University of Kaohsiung, No. 700, Kaohsiung University Rd., Nanzih District, Kaohsiung 81148, Taiwan"
 
 [outputs]
   home = ["HTML"]
