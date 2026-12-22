@@ -1,14 +1,22 @@
-{{- $title := cond .IsHome .Site.Title (printf "%s｜%s" .Title .Site.Title) -}}
-{{- $desc := .Description | default .Summary | default .Site.Params.description | plainify | truncate 160 -}}
+{{- /* 搜尋用標題與描述：先看 data/seo.yaml，沒有就自動組合 */ -}}
+{{- $seo := dict -}}
+{{- with .File }}{{ with index site.Data.seo site.Language.Lang }}{{ with index . $.File.Path }}{{ $seo = . }}{{ end }}{{ end }}{{ end -}}
+{{- $brand := site.Params.seoBrand | default site.Title -}}
+{{- $title := $seo.title | default (cond .IsHome (printf "%s｜%s" site.Title site.Params.department) (printf "%s｜%s" .Title $brand)) -}}
+{{- $desc := $seo.description | default .Description | default .Summary | default site.Params.description | plainify | truncate 160 -}}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
 <link rel="canonical" href="{{ .Permalink }}">
 {{- range .AllTranslations }}
-<link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}">
+<link rel="alternate" hreflang="{{ cond (eq .Language.Lang "en") "en" "zh-Hant" }}" href="{{ .Permalink }}">
+{{- if eq .Language.Lang site.Sites.First.Language.Lang }}
+<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+{{- end }}
 {{- end }}
 <meta property="og:type" content="website">
+<meta property="og:locale" content="{{ cond (eq site.Language.Lang "en") "en_US" "zh_TW" }}">
 <meta property="og:site_name" content="{{ .Site.Title }}">
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $desc }}">
@@ -19,3 +27,7 @@
 <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
 <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+{{- with site.Params.googleSiteVerification }}
+<meta name="google-site-verification" content="{{ . }}">
+{{- end }}
+{{ partial "jsonld.html" . }}
