@@ -1,9 +1,21 @@
+{{- /* 首頁代表著作：publications_extra.yaml 的 featured，用 年份＋頁碼 或 DOI 對應到論文清單 */ -}}
 {{- $ex := .Site.Data.publications_extra -}}
 {{- $items := .Site.Data.publications.items -}}
-{{- $list := slice -}}
-{{- range $ex.featured }}{{ $d := lower . }}{{ range $items }}{{ if eq (lower (.doi | default "")) $d }}{{ $list = $list | append . }}{{ end }}{{ end }}{{ end -}}
-{{- if $list }}
-<ol class="pubs">{{ range $list }}{{ partial "pub-item.html" (dict "p" . "names" $ex.highlight_names) }}{{ end }}</ol>
-{{- else }}
-<ul class="pubs">{{ range $ex.featured }}<li class="pub-item"><a href="https://doi.org/{{ . }}">https://doi.org/{{ . }}</a></li>{{ end }}</ul>
+{{- $lang := .Site.Language.Lang -}}
+<ol class="pubs featured">
+{{- range $f := $ex.featured }}
+  {{- $hit := false }}
+  {{- range $items }}
+    {{- if not $hit }}
+      {{- if reflect.IsMap $f }}
+        {{- if and $f.doi .doi (eq (lower $f.doi) (lower .doi)) }}{{ $hit = . }}
+        {{- else if and $f.pages (eq (string $f.year) (string .year)) (eq (string $f.pages) (string .pages)) }}{{ $hit = . }}{{ end }}
+      {{- else if eq (lower (string $f)) (lower (.doi | default "")) }}{{ $hit = . }}{{ end }}
+    {{- end }}
+  {{- end }}
+  {{- with $hit }}
+    {{- $note := "" }}{{ if reflect.IsMap $f }}{{ $note = cond (eq $lang "en") ($f.note_en | default "") ($f.note_zh | default "") }}{{ end }}
+    {{- partial "pub-item.html" (dict "p" . "names" $ex.highlight_names "role" true "note" $note) }}
+  {{- end }}
 {{- end }}
+</ol>

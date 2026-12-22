@@ -27,6 +27,9 @@ gallery: Team & activities
 members_empty: Member profiles are coming soon.
 graduated: Graduated
 journal_articles: Journal articles
+pub_role_first: (first author)
+pub_role_corr: (corresponding author)
+pub_role_both: (corresponding & first author)
 patents: Patents
 books: Books & book chapters
 awards: Awards

@@ -8,9 +8,12 @@
   {{- if $d.items }}
   {{- $years := slice }}
   {{- range $d.items }}{{ with .year }}{{ $years = $years | append . }}{{ end }}{{ end }}
+  {{- $n := 1 }}
   {{- range $y := sort ($years | uniq) "value" "desc" }}
+    {{- $list := where $d.items "year" $y }}
     <h3 class="year">{{ $y }}</h3>
-    <ol class="pubs">{{ range where $d.items "year" $y }}{{ partial "pub-item.html" (dict "p" . "names" $ex.highlight_names) }}{{ end }}</ol>
+    <ol class="pubs" start="{{ $n }}">{{ range $list }}{{ partial "pub-item.html" (dict "p" . "names" $ex.highlight_names "role" true) }}{{ end }}</ol>
+    {{- $n = add $n (len $list) }}
   {{- end }}
   {{- else }}<p>{{ i18n "pubs_empty" }}</p>{{ end }}
   <h2>{{ i18n "books" }}</h2>

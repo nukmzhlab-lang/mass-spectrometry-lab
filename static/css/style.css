@@ -21,7 +21,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offse
 .more{color:var(--blue);font-weight:800}
 .content{max-width:900px}.content.narrow{max-width:760px}.content h2{color:var(--navy)}
 .content a{color:var(--blue);text-decoration:underline}
-.pubs{padding-left:1.4em}.pub-item{margin:0 0 14px;line-height:1.6}.pub-item .ptitle{color:var(--navy);font-weight:700}.pub-item .doi{margin-left:6px;font-size:.85rem;color:var(--blue);font-weight:800}
+.pubs{padding-left:1.4em}.pub-item{margin:0 0 14px;line-height:1.6}.pub-item .ptitle{color:var(--navy);font-weight:700}.pub-item .role{color:var(--coral);font-weight:700;font-size:.9rem}.pub-item .doi{margin-left:6px;font-size:.85rem;color:var(--blue);font-weight:800}
 h3.year{color:var(--blue);border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:2rem}
 .cta{background:linear-gradient(115deg,#16233A,#1f4566);color:#fff}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.cta h2{margin:0 0 6px}.cta p{margin:0;color:#dceef2}
 .topic-list{display:grid;gap:28px;margin-top:24px}
@@ -114,3 +114,4 @@ a.news-item:hover strong{color:var(--blue)}
 /* 選單小圖示：只在手機直式選單顯示 */
 .nav-ic{display:none}
 @media(max-width:900px){.navlinks a{display:flex;align-items:center;gap:12px}.nav-ic{display:block;flex:none;color:var(--coral)}.navlinks a.active .nav-ic{color:var(--navy)}}
+.pub-item .pub-note{margin:.35em 0 0;color:var(--muted);font-size:.92rem}.pubs.featured .pub-item{margin-bottom:20px}
