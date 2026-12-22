@@ -1,0 +1,9 @@
+{{- /* 步驟：每行「短標題 | 說明」，自動編號。 */ -}}
+<ol class="points steps">
+{{- range $i, $l := split (trim .Inner "\n") "\n" }}
+  {{- $c := split $l "|" }}
+  {{- if ge (len $c) 1 }}
+  <li><span class="pt-num" aria-hidden="true">{{ add $i 1 }}</span><strong>{{ trim (index $c 0) " " }}</strong>{{ if ge (len $c) 2 }}<span>{{ trim (index $c 1) " " | markdownify }}</span>{{ end }}</li>
+  {{- end }}
+{{- end }}
+</ol>

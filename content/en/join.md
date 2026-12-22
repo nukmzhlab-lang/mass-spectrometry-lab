@@ -3,42 +3,53 @@ title: Join Us
 kicker: Join Us
 description: We welcome students passionate about analytical chemistry, instrument development and practical problem solving.
 ---
-## Why join us
+## Why join us {icon="star"}
 
-- **Understand instruments, not just use them**: we design, machine and assemble our own ion sources and sampling devices, and the PI holds 13 patents. You will see what happens inside a mass spectrometer.
-- **Industry-relevant training**: the PI previously served as an industrial R&D manager. Our projects start from real analytical needs, and the training resembles industrial R&D.
-- **A new lab where you matter**: the lab was founded recently, so every member takes part in building instruments and methods from the ground up.
+{{< points >}}
+tool | Know the instrument | We design, machine and assemble our own ion sources and sampling devices, and the PI holds 13 patents. You will see what happens inside a mass spectrometer.
+collaboration | Industry-relevant | The PI previously served as an industrial R&D manager. Our projects start from real analytical needs, and the training resembles industrial R&D.
+sprout | Real involvement | The lab was founded recently, so every member takes part in building instruments and methods from the ground up.
+{{< /points >}}
 
-## Who we are looking for
+## Who we look for {icon="target"}
 
-- Interest in **analytical chemistry, mass spectrometry and instrument development**
-- Enjoy **hands-on work**: designing, machining, assembling and improving devices
-- Want to solve **real-world problems** in food, toxicology, biomedicine, forensics and the environment
+{{< points >}}
+research | Interests | Analytical chemistry, mass spectrometry and instrument development.
+tool | Hands-on work | You enjoy designing, machining, assembling and improving devices.
+applications | Real problems | You want to solve real-world problems in food, toxicology, biomedicine, forensics and the environment.
+{{< /points >}}
 
 You do not need prior experience with mass spectrometers. Curiosity and enthusiasm matter most.
 
-## What you will learn
+## What you learn {icon="teaching"}
 
-- Design, fabrication and integration of ionization sources and analytical systems
-- Chromatography–MS method development and data interpretation
-- Interdisciplinary collaboration and publishing research
-- Experience with industry collaboration and practical applications
+{{< points >}}
+ionization | Instrument design | Design, fabrication and integration of ionization sources and analytical systems.
+separation | Method development | Chromatography–MS method development and data interpretation.
+members | Collaboration | Interdisciplinary collaboration and publishing research.
+collaboration | Industry practice | Experience with industry collaboration and practical applications.
+target | Your own project | Every member has their own research project, tailored to their interests, strengths and the skills they want to build.
+flag | Career paths | Testing and certification labs, semiconductor and materials analysis, biomedical and pharmaceutical companies, analytical instrument companies and research institutes.
+{{< /points >}}
 
-Every member has their own research project, tailored to their interests, strengths and the skills they want to build.
+## Positions {icon="members"}
 
-These skills lead to careers in testing and certification labs, semiconductor and materials analysis, biomedical and pharmaceutical companies, analytical instrument companies and research institutes.
+{{< points >}}
+teaching | Master's students | Graduate students in the master's program.
+join | Undergraduates | Undergraduate research students, all years welcome.
+{{< /points >}}
 
-## Positions
+## Getting started {icon="flag"}
 
-- **Master's students**
-- **Undergraduate research students** (all years welcome)
+{{< steps >}}
+Talk to the PI | Email the PI or drop by the office to talk about the topics that interest you.
+Visit the lab | Meet the members and see ongoing experiments.
+Start a project | Start small, learn the instruments with the PI and senior students, and grow it into your own project.
+{{< /steps >}}
 
-## Getting started as an undergraduate researcher
+## Contact {icon="contact"}
 
-1. Email the PI or drop by the office to talk about the topics that interest you.
-2. Visit the lab and meet the members and see ongoing experiments.
-3. Start with a small project, learn the instruments with the PI and senior students, and grow it into your own research project.
-
-## How to contact us
-
-Email [mzhuang38@nuk.edu.tw](mailto:mzhuang38@nuk.edu.tw) with a short introduction and the topics that interest you, or visit Room 614, College of Science.
+{{< points >}}
+contact | Email | [mzhuang38@nuk.edu.tw](mailto:mzhuang38@nuk.edu.tw), with a short introduction and the topics that interest you.
+office | Visit | Room 614, College of Science.
+{{< /points >}}

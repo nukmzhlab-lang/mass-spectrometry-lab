@@ -23,31 +23,31 @@ masters: 碩士班
 undergrads: 專題生
 assistants: 研究助理
 alumni: 校友
-gallery: 團隊與活動
+gallery: 團隊剪影
 members_empty: 成員資料整理中，敬請期待。
 graduated: 畢業
 journal_articles: 期刊論文
 pub_role_first: （第一作者）
 pub_role_corr: （通訊作者）
 pub_role_both: （通訊、第一作者）
-patents: 專利
-books: 專書與專刊
+patents: 專利成果
+books: 專書專刊
 awards: 獲獎
 pubs_auto_note: 期刊論文由 ORCID 自動更新。
 pubs_empty: 論文清單建置中，請先參考 ORCID 或 Google Scholar。
-courses: 課程
-outreach: 看見分子 Seeing Molecules
-simulators: 互動模擬器
-contact_email: Email
+courses: 課程介紹
+outreach: 看見分子
+simulators: 互動模擬
+contact_email: 電子郵件
 contact_office: 研究室
 contact_lab: 實驗室
-contact_address: 地址
+contact_address: 通訊地址
 pi_title: 主持人
 join_cta: 加入我們
 grade_master: 碩{{ .Count }}
 grade_undergrad: 大{{ .Count }}
 simulators_note: 「看見分子」網站上有超過 180 個分析化學互動工具，涵蓋光譜、層析、電化學、滴定與數據處理等。這裡只列出與質譜游離相關的模擬器，更多內容請到 <a href="https://minzong38-coder.github.io/seeing-molecules/">看見分子網站</a>。
 nav_collab: 產學合作
-contact_phone: 電話
+contact_phone: 聯絡電話
 contact_phone_display: 07-591-6722
 contact_phone_ext: （校內分機 {{ . }}）

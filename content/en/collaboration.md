@@ -3,33 +3,43 @@ title: Industry Collaboration
 kicker: Industry Collaboration
 description: From ion sources and sampling devices to integrated analytical platforms, we bring mass spectrometry to your real-world problems.
 ---
-## What we can help with
+## What we offer {icon="tool"}
 
-- **Rapid analytical method development**: fast MS methods with minimal sample preparation for food safety, the environment (for example PFAS in water), toxicology and drugs, and biomedical samples.
-- **Custom ion sources and sampling devices**: design, machining and testing of dedicated ion sources, sampling probes and sample introduction interfaces for your samples and settings.
-- **Integrated and automated analytical platforms**: combining sampling, sample preparation, fast separation and MS detection into one system with automated workflows.
-- **Consulting and training**: MS and chromatography consulting, instrument selection, and in-house training courses.
+{{< points >}}
+eye | Method development | Fast MS methods with minimal sample preparation for food safety, the environment (for example PFAS in water), toxicology and drugs, and biomedical samples.
+ionization | Custom devices | Design, machining and testing of dedicated ion sources, sampling probes and sample introduction interfaces for your samples and settings.
+ai-automation | Integrated platforms | Sampling, sample preparation, fast separation and MS detection combined into one system with automated workflows.
+teaching | Consulting & training | MS and chromatography consulting, instrument selection, and in-house training courses.
+{{< /points >}}
 
-## Why work with us
+## Why work with us {icon="star"}
 
-- **A complete technology chain**: ion source design, system integration and fabrication, method development and data interpretation, all within the lab.
-- **Patents and hands-on experience**: the PI holds 13 patents in Taiwan, the US and China, with experience turning concepts into working devices.
-- **Industry insight**: the PI has served as an industrial R&D manager and led multiple projects, and understands constraints of timeline, cost and regulation.
+{{< points >}}
+check | Complete chain | Ion source design, system integration and fabrication, method development and data interpretation, all within the lab.
+patent | Patents & practice | The PI holds 13 patents in Taiwan, the US and China, with experience turning concepts into working devices.
+collaboration | Industry insight | The PI has served as an industrial R&D manager and led multiple projects, and understands constraints of timeline, cost and regulation.
+{{< /points >}}
 
-## Ways to collaborate
+## Ways to collaborate {icon="members"}
 
-- Industry–academia research projects
-- Contract research and technical services
-- Patent licensing
-- Consulting and training
+{{< points >}}
+collaboration | Joint projects | Industry–academia research projects.
+research | Contract research | Contract research and technical services.
+patent | Licensing | Patent licensing.
+chat | Consulting | Consulting and training.
+{{< /points >}}
 
-## How it works
+## How it works {icon="flag"}
 
-1. **Tell us your needs**: sample types, the problem to solve and your timeline.
-2. **Initial discussion**: we assess technical feasibility and the best form of collaboration.
-3. **Proposal**: scope, timeline and budget.
-4. **Execution and regular updates**: data and reports as the project progresses.
+{{< steps >}}
+Tell us your needs | Sample types, the problem to solve and your timeline.
+Discussion | We assess technical feasibility and the best form of collaboration.
+Proposal | Scope, timeline and budget.
+Execution | Regular data and reports as the project progresses.
+{{< /steps >}}
 
-## Contact
+## Contact {icon="contact"}
 
-Email [mzhuang38@nuk.edu.tw](mailto:mzhuang38@nuk.edu.tw) with a brief description of your needs, and we will get back to you soon.
+{{< points >}}
+contact | Email | [mzhuang38@nuk.edu.tw](mailto:mzhuang38@nuk.edu.tw), with a brief description of your needs. We will get back to you soon.
+{{< /points >}}

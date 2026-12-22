@@ -13,7 +13,7 @@
       <figure><img src="{{ "images/qr/qr-google-scholar.png" | relURL }}" alt="Google Scholar QR code" width="160" height="160" loading="lazy"><figcaption>Google Scholar</figcaption></figure>
     </div></div>
   <div class="content">{{ .Content }}
-    <h2>{{ i18n "awards" }}</h2>
+    <h2>{{ partial "icon.html" (dict "k" "award" "class" "h-ic") }}{{ i18n "awards" }}</h2>
     <ul>{{ range $ex.awards }}<li>{{ .year }}　{{ partial "tr" (dict "o" . "k" "title" "lang" $lang) }}</li>{{ end }}</ul>
   </div>
 </div></section>
