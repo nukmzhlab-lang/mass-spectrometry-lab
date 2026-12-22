@@ -5,10 +5,16 @@
 {{ partial "page-hero.html" . }}
 <section><div class="container">
   {{- with .Site.GetPage "/pi" }}
-  <a class="pi-card" href="{{ .RelPermalink }}">
-    <img src="{{ (.Params.photo | default "images/members/placeholder.svg") | relURL }}" alt="{{ .Title }}">
-    <div><div class="eyebrow">{{ i18n "pi_title" }}</div><h2>{{ .Params.name }}</h2><p>{{ .Params.position }}</p><p class="muted">{{ .Description }}</p><span class="more">{{ i18n "more" }} →</span></div>
-  </a>
+  <div class="pi-card">
+    <a class="pi-photo" href="{{ .RelPermalink }}"><img class="{{ if not .Params.photo }}ph{{ end }}" src="{{ (.Params.photo | default "images/members/placeholder.svg") | relURL }}" alt="{{ .Params.name }}"></a>
+    <div>
+      <div class="eyebrow">{{ i18n "pi_title" }}</div>
+      <h2><a href="{{ .RelPermalink }}">{{ .Params.name }}</a></h2>
+      <p class="pi-pos">{{ .Params.position }}</p>
+      <p class="muted">{{ .Description }}</p>
+      <p class="pi-links"><a href="https://orcid.org/{{ site.Params.orcid }}">ORCID</a><a href="{{ site.Params.scholar }}">Google Scholar</a><a class="more" href="{{ .RelPermalink }}">{{ i18n "more" }} →</a></p>
+    </div>
+  </div>
   {{- end }}
 
   {{- range $grp := slice (dict "role" "master" "k" "masters" "size" "lg") (dict "role" "undergrad" "k" "undergrads" "size" "sm") (dict "role" "assistant" "k" "assistants" "size" "lg") }}
