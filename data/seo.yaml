@@ -5,7 +5,7 @@
 zh-tw:
   _index.md:
     title: 質譜技術創新與應用實驗室｜國立高雄大學應用化學系 黃明宗
-    description: 國立高雄大學應用化學系黃明宗老師的質譜實驗室，研究常壓游離質譜（AIMS）、游離源設計、快速分離與 AI 自動化，應用於食品安全、毒藥物、生醫、刑事鑑識與環境監測。招收碩士班與專題生，並提供產學合作。
+    description: 國立高雄大學應用化學系黃明宗老師的質譜實驗室，研究常壓游離質譜（AIMS）、游離源設計、快速分離與 AI 自動化，應用於食品安全與環境檢測。招收碩士班與專題生，並提供產學合作。
   about.md:
     title: 關於我們｜高雄大學質譜實驗室
     description: 實驗室以質譜與分離化學為核心，涵蓋質譜游離源設計、系統整合與製造，以及分析方法開發，並以常壓游離質譜（AIMS）研究藍圖串起從樣品到答案的流程。
@@ -42,22 +42,22 @@ zh-tw:
 en:
   _index.md:
     title: Mass Spectrometry Lab | National University of Kaohsiung | Min-Zong Huang
-    description: Dr. Min-Zong Huang's mass spectrometry laboratory at the Department of Applied Chemistry, National University of Kaohsiung, Taiwan. Research on ambient ionization mass spectrometry (AIMS), ion source design, fast separation and AI automation.
+    description: Dr. Min-Zong Huang's mass spectrometry lab at National University of Kaohsiung, Taiwan: ambient ionization mass spectrometry (AIMS), ion source design and AI automation.
   about.md:
     title: About | Mass Spectrometry Lab, NUK
-    description: Mass spectrometry and separation chemistry, from ionization source design and system integration to analytical method development, organized by the ambient ionization mass spectrometry (AIMS) research blueprint.
+    description: Mass spectrometry and separation chemistry, from ion source design and system integration to method development, guided by our AIMS research blueprint.
   pi.md:
     title: Dr. Min-Zong Huang | Assistant Professor, Applied Chemistry, NUK
-    description: Dr. Min-Zong Huang, Assistant Professor at the Department of Applied Chemistry, National University of Kaohsiung. Ph.D. in analytical chemistry from National Sun Yat-sen University; mass spectrometry, separation chemistry and ionization source design.
+    description: Dr. Min-Zong Huang, Assistant Professor of Applied Chemistry, National University of Kaohsiung. Mass spectrometry, separation chemistry and ion source design.
   research/_index.md:
     title: "Research: Ambient Ionization Mass Spectrometry | NUK"
-    description: Five research themes on novel ionization and ion transfer, smart sampling, fast separation and integrated instrumentation, AI spectral interpretation and automation, and real-world applications.
+    description: Novel ionization and ion transfer, smart sampling, fast separation, AI spectral interpretation and automation, and real-world applications of mass spectrometry.
   members.md:
     title: People | Mass Spectrometry Lab, NUK
-    description: Members of Dr. Min-Zong Huang's mass spectrometry laboratory at National University of Kaohsiung, including graduate students and undergraduate researchers.
+    description: Members of Dr. Min-Zong Huang's mass spectrometry lab at National University of Kaohsiung: graduate students and undergraduate researchers.
   publications.md:
     title: Publications | Min-Zong Huang, Mass Spectrometry
-    description: Journal articles, books, patents and awards by Dr. Min-Zong Huang on ionization sources, ambient ionization mass spectrometry and chromatographic mass spectrometry.
+    description: Journal articles, books, patents and awards by Dr. Min-Zong Huang on ion sources, ambient ionization and chromatographic mass spectrometry.
   instruments.md:
     title: Facilities | Home-built Ion Sources | Mass Spectrometry Lab, NUK
   teaching.md:
@@ -68,4 +68,4 @@ en:
     title: Industry Collaboration | Mass Spectrometry | NUK
   contact.md:
     title: Contact | Mass Spectrometry Lab, Applied Chemistry, NUK
-    description: Mass Spectrometry Technology Innovation and Applications Laboratory, Department of Applied Chemistry, National University of Kaohsiung, No. 700, Kaohsiung University Rd., Nanzih District, Kaohsiung 81148, Taiwan.
+    description: Mass spectrometry lab, Department of Applied Chemistry, National University of Kaohsiung. No. 700, Kaohsiung University Rd., Nanzih District, Kaohsiung 81148, Taiwan.
