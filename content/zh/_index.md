@@ -1,10 +1,12 @@
 ---
 title: 首頁
-kicker: National University of Kaohsiung · Applied Chemistry
-headline: 以質譜連結創新分析技術與真實世界檢測需求
-subline: 簡單・快速・即時・可靠・綠色
-description: 致力於發展整合式質譜技術，從關鍵元件研發到 AI 輔助自動化平台，推進 Sample-to-Answer 真實場域分析。
-hero_alt: 電噴灑游離、離子漏斗到質譜圖的示意插圖
+# 主標：每一行固定不斷開，手機與桌機都是兩行
+headline_lines: [創新質譜技術, 解決真實問題]
+values: [簡單, 快速, 即時, 可靠, 綠色]
+# 說明：分段的地方才會換行
+lead_lines: ["從游離源設計到 AI 自動化，", "打造從樣品到答案的質譜平台。"]
+description: 從游離源設計到 AI 自動化，打造從樣品到答案的質譜平台。
+hero_alt: 電噴灑噴出帶電液滴、分子游離後得到質譜圖的示意插圖，旁邊是咖啡因、三聚氰胺與鄰苯二甲酸二丁酯的結構式
 research_intro: 以 AIMS 研究藍圖串起取樣、前處理、快速分離、游離與離子傳輸，再由 AI 與自動化整合成完整平台。
 about_title: 從樣品到答案
 cta_title: 歡迎加入我們

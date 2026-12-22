@@ -13,7 +13,7 @@ timeZone = "Asia/Taipei"
   orcid = "0000-0001-8370-8394"
   scholar = "https://scholar.google.com.tw/citations?user=EhdQ5A0AAAAJ"
   seeingMolecules = "https://minzong38-coder.github.io/seeing-molecules/"
-  heroImage = "images/illustrations/hero.svg"
+  heroImage = "images/illustrations/hero-a.svg"
 
 [languages]
   [languages.zh-tw]
