@@ -10,7 +10,7 @@
       {{- end }}
       <li>{{ partial "icon.html" (dict "k" "office" "class" "pt-ic") }}<strong>{{ i18n "contact_office" }}</strong><span>{{ .Params.office }}</span></li>
       <li>{{ partial "icon.html" (dict "k" "research" "class" "pt-ic") }}<strong>{{ i18n "contact_lab" }}</strong><span>{{ .Params.lab }}</span></li>
-      <li>{{ partial "icon.html" (dict "k" "address" "class" "pt-ic") }}<strong>{{ i18n "contact_address" }}</strong><span>{{ .Site.Params.address }}</span></li>
+      <li>{{ partial "icon.html" (dict "k" "address" "class" "pt-ic") }}<strong>{{ i18n "contact_address" }}</strong>{{ partial "address.html" . }}</li>
     </ul>
     {{ .Content }}
     <p><a class="more" href="{{ partial "link.html" "collaboration" }}">{{ i18n "nav_collab" }} →</a></p>
