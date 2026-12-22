@@ -1,145 +1,320 @@
 {
- "note": "手動清單（來源：系網著作清單 2026-08）。ORCID 上沒有的論文會從這裡補上；新論文請優先加到 ORCID。",
+ "note": "手動清單（來源：系網著作清單 2026-08，已整理成統一格式）。欄位：year 年、authors 作者（通訊作者加 *）、title 標題、journal 期刊縮寫、volume 卷、pages 頁碼或文章編號、doi。ORCID 上有同一篇時，作者與期刊以這裡為準，DOI 由 ORCID 補上；新論文請優先加到 ORCID。",
  "items": [
   {
    "year": 2026,
-   "citation": "Huang, M. Z.; Wang, Y.; Wang, S. P.; Tsai, Y. S.; Sun, W.; Lin, Y. A.; Shiea, J.* Green Anal. Chem. 2026, 18, 100365"
+   "authors": "Huang, M. Z.; Wang, Y.; Wang, S. P.; Tsai, Y. S.; Sun, W.; Lin, Y. A.; Shiea, J.*",
+   "title": "",
+   "journal": "Green Anal. Chem.",
+   "volume": "18",
+   "pages": "100365",
+   "doi": ""
   },
   {
    "year": 2026,
-   "citation": "Huang, M. Z.; Su, H.; Chen, J. C.; Hsu, Y. T.; Yang, S. C.; Shih, S. Y.; Hou, C. Y.; Lee, C. W.; Shiea, J.* Unmanned aircraft system combined with ambient ionization mass spectrometry to enhance the efficiency of sample transportation and toxicant identification for emergency care applications. Anal. Chim. Acta 2026, 1404 345448"
+   "authors": "Huang, M. Z.; Su, H.; Chen, J. C.; Hsu, Y. T.; Yang, S. C.; Shih, S. Y.; Hou, C. Y.; Lee, C. W.; Shiea, J.*",
+   "title": "Unmanned aircraft system combined with ambient ionization mass spectrometry to enhance the efficiency of sample transportation and toxicant identification for emergency care applications",
+   "journal": "Anal. Chim. Acta",
+   "volume": "1404",
+   "pages": "345448",
+   "doi": ""
   },
   {
    "year": 2026,
-   "citation": "Huang, M. Z.; Liang, H. H.; Lee, C. Y.; Lin, S. Y.; Wu, C. M.; Shiea, J.* Monitoring photochemical reactions catalyzed by nano-titanium dioxide using electrospray laser desorption ionization mass spectrometry. Anal. Chim. Acta 2026, 1403, 345403"
+   "authors": "Huang, M. Z.; Liang, H. H.; Lee, C. Y.; Lin, S. Y.; Wu, C. M.; Shiea, J.*",
+   "title": "Monitoring photochemical reactions catalyzed by nano-titanium dioxide using electrospray laser desorption ionization mass spectrometry",
+   "journal": "Anal. Chim. Acta",
+   "volume": "1403",
+   "pages": "345403",
+   "doi": ""
   },
   {
    "year": 2025,
-   "citation": "Huang, M. Z.*; Huang, Y. J. Sun, W.; Lee, C. Y.; Lin, S. Y. Wu, C. M.; Shiea, J.* Exploration of reactional parameters for palladium-catalyzed cross-coupling reaction with thermal desorption-electrospray ionization mass spectrometry. Talanta 2025, 298, 128908"
+   "authors": "Huang, M. Z.*; Huang, Y. J.; Sun, W.; Lee, C. Y.; Lin, S. Y.; Wu, C. M.; Shiea, J.*",
+   "title": "Exploration of reactional parameters for palladium-catalyzed cross-coupling reaction with thermal desorption-electrospray ionization mass spectrometry",
+   "journal": "Talanta",
+   "volume": "298",
+   "pages": "128908",
+   "doi": ""
   },
   {
    "year": 2025,
-   "citation": "Huang, M. Z.; Chen, K. L.; Lee, C. Y.; Jeng, J.; Ponnusamy, V. K.; Sun, W.; Shiea, J.* Ambient ionization mass spectrometry as a tool for organic reaction tracking. Anal. Chim. Acta 2025, 1364, 344226"
+   "authors": "Huang, M. Z.; Chen, K. L.; Lee, C. Y.; Jeng, J.; Ponnusamy, V. K.; Sun, W.; Shiea, J.*",
+   "title": "Ambient ionization mass spectrometry as a tool for organic reaction tracking",
+   "journal": "Anal. Chim. Acta",
+   "volume": "1364",
+   "pages": "344226",
+   "doi": ""
   },
   {
    "year": 2025,
-   "citation": "Huang, M. Z.; Lee, C. Y.; Chen, K. L.; Lin, S. Y.; Wu, C. M.; Shiea, J.* Monitoring ongoing chemical reactions using eco-friendly miniature ambient ionization mass spectrometry Green Anal. Chem. 2025, 13, 100269"
+   "authors": "Huang, M. Z.; Lee, C. Y.; Chen, K. L.; Lin, S. Y.; Wu, C. M.; Shiea, J.*",
+   "title": "Monitoring ongoing chemical reactions using eco-friendly miniature ambient ionization mass spectrometry",
+   "journal": "Green Anal. Chem.",
+   "volume": "13",
+   "pages": "100269",
+   "doi": ""
   },
   {
    "year": 2022,
-   "citation": "Cheng, S. Y.; Lin, H. J.; Lee, C. Y.; Huang, M. Z.; Shiea, J.* Gas Chromatography Combined with Flame-Induced Atmospheric Pressure Chemical Ionization Mass Spectrometry for the Analysis of Volatile Compounds. Anal. Chim. Acta 2022 1200, 339611."
+   "authors": "Cheng, S. Y.; Lin, H. J.; Lee, C. Y.; Huang, M. Z.; Shiea, J.*",
+   "title": "Gas chromatography combined with flame-induced atmospheric pressure chemical ionization mass spectrometry for the analysis of volatile compounds",
+   "journal": "Anal. Chim. Acta",
+   "volume": "1200",
+   "pages": "339611",
+   "doi": ""
   },
   {
    "year": 2022,
-   "citation": "Hsu, Y. M.; Wu, C. F.; Huang M. Z.; Shiea, J.; Pan, C. H.; Liu C. C.; Chen C. C.; Wang Y. H.; Cheng, C. M.; Wu, M. T.* Avatar-like body imaging of dermal exposure to melamine in factory workers analyzed by ambient mass spectrometry. Chemosphere 2022 134896."
+   "authors": "Hsu, Y. M.; Wu, C. F.; Huang, M. Z.; Shiea, J.; Pan, C. H.; Liu, C. C.; Chen, C. C.; Wang, Y. H.; Cheng, C. M.; Wu, M. T.*",
+   "title": "Avatar-like body imaging of dermal exposure to melamine in factory workers analyzed by ambient mass spectrometry",
+   "journal": "Chemosphere",
+   "volume": "",
+   "pages": "134896",
+   "doi": ""
   },
   {
    "year": 2022,
-   "citation": "Shiea, J. *; Lin, H. J.; Bhat, S. M.; Lee, C. Y.; Huang, M. Z.; Ponnusamy, V. K.; Cheng, S. C., Thin layer chromatography/desorption flame-induced atmospheric pressure chemical ionization/mass spectrometry for the analysis of volatile and semi-volatile mixtures. Rapid Commun. Mass Spectrom. 2022, 36 (24), e9409."
+   "authors": "Shiea, J.*; Lin, H. J.; Bhat, S. M.; Lee, C. Y.; Huang, M. Z.; Ponnusamy, V. K.; Cheng, S. C.",
+   "title": "Thin layer chromatography/desorption flame-induced atmospheric pressure chemical ionization/mass spectrometry for the analysis of volatile and semi-volatile mixtures",
+   "journal": "Rapid Commun. Mass Spectrom.",
+   "volume": "36",
+   "pages": "e9409",
+   "doi": ""
   },
   {
    "year": 2022,
-   "citation": "Su, H.; Huang, M. Z.; Shiea, J.*; Lee, C. W.*, Thermal Desorption Ambient Ionization Mass Spectrometry for Emergency Toxicology. Mass Spectrom. Rev. 2022, e21784."
+   "authors": "Su, H.; Huang, M. Z.; Shiea, J.*; Lee, C. W.*",
+   "title": "Thermal desorption ambient ionization mass spectrometry for emergency toxicology",
+   "journal": "Mass Spectrom. Rev.",
+   "volume": "",
+   "pages": "e21784",
+   "doi": ""
   },
   {
    "year": 2021,
-   "citation": "Cho, Y. T.; Su, H.; Wu, C. Y.; Huang, L. T.; Jeng, J. J.; Huang, M. Z.; Wu, D. C.; Shiea, J.*, Molecular Mapping of Sebaceous Squalene by Ambient Mass Spectrometry. Anal. Chem. 2021, 93, 16608-16617."
+   "authors": "Cho, Y. T.; Su, H.; Wu, C. Y.; Huang, L. T.; Jeng, J. J.; Huang, M. Z.; Wu, D. C.; Shiea, J.*",
+   "title": "Molecular mapping of sebaceous squalene by ambient mass spectrometry",
+   "journal": "Anal. Chem.",
+   "volume": "93",
+   "pages": "16608–16617",
+   "doi": ""
   },
   {
    "year": 2020,
-   "citation": "Wang, C. H.; Su, H.; Chou, J. H.; Lin, J. Y.; Huang, M. Z.; Lee, C. W.; Shiea, J.*, Multiple Solid Phase Microextraction Combined with Ambient Mass Spectrometry for Rapid and Sensitive Detection of Trace Chemical Compounds in Aqueous Solution. Anal. Chim. Acta 2020, 1107, 101"
+   "authors": "Wang, C. H.; Su, H.; Chou, J. H.; Lin, J. Y.; Huang, M. Z.; Lee, C. W.; Shiea, J.*",
+   "title": "Multiple solid phase microextraction combined with ambient mass spectrometry for rapid and sensitive detection of trace chemical compounds in aqueous solution",
+   "journal": "Anal. Chim. Acta",
+   "volume": "1107",
+   "pages": "101",
+   "doi": ""
   },
   {
    "year": 2020,
-   "citation": "Su, H.; Huang, Y. J.; Huang, M. Z.; Lee, Y. T.; Chen, S. C.; Hung, C. H.; Kuo, C. H.; Wu, M. T.; Shiea, J.*, Using Ambient Mass Spectrometry to Explore the Origins of Phthalate Contamination in a Mass Spectrometry Laboratory. Anal. Chim. Acta 2020, 1105, 128."
+   "authors": "Su, H.; Huang, Y. J.; Huang, M. Z.; Lee, Y. T.; Chen, S. C.; Hung, C. H.; Kuo, C. H.; Wu, M. T.; Shiea, J.*",
+   "title": "Using ambient mass spectrometry to explore the origins of phthalate contamination in a mass spectrometry laboratory",
+   "journal": "Anal. Chim. Acta",
+   "volume": "1105",
+   "pages": "128",
+   "doi": ""
   },
   {
    "year": 2018,
-   "citation": "Wang, C. H.; Su, H.; Chou, J. H.; Huang, M. Z.; Lin, H. J.; Shiea, J.*, Solid Phase Microextraction Combined with Thermal-desorption Electrospray Ionization Mass Spectrometry for High-throughput Pharmacokinetics Assays. Anal. Chim. Acta 2018, 60."
+   "authors": "Wang, C. H.; Su, H.; Chou, J. H.; Huang, M. Z.; Lin, H. J.; Shiea, J.*",
+   "title": "Solid phase microextraction combined with thermal-desorption electrospray ionization mass spectrometry for high-throughput pharmacokinetics assays",
+   "journal": "Anal. Chim. Acta",
+   "volume": "",
+   "pages": "60",
+   "doi": ""
   },
   {
    "year": 2018,
-   "citation": "Su, H.; Huang, M. Z.; Chou, J. H.; Chang, T. H.; Jiang, Y. M.; Cho, Y. T.; Cheng, S. C.; Wu, M. T.; Shiea J. *, High-throughput Screening of Phthalate-containing Objects in the Kindergartens by Ambient Mass Spectrometry. Anal. Chim. Acta 2018, 1039, 65."
+   "authors": "Su, H.; Huang, M. Z.; Chou, J. H.; Chang, T. H.; Jiang, Y. M.; Cho, Y. T.; Cheng, S. C.; Wu, M. T.; Shiea, J.*",
+   "title": "High-throughput screening of phthalate-containing objects in the kindergartens by ambient mass spectrometry",
+   "journal": "Anal. Chim. Acta",
+   "volume": "1039",
+   "pages": "65",
+   "doi": ""
   },
   {
    "year": 2015,
-   "citation": "Cheng, S. C.; Chang, S. S.; Huang, M. Z.; Shiea, J.*, Simultaneously detecting polar and nonpolar compounds by Ambient ESI/APCI Mass Spectrometry. Anal. Chem. 2015, 87, 1743."
+   "authors": "Cheng, S. C.; Chang, S. S.; Huang, M. Z.; Shiea, J.*",
+   "title": "Simultaneously detecting polar and nonpolar compounds by ambient ESI/APCI mass spectrometry",
+   "journal": "Anal. Chem.",
+   "volume": "87",
+   "pages": "1743",
+   "doi": ""
   },
   {
    "year": 2015,
-   "citation": "Shiea, C.; Huang, Y. L.; Liu, D. L.; Chou, C. C.; Chou ,J. H.; Chen P. Y. ; Shiea, J.; Huang, M. Z.* Rapid screening of residual pesticides on fruits and vegetables using thermal desorption electrospray ionization mass spectrometry. Rapid Commun. Mass Spectrom. 2015, 29, 163"
+   "authors": "Shiea, C.; Huang, Y. L.; Liu, D. L.; Chou, C. C.; Chou, J. H.; Chen, P. Y.; Shiea, J.; Huang, M. Z.*",
+   "title": "Rapid screening of residual pesticides on fruits and vegetables using thermal desorption electrospray ionization mass spectrometry",
+   "journal": "Rapid Commun. Mass Spectrom.",
+   "volume": "29",
+   "pages": "163",
+   "doi": ""
   },
   {
    "year": 2014,
-   "citation": "Hsu, F. J. ; Liu, D. L. ; Laskar, A. H. ; Shiea, J.; Huang, M. Z.* Gravitational Sampling Electrospray Ionization Mass Spectrometry (GS-ESI/MS) for Real-time Reaction Monitoring. Rapid Commun. Mass Spectrom. 2014, 28, 1979"
+   "authors": "Hsu, F. J.; Liu, D. L.; Laskar, A. H.; Shiea, J.; Huang, M. Z.*",
+   "title": "Gravitational sampling electrospray ionization mass spectrometry (GS-ESI/MS) for real-time reaction monitoring",
+   "journal": "Rapid Commun. Mass Spectrom.",
+   "volume": "28",
+   "pages": "1979",
+   "doi": ""
   },
   {
    "year": 2014,
-   "citation": "Cho, Y. T.; Huang, M. Z.; Wu, S. Y.; Hou, M. F.; Li, J; Shiea, J.* Using electrospray laser desorption ionization mass spectrometry to rapidly examine the integrity of proteins stored in various solutions. Anal Bioanal Chem. 2014 ,406, 577."
+   "authors": "Cho, Y. T.; Huang, M. Z.; Wu, S. Y.; Hou, M. F.; Li, J.; Shiea, J.*",
+   "title": "Using electrospray laser desorption ionization mass spectrometry to rapidly examine the integrity of proteins stored in various solutions",
+   "journal": "Anal. Bioanal. Chem.",
+   "volume": "406",
+   "pages": "577",
+   "doi": ""
   },
   {
    "year": 2013,
-   "citation": "Huang, M Z.*; Zhou, C. C.; Liu, D. L; Jhang, S. S.; Cheng, S. C.; Shiea, J. * Rapid Characterization of Chemical Compounds in Liquid and Solid States Using Thermal Desorption Electrospray Ionization Mass Spectrometry. Anal. Chem. 2013, 85, 8956"
+   "authors": "Huang, M. Z.*; Zhou, C. C.; Liu, D. L.; Jhang, S. S.; Cheng, S. C.; Shiea, J.*",
+   "title": "Rapid characterization of chemical compounds in liquid and solid states using thermal desorption electrospray ionization mass spectrometry",
+   "journal": "Anal. Chem.",
+   "volume": "85",
+   "pages": "8956",
+   "doi": ""
   },
   {
    "year": 2013,
-   "citation": "Kononikhin, A.; Huang, M. Z.; Popov, I.; Kukaev, E.; Boldyrev, A.; Spasskiy, A.; Leypunskiy, I.; Shiea, J; Nikolaev, E. * Signal enhancement in electrospray laser desorption/ionization mass spectrometry by using black oxide coated metal target and relatively low laser fluence. Eur. J. Mass Spectrom. 2013, 19, 247-252"
+   "authors": "Kononikhin, A.; Huang, M. Z.; Popov, I.; Kukaev, E.; Boldyrev, A.; Spasskiy, A.; Leypunskiy, I.; Shiea, J.; Nikolaev, E.*",
+   "title": "Signal enhancement in electrospray laser desorption/ionization mass spectrometry by using black oxide coated metal target and relatively low laser fluence",
+   "journal": "Eur. J. Mass Spectrom.",
+   "volume": "19",
+   "pages": "247–252",
+   "doi": ""
   },
   {
    "year": 2012,
-   "citation": "Chen, S. C.; Huang, M. Z.; Wu, L. C.; Chou, C. C.; Cheng, N. C.; Jhang, S. S.; Shiea, J.* Building Blocks for the Development of an Interface for High-Throughput Thin Layer Chromatography/Ambient Mass Spectrometric Analysis: A Green Methodology. Anal. Chem., 2012, 84(14), 5864-8"
+   "authors": "Chen, S. C.; Huang, M. Z.; Wu, L. C.; Chou, C. C.; Cheng, N. C.; Jhang, S. S.; Shiea, J.*",
+   "title": "Building blocks for the development of an interface for high-throughput thin layer chromatography/ambient mass spectrometric analysis: a green methodology",
+   "journal": "Anal. Chem.",
+   "volume": "84",
+   "pages": "5864–5868",
+   "doi": ""
   },
   {
    "year": 2012,
-   "citation": "Huang, M. Z.; Jang, S. S.; Cho, Y. T.; Cheng, C. N.; Shiea, J.* Ambient Molecular Imaging by Electrospray Laser Desorption Ionization Mass Spectrometry. Int. J. Mass Spectrom 2012 325, 172"
+   "authors": "Huang, M. Z.; Jang, S. S.; Cho, Y. T.; Cheng, C. N.; Shiea, J.*",
+   "title": "Ambient molecular imaging by electrospray laser desorption ionization mass spectrometry",
+   "journal": "Int. J. Mass Spectrom.",
+   "volume": "325",
+   "pages": "172",
+   "doi": ""
   },
   {
    "year": 2011,
-   "citation": "Huang, M. Z.; Cheng, S. C.; Cho, Y. T.; Shiea, J. * Ambient Ionization Mass Spectrometry: A Tutorial. Anal. Chim. Acta. 2011, 702, 1"
+   "authors": "Huang, M. Z.; Cheng, S. C.; Cho, Y. T.; Shiea, J.*",
+   "title": "Ambient ionization mass spectrometry: a tutorial",
+   "journal": "Anal. Chim. Acta",
+   "volume": "702",
+   "pages": "1",
+   "doi": ""
   },
   {
    "year": 2011,
-   "citation": "Cheng, S. C.; Huang, M. Z.; Shiea, J.* Thin Layer Chromatography/Mass Spectrometry . J. Chromatogr. A 2011, 1218, 2700"
+   "authors": "Cheng, S. C.; Huang, M. Z.; Shiea, J.*",
+   "title": "Thin layer chromatography/mass spectrometry",
+   "journal": "J. Chromatogr. A",
+   "volume": "1218",
+   "pages": "2700",
+   "doi": ""
   },
   {
    "year": 2010,
-   "citation": "Huang, M. Z.; Yuan, C. H.; Cheng, S. C.; Cho, Y. T.; Shiea, J. * Ambient Ionization Mass Spectrometry. Annu. Rev. Anal. Chem. 2010, 3, 43"
+   "authors": "Huang, M. Z.; Yuan, C. H.; Cheng, S. C.; Cho, Y. T.; Shiea, J.*",
+   "title": "Ambient ionization mass spectrometry",
+   "journal": "Annu. Rev. Anal. Chem.",
+   "volume": "3",
+   "pages": "43",
+   "doi": ""
   },
   {
    "year": 2010,
-   "citation": "Huang, M. Z.; Jhang, S. S.; Cheng, C. N.; Cheng, S. C.; Shiea, J. Effects of Matrix, Electrospray Solution, and Laser Light on the Desorption and Ionization Mechanisms in Electrospray Laser Desorption Ionization Mass Spectrometry. Analyst 2010, 135, 759"
+   "authors": "Huang, M. Z.; Jhang, S. S.; Cheng, C. N.; Cheng, S. C.; Shiea, J.",
+   "title": "Effects of matrix, electrospray solution, and laser light on the desorption and ionization mechanisms in electrospray laser desorption ionization mass spectrometry",
+   "journal": "Analyst",
+   "volume": "135",
+   "pages": "759",
+   "doi": ""
   },
   {
    "year": 2010,
-   "citation": "Cheng, S. C.; Lin Y. S.; Huang, M. Z.; Shiea, J. Applications of Electrospray Laser Desorption Ionization (ELDI) Mass Spectrometry for Document Examination. Rapid Commun. Mass Spectrom. 2010, 24, 203"
+   "authors": "Cheng, S. C.; Lin, Y. S.; Huang, M. Z.; Shiea, J.",
+   "title": "Applications of electrospray laser desorption ionization (ELDI) mass spectrometry for document examination",
+   "journal": "Rapid Commun. Mass Spectrom.",
+   "volume": "24",
+   "pages": "203",
+   "doi": ""
   },
   {
    "year": 2009,
-   "citation": "Cheng, S. C.; Huang, M. Z.; Shiea, J.* Thin-Layer Chromatography/ Laser-Induced Acoustic Desorption/Electrospray Ionization Mass Spectrometry. Anal. Chem. 2009, 81, 9274"
+   "authors": "Cheng, S. C.; Huang, M. Z.; Shiea, J.*",
+   "title": "Thin-layer chromatography/laser-induced acoustic desorption/electrospray ionization mass spectrometry",
+   "journal": "Anal. Chem.",
+   "volume": "81",
+   "pages": "9274",
+   "doi": ""
   },
   {
    "year": 2008,
-   "citation": "Cheng, C. Y.; Yuan, C. H.; Cheng, S. C.; Huang, M. Z.; Chang, H. C.; Cheng, T. L.; Yeh, C. S.; Shiea, J.* Electrospray Laser Desorption Ionization (ELDI) Mass Spectrometry for Continuously Monitoring the States of Ongoing Chemical Reactions in Organic or Aqueous Solution Under Ambient Conditions. Anal. Chem. 2008, 80,7699"
+   "authors": "Cheng, C. Y.; Yuan, C. H.; Cheng, S. C.; Huang, M. Z.; Chang, H. C.; Cheng, T. L.; Yeh, C. S.; Shiea, J.*",
+   "title": "Electrospray laser desorption ionization (ELDI) mass spectrometry for continuously monitoring the states of ongoing chemical reactions in organic or aqueous solution under ambient conditions",
+   "journal": "Anal. Chem.",
+   "volume": "80",
+   "pages": "7699",
+   "doi": ""
   },
   {
    "year": 2008,
-   "citation": "Shiea, J.*; Yuan, C. H.; Huang, M. Z.; Tseng, W. L.; Chang, H. C.; Hung, W. C. Detection of Native Protein Ions in Aqueous Solution under Ambient Conditions by Electrospray Laser Desorption/Ionization Mass Spectrometry. Anal. Chem. 2008, 80, 4845"
+   "authors": "Shiea, J.*; Yuan, C. H.; Huang, M. Z.; Tseng, W. L.; Chang, H. C.; Hung, W. C.",
+   "title": "Detection of native protein ions in aqueous solution under ambient conditions by electrospray laser desorption/ionization mass spectrometry",
+   "journal": "Anal. Chem.",
+   "volume": "80",
+   "pages": "4845",
+   "doi": ""
   },
   {
    "year": 2007,
-   "citation": "Lin, S. Y.; Huang, M. Z.; Chang, H. C.; Shiea, J.* Using Electrospray-Assisted Laser Desorption Ionization Mass Spectrometry to Characterize Organic Compounds Separated on Thin-Layer Chromatography Plates. Anal. Chem. 2007, 79, 8789"
+   "authors": "Lin, S. Y.; Huang, M. Z.; Chang, H. C.; Shiea, J.*",
+   "title": "Using electrospray-assisted laser desorption ionization mass spectrometry to characterize organic compounds separated on thin-layer chromatography plates",
+   "journal": "Anal. Chem.",
+   "volume": "79",
+   "pages": "8789",
+   "doi": ""
   },
   {
    "year": 2007,
-   "citation": "Huang, M. Z.; Hsu, H. J.; Wu, C. I.; Lin, S. Y.; Ma, Y. L.; Shiea, J.* Characterization of the Chemical Component on the Surface of Different Solids with Electrospray-Assisted Laser Desorption Ionization Mass Spectrometry. Rapid Commun. Mass Spectrom. 2007, 21, 1767"
+   "authors": "Huang, M. Z.; Hsu, H. J.; Wu, C. I.; Lin, S. Y.; Ma, Y. L.; Shiea, J.*",
+   "title": "Characterization of the chemical components on the surface of different solids with electrospray-assisted laser desorption ionization mass spectrometry",
+   "journal": "Rapid Commun. Mass Spectrom.",
+   "volume": "21",
+   "pages": "1767",
+   "doi": ""
   },
   {
    "year": 2006,
-   "citation": "Huang, M. Z.; Hsu, H. J.; Lee, J. Y.; Jeng, J., Shiea, J.* Direct Protein Detection from Biological Media through Electrospray- Assisted Laser Desorption Ionization/Mass Spectrometry. J. Proteome Res. 2006, 5, 1107"
+   "authors": "Huang, M. Z.; Hsu, H. J.; Lee, J. Y.; Jeng, J.; Shiea, J.*",
+   "title": "Direct protein detection from biological media through electrospray-assisted laser desorption ionization/mass spectrometry",
+   "journal": "J. Proteome Res.",
+   "volume": "5",
+   "pages": "1107",
+   "doi": ""
   },
   {
    "year": 2005,
-   "citation": "Shiea, J.*; Huang, M. Z.; Hsu, H. J.; Lee, C. Y.; Yuan, C. H.; Beech, I.; Sunner, J. Electrospray-Assisted Laser Desorption Ionization Mass Spectrometry for Direct Ambient Analysis of Solids. Rapid Commun. Mass Specrtom. 2005, 19, 3701"
+   "authors": "Shiea, J.*; Huang, M. Z.; Hsu, H. J.; Lee, C. Y.; Yuan, C. H.; Beech, I.; Sunner, J.",
+   "title": "Electrospray-assisted laser desorption ionization mass spectrometry for direct ambient analysis of solids",
+   "journal": "Rapid Commun. Mass Spectrom.",
+   "volume": "19",
+   "pages": "3701",
+   "doi": ""
   }
  ]
 }

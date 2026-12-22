@@ -1,14 +1,15 @@
-{{- /* 一筆論文：結構化（ORCID/Crossref）或 citation 原文 */ -}}
+{{- /* 一筆論文。期刊論文用結構化欄位（作者、標題、期刊、年、卷、頁、DOI），統一成 ACS 格式；
+       書籍章節與專利沒有這些欄位，才印 citation 原文。 */ -}}
 {{- $names := .names -}}{{- $p := .p -}}
 <li class="pub-item">
-{{- if $p.citation }}
+{{- if and $p.citation (not $p.journal) }}
   {{- $c := $p.citation }}{{ range $names }}{{ $c = replace $c . (printf "<b>%s</b>" .) }}{{ end }}
   {{ $c | safeHTML }}
 {{- else }}
   {{- $a := $p.authors | default "" }}{{ range $names }}{{ $a = replace $a . (printf "<b>%s</b>" .) }}{{ end }}
   {{ with $a }}<span class="authors">{{ . | safeHTML }}</span> {{ end }}
-  <span class="ptitle">{{ $p.title }}</span>
-  <em>{{ $p.journal }}</em>{{ with $p.year }} <b>{{ . }}</b>{{ end }}{{ with $p.volume }}, {{ . }}{{ end }}{{ with $p.pages }}, {{ . }}{{ end }}.
+  {{- with $p.title }}<span class="ptitle">{{ strings.TrimSuffix "." . }}.</span> {{ end }}
+  <em>{{ $p.journal }}</em>{{ with $p.year }} <b>{{ . }}</b>{{ end }}{{ with $p.volume }}, <em>{{ . }}</em>{{ end }}{{ with $p.pages }}, {{ . }}{{ end }}.
   {{ with $p.doi }}<a class="doi" href="https://doi.org/{{ . }}">DOI</a>{{ end }}
 {{- end }}
 </li>
