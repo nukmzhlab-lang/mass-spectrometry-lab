@@ -5,7 +5,9 @@
   <img class="art" src="{{ .Site.Params.heroImage | relURL }}" alt="{{ .Params.hero_alt }}" width="1600" height="900">
   <div class="container">
     <div class="mark-row"><svg class="mark-line" viewBox="0 0 120 28" aria-hidden="true"><path d="M2 24H24C30 24 31 6 35 6S40 22 43 22 46 6 50 6 55 24 61 24H74C77 24 78 17 80 17S83 24 86 24H118" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M74 24C77 24 78 17 80 17S83 24 86 24" fill="none" stroke="#E8553D" stroke-width="2.4" stroke-linecap="round"/></svg><span>{{ .Site.Params.department }}</span></div>
-    <h1>{{ range .Params.headline_lines }}<span>{{ . }}</span>{{ end }}</h1>
+    {{- /* 主標寫法：[字] 變青色；{字} 變珊瑚紅，下方加一條會升起小質譜峰的線 */ -}}
+    {{- $peak := `<svg class="hl-peak" viewBox="0 0 100 16" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 14H38C43 14 45 2 50 2S57 14 62 14H100"/></svg>` -}}
+    <h1>{{ range .Params.headline_lines }}<span>{{ . | htmlEscape | replaceRE `\[([^\]]+)\]` `<em class="hl-c">$1</em>` | replaceRE `\{([^}]+)\}` (printf `<em class="hl-r">$1%s</em>` $peak) | safeHTML }}</span>{{ end }}</h1>
     {{ with .Params.values }}<ul class="values">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
     <p class="lead">{{ range .Params.lead_lines }}<span class="nb">{{ . }}</span>{{ end }}</p>
     <div class="hero-actions">

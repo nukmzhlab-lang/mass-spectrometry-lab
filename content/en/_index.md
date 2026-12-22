@@ -1,6 +1,6 @@
 ---
 title: Home
-headline_lines: ["See the molecules.", "Find the answers."]
+headline_lines: ["See the [molecules].", "Find the {answers}."]
 values: [Simple, Fast, Real-time, Reliable, Green]
 lead_lines: ["From ion source design to AI automation,", "we build fast, reliable mass spectrometry platforms."]
 description: From ion source design to AI automation, we build fast, reliable mass spectrometry platforms.
