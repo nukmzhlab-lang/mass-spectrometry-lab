@@ -1,7 +1,31 @@
 # 論文頁的手動補充（期刊論文本身由 ORCID 每週自動更新，不必在這裡輸入）。
-# featured：代表論文的 DOI，會顯示在首頁與研究主題頁。
+# featured：首頁的代表著作。用「年份＋頁碼（或文章編號）」對應到期刊論文清單裡的那一篇，
+#   也可以改填 doi。note_zh / note_en 是顯示在論文下面的一句說明。
 featured:
-  - 10.1016/j.greeac.2025.100269
+  - year: 2026
+    pages: "100365"
+    note_zh: 在大學有機化學實驗課中，用常壓游離質譜在課堂上直接鑑定學生的合成產物，把研究帶進教學。
+    note_en: Brings ambient ionization mass spectrometry into an undergraduate organic chemistry lab, so students' synthetic products are characterized in class.
+  - year: 2025
+    pages: "128908"
+    note_zh: 以熱脫附電噴灑游離質譜探討鈀催化偶聯反應的反應參數，把質譜用在有機反應條件的探索。
+    note_en: Uses thermal desorption-electrospray ionization mass spectrometry to explore the reaction parameters of palladium-catalyzed cross-coupling.
+  - year: 2015
+    pages: "163"
+    note_zh: 以熱脫附電噴灑游離質譜快速篩檢蔬果上的殘留農藥，展示游離源在食品安全上的應用。
+    note_en: Applies thermal desorption electrospray ionization mass spectrometry to rapid screening of pesticide residues on fruits and vegetables.
+  - year: 2013
+    pages: "8956"
+    note_zh: 開發熱脫附電噴灑游離（TD-ESI），快速鑑定液態與固態樣品中的化學成分。
+    note_en: Develops thermal desorption electrospray ionization (TD-ESI) for rapid characterization of chemical compounds in liquid and solid samples.
+  - year: 2011
+    pages: "1"
+    note_zh: 常壓游離質譜的教學型回顧，整理各類常壓游離技術的原理與應用。
+    note_en: A tutorial review of ambient ionization mass spectrometry, covering the principles and applications of its main techniques.
+  - year: 2005
+    pages: "3701"
+    note_zh: 提出電噴灑輔助雷射脫附游離（ELDI），在常壓下直接分析固體，是本實驗室游離源研究的起點。
+    note_en: Introduces electrospray-assisted laser desorption ionization (ELDI) for direct ambient analysis of solids, the starting point of our ionization source research.
 # highlight_names：在作者列加粗的名字（實驗室成員可加入英文姓名縮寫格式）
 highlight_names:
   - "Huang, M. Z."

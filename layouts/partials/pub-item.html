@@ -18,5 +18,6 @@
     {{- else if $corr }} <span class="role">{{ i18n "pub_role_corr" }}</span>{{ end }}
   {{- end }}
   {{ with $p.doi }}<a class="doi" href="https://doi.org/{{ . }}">DOI</a>{{ end }}
+  {{- with $.note }}<p class="pub-note">{{ . }}</p>{{ end }}
 {{- end }}
 </li>
