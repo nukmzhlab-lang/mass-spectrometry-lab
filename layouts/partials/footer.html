@@ -1,12 +1,23 @@
 <footer>
   <div class="container footer-grid">
-    <div><img class="footer-logo" src="{{ "images/logo/horizontal_reversed_white.svg" | relURL }}" alt="{{ .Site.Title }}" width="288" height="100"><div class="footer-title"><strong>{{ .Site.Title }}</strong></div>{{ .Site.Params.department }}<br>{{ .Site.Params.address }}</div>
-    <div><strong>{{ i18n "nav_research" }}</strong><br>
-      {{- range where (where .Site.RegularPages "Section" "research") "Kind" "page" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a><br>{{ end }}</div>
-    <div><strong>{{ i18n "nav_contact" }}</strong><br>
-      <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a><br>
-      <a href="{{ partial "link.html" "collaboration" }}">{{ i18n "nav_collab" }}</a><br>
-      <a href="https://orcid.org/{{ .Site.Params.orcid }}">ORCID</a> · <a href="{{ .Site.Params.scholar }}">Google Scholar</a></div>
+    <div class="footer-brand"><img class="footer-logo" src="{{ "images/logo/horizontal_reversed_white.svg" | relURL }}" alt="{{ .Site.Title }}" width="288" height="100"></div>
+    <div><strong class="footer-head">{{ i18n "nav_research" }}</strong>
+      <ul class="footer-list">
+      {{- range sort (where (where .Site.RegularPages "Section" "research") "Kind" "page") "Weight" }}
+        <li><a href="{{ .RelPermalink }}">{{ partial "icon.html" (dict "k" .File.ContentBaseName) }}<span>{{ .Params.footer | default .Params.short | default .Title }}</span></a></li>
+      {{- end }}
+      </ul></div>
+    <div><strong class="footer-head">{{ i18n "nav_contact" }}</strong>
+      <ul class="footer-list">
+        <li>{{ partial "icon.html" (dict "k" "address") }}<span>{{ .Site.Params.address }}</span></li>
+        <li><a href="mailto:{{ .Site.Params.email }}">{{ partial "icon.html" (dict "k" "contact") }}<span>{{ .Site.Params.email }}</span></a></li>
+        {{- with .Site.Params.phone }}
+        <li><a href="tel:{{ . }}">{{ partial "icon.html" (dict "k" "phone") }}<span>{{ i18n "contact_phone_display" }}{{ with $.Site.Params.phoneExt }}{{ i18n "contact_phone_ext" . }}{{ end }}</span></a></li>
+        {{- end }}
+        <li><a href="{{ partial "link.html" "collaboration" }}">{{ partial "icon.html" (dict "k" "collaboration") }}<span>{{ i18n "nav_collab" }}</span></a></li>
+        <li><a href="https://orcid.org/{{ .Site.Params.orcid }}">{{ partial "icon.html" (dict "k" "orcid") }}<span>ORCID</span></a></li>
+        <li><a href="{{ .Site.Params.scholar }}">{{ partial "icon.html" (dict "k" "scholar") }}<span>Google Scholar</span></a></li>
+      </ul></div>
   </div>
   <div class="container copyright">© {{ now.Year }} {{ .Site.Title }}</div>
 </footer>

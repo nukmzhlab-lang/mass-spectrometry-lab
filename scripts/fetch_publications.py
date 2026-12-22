@@ -82,25 +82,31 @@ def norm(text):
 
 
 def merge_manual(items):
-    """Add manual entries that do not match any ORCID item."""
+    """Merge the manual list with the ORCID items.
+
+    When a paper is in both, the manual entry wins for authors (it keeps the
+    corresponding-author *, which Crossref does not have), title, journal
+    abbreviation, volume and pages; ORCID/Crossref fills the DOI and any
+    field the manual entry leaves empty. Manual papers not on ORCID are added.
+    """
     manual = json.loads(MANUAL.read_text(encoding="utf-8")).get("items", [])
-    keys = []
+    used = set()
     for it in items:
-        keys.append((norm(it.get("title"))[:60], norm(str(it.get("pages", ""))), it.get("year")))
-    extra = []
-    for m in manual:
-        c = norm(m.get("citation"))
-        hit = False
-        for title, pages, year in keys:
-            if title and len(title) > 20 and title in c:
-                hit = True
-            elif pages and len(pages) >= 5 and pages in c and year == m.get("year"):
-                hit = True
-            if hit:
+        t, pg = norm(it.get("title"))[:60], norm(str(it.get("pages", "")))
+        for i, m in enumerate(manual):
+            if i in used:
+                continue
+            mt, mp = norm(m.get("title"))[:60], norm(str(m.get("pages", "")))
+            same_doi = it.get("doi") and it.get("doi", "").lower() == (m.get("doi") or "").lower()
+            if same_doi or (t and len(t) > 20 and t == mt) or (
+                pg and len(pg) >= 5 and pg == mp and it.get("year") == m.get("year")
+            ):
+                used.add(i)
+                for k, v in m.items():
+                    if v not in ("", None):
+                        it[k] = v
                 break
-        if not hit:
-            extra.append(m)
-    return items + extra
+    return items + [m for i, m in enumerate(manual) if i not in used]
 
 
 def write(items, source):

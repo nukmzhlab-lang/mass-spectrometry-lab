@@ -1,6 +1,8 @@
 {{- $m := .m -}}{{- $lang := .lang -}}
 <article class="member">
-  <img src="{{ ($m.photo | default "images/members/placeholder.svg") | relURL }}" alt="{{ $m.name_zh }}" loading="lazy">
+  {{- /* 生活照構圖不一：固定比例裁切，photo_pos 可調整要保留的位置（top / center / bottom） */ -}}
+  {{- $pos := index (dict "top" "center 15%" "center" "center 40%" "bottom" "center 80%") ($m.photo_pos | default "center") | default "center 40%" }}
+  <img class="{{ if not $m.photo }}ph{{ end }}" src="{{ ($m.photo | default "images/members/placeholder.svg") | relURL }}" alt="{{ $m.name_zh }}" loading="lazy" style="object-position:{{ $pos | safeCSS }}">
   <h3>{{ partial "tr" (dict "o" $m "k" "name" "lang" $lang) }}{{ if and (ne $lang "en") $m.name_en }} <small>{{ $m.name_en }}</small>{{ end }}</h3>
   {{ with partial "grade.html" (dict "m" $m) }}<p class="grade">{{ . }}</p>{{ end }}
   {{ with partial "tr" (dict "o" $m "k" "direction" "lang" $lang) }}<p class="direction">{{ . }}</p>{{ end }}

@@ -5,7 +5,7 @@
   <div><img class="rounded" src="{{ (.Params.photo | default "images/members/placeholder.svg") | relURL }}" alt="{{ .Params.name }}">
     <ul class="pi-facts">
       <li><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></li>
-      <li><a href="https://orcid.org/{{ .Site.Params.orcid }}">ORCID {{ .Site.Params.orcid }}</a></li>
+      <li><a href="https://orcid.org/{{ .Site.Params.orcid }}">ORCID</a></li>
       <li><a href="{{ .Site.Params.scholar }}">Google Scholar</a></li>
     </ul>
     <div class="qr-row">

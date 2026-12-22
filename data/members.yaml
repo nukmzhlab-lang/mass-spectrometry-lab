@@ -3,7 +3,8 @@
 # enroll_year：入學的「學年起始西元年」，例如 2026 年 9 月入學填 2026。
 #   級別（碩一、碩二、大三…）會依今天日期自動計算，每年 8 月自動升級。
 # graduated：畢業西元年。填了就會移到「校友」區，並顯示去向。
-# photo：直式 3:4 照片，放在 static/images/members/，這裡填 images/members/檔名.jpg
+# photo：照片（生活照即可），放在 static/images/members/，這裡填 images/members/檔名.jpg
+#   網站會固定比例裁切（碩士生 4:5、專題生正方形）。photo_pos：裁切保留 top / center / bottom，預設 center。
 # 範例（刪掉開頭的 # 即可使用）：
 # - name_zh: 王小明
 #   name_en: Xiao-Ming Wang
@@ -16,4 +17,87 @@
 #   graduated:
 #   destination_zh:
 #   destination_en:
-[]
+- name_zh: 陳冠霖
+  name_en: ""
+  role: master
+  enroll_year: 2025
+  direction_zh: ""
+  direction_en: ""
+  photo: ""
+- name_zh: 劉品安
+  name_en: ""
+  role: master
+  enroll_year: 2026
+  direction_zh: ""
+  direction_en: ""
+  photo: ""
+- name_zh: 江宇倫
+  name_en: ""
+  role: master
+  enroll_year: 2026
+  direction_zh: ""
+  direction_en: ""
+  photo: ""
+- name_zh: 許庭瑜
+  name_en: ""
+  role: master
+  enroll_year: 2026
+  direction_zh: ""
+  direction_en: ""
+  photo: ""
+- name_zh: 高仕原
+  name_en: ""
+  role: master
+  enroll_year: 2026
+  direction_zh: ""
+  direction_en: ""
+  photo: ""
+- name_zh: 吳思叡
+  name_en: ""
+  role: undergrad
+  enroll_year: 2024
+  direction_zh: ""
+  direction_en: ""
+  photo: ""
+- name_zh: 唐以諾
+  name_en: ""
+  role: undergrad
+  enroll_year: 2024
+  direction_zh: ""
+  direction_en: ""
+  photo: ""
+- name_zh: 張凱閎
+  name_en: ""
+  role: undergrad
+  enroll_year: 2024
+  direction_zh: ""
+  direction_en: ""
+  photo: ""
+- name_zh: 施冠宇
+  name_en: ""
+  role: undergrad
+  enroll_year: 2024
+  direction_zh: ""
+  direction_en: ""
+  photo: ""
+- name_zh: 楊政儒
+  name_en: ""
+  role: undergrad
+  enroll_year: 2024
+  direction_zh: ""
+  direction_en: ""
+  photo: ""
+- name_zh: 詹歆婕
+  name_en: ""
+  role: undergrad
+  enroll_year: 2024
+  direction_zh: ""
+  direction_en: ""
+  photo: ""
+- name_zh: 陳舒圓
+  name_en: ""
+  role: undergrad
+  enroll_year: 2024
+  direction_zh: ""
+  direction_en: ""
+  photo: ""

@@ -5,7 +5,7 @@ media:
 
 content:
   - name: members
-    label: 成員
+    label: 團隊成員
     type: file
     path: data/members.yaml
     list: true
@@ -22,7 +22,15 @@ content:
             - { value: undergrad, label: 專題生 }
             - { value: assistant, label: 研究助理 }
       - { name: enroll_year, label: 入學學年（西元，例如 2026）, type: number, required: true }
-      - { name: photo, label: 照片（直式 3:4）, type: image }
+      - { name: photo, label: 照片（生活照即可，網站會自動裁切：碩士生 4:5、專題生正方形）, type: image }
+      - name: photo_pos
+        label: 照片裁切時保留哪裡（臉在照片上方選「上」）
+        type: select
+        options:
+          values:
+            - { value: top, label: 上 }
+            - { value: center, label: 中 }
+            - { value: bottom, label: 下 }
       - { name: direction_zh, label: 實驗方向（中文一行）, type: string }
       - { name: direction_en, label: 實驗方向（英文一行）, type: string }
       - name: topics
@@ -87,7 +95,7 @@ content:
       - { name: body, label: Body, type: rich-text }
 
   - name: instruments
-    label: 儀器與技術
+    label: 儀器技術
     type: file
     path: data/instruments.yaml
     list: true
@@ -107,7 +115,7 @@ content:
       - { name: desc_en, label: 說明（英文）, type: text }
 
   - name: resources
-    label: 教學與科普
+    label: 教學科普
     type: file
     path: data/resources.yaml
     list: true
@@ -125,3 +133,22 @@ content:
       - { name: desc_zh, label: 說明（中文）, type: text }
       - { name: desc_en, label: 說明（英文）, type: text }
       - { name: url, label: 連結, type: string }
+
+  - name: publications
+    label: 期刊論文（手動清單）
+    type: file
+    path: data/publications_manual.json
+    fields:
+      - { name: note, label: 說明, type: text }
+      - name: items
+        label: 論文
+        type: object
+        list: true
+        fields:
+          - { name: year, label: 年份, type: number, required: true }
+          - { name: authors, label: "作者（Huang, M. Z.; Shiea, J.* 這種格式，通訊作者後面加 *）", type: string, required: true }
+          - { name: title, label: 標題, type: string }
+          - { name: journal, label: "期刊縮寫（例如 Anal. Chem.）", type: string, required: true }
+          - { name: volume, label: 卷, type: string }
+          - { name: pages, label: 頁碼或文章編號, type: string }
+          - { name: doi, label: "DOI（例如 10.1021/acs.analchem.xxxx，不含 https://doi.org/）", type: string }
