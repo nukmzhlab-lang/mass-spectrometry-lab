@@ -151,7 +151,7 @@ html[lang^=en] .points{--pt-w:12em}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero-actions a{padding:12px 26px;border-radius:999px;font-weight:800}
 .hero-actions .b1{background:var(--coral);color:#fff}.hero-actions .b2{border:1px solid rgba(255,255,255,.5);color:#fff}
 .hero-actions a:focus-visible,.news-row:focus-visible,.rflow a:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
-html[lang^=en] .hx h1{font-size:clamp(2.1rem,4.2vw,3.6rem);line-height:1.15}html[lang^=en] .values{letter-spacing:.06em}
+html[lang^=en] .hx h1{font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.15}html[lang^=en] .values{letter-spacing:.06em}
 .sec{padding:96px 0}.sec h2{margin:0 0 10px;font-size:clamp(1.7rem,3vw,2.3rem);color:var(--navy)}
 .sec-intro{color:var(--muted);max-width:640px;margin:0 0 40px}
 .rflow{display:grid;grid-template-columns:repeat(5,1fr);position:relative;margin-top:10px}

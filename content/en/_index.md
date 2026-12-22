@@ -1,9 +1,9 @@
 ---
 title: Home
-headline_lines: ["Innovating mass spectrometry", "for real-world problems"]
+headline_lines: ["See the molecules.", "Find the answers."]
 values: [Simple, Fast, Real-time, Reliable, Green]
-lead_lines: ["From ion source design to AI automation,", "we build sample-to-answer mass spectrometry platforms."]
-description: From ion source design to AI automation, we build sample-to-answer mass spectrometry platforms.
+lead_lines: ["From ion source design to AI automation,", "we build fast, reliable mass spectrometry platforms."]
+description: From ion source design to AI automation, we build fast, reliable mass spectrometry platforms.
 hero_alt: Illustration of electrospray droplets, ionized molecules and a mass spectrum, with the structures of caffeine, melamine and dibutyl phthalate
 research_intro: The AIMS research blueprint links sampling, sample preparation, fast separation, ionization and ion transfer, integrated into complete platforms through AI and automation.
 about_title: From sample to answer
