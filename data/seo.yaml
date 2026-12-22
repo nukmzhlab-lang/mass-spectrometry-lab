@@ -42,7 +42,7 @@ zh-tw:
 en:
   _index.md:
     title: Mass Spectrometry Lab | National University of Kaohsiung | Min-Zong Huang
-    description: Dr. Min-Zong Huang's mass spectrometry lab at National University of Kaohsiung, Taiwan: ambient ionization mass spectrometry (AIMS), ion source design and AI automation.
+    description: Dr. Min-Zong Huang's mass spectrometry lab at National University of Kaohsiung, Taiwan, working on ambient ionization mass spectrometry (AIMS), ion source design and AI automation.
   about.md:
     title: About | Mass Spectrometry Lab, NUK
     description: Mass spectrometry and separation chemistry, from ion source design and system integration to method development, guided by our AIMS research blueprint.
@@ -54,7 +54,7 @@ en:
     description: Novel ionization and ion transfer, smart sampling, fast separation, AI spectral interpretation and automation, and real-world applications of mass spectrometry.
   members.md:
     title: People | Mass Spectrometry Lab, NUK
-    description: Members of Dr. Min-Zong Huang's mass spectrometry lab at National University of Kaohsiung: graduate students and undergraduate researchers.
+    description: Members of Dr. Min-Zong Huang's mass spectrometry lab at National University of Kaohsiung, including graduate students and undergraduate researchers.
   publications.md:
     title: Publications | Min-Zong Huang, Mass Spectrometry
     description: Journal articles, books, patents and awards by Dr. Min-Zong Huang on ion sources, ambient ionization and chromatographic mass spectrometry.
