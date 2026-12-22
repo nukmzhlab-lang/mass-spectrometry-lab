@@ -23,15 +23,6 @@ tool | 中期研發 | 研發設計智慧取樣與快速分離模組。
 ai-automation | 長期整合 | 自主創新整合離子傳輸與整合式質譜系統。
 {{< /points >}}
 
-## 標誌設計 {icon="spark"}
-
-{{< video "video/logo-peakm.mp4" "video/logo-peakm.jpg" "主標誌「峰形 M」動畫（按播放列可開聲音）" >}}
-
-{{< points >}}
-instruments | 峰形 M | 主標誌。兩座並列的質譜峰組成字母 M，代表 Mass Spectrometry；底下的刻度是質荷比（m/z）軸。右側珊瑚紅的小峰，代表我們想找到的那一個微量、但關鍵的訊號；上方的星芒則是新想法被「游離」出來的瞬間。
-ionization | 泰勒錐 | 輔助標誌。電噴灑游離（ESI）時，液體在毛細管尖端被拉成的錐形，下方是帶電液滴。它代表實驗室最核心的專長：自行設計游離源。
-{{< /points >}}
-
-{{< logo-pair >}}
-
 [認識主持人 →]({{< relref "pi" >}})
+
+{{< logo-note >}}**關於標誌**：兩座質譜峰組成字母 M，代表 Mass Spectrometry；右側珊瑚紅的小峰，是我們想找到的那個微量但關鍵的訊號。{{< /logo-note >}}

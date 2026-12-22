@@ -23,15 +23,6 @@ tool | Mid term | Design and development: smart sampling and fast separation mod
 ai-automation | Long term | Independent integration: ion transfer and integrated MS systems.
 {{< /points >}}
 
-## Our logo {icon="spark"}
-
-{{< video "video/logo-peakm.mp4" "video/logo-peakm.jpg" "The Peak M logo animation (use the controls to turn on sound)" >}}
-
-{{< points >}}
-instruments | Peak M | Primary mark. two mass spectral peaks form the letter M for Mass Spectrometry, sitting on an m/z axis. The small coral peak on the right stands for the trace but decisive signal we are looking for, and the spark above it marks the moment a new idea is "ionized".
-ionization | Taylor cone | Secondary mark. the cone a liquid forms at the capillary tip during electrospray ionization (ESI), releasing charged droplets. It stands for the lab’s core expertise: designing our own ion sources.
-{{< /points >}}
-
-{{< logo-pair >}}
-
 [Meet the PI →]({{< relref "pi" >}})
+
+{{< logo-note >}}**About our logo:** two mass spectral peaks form the letter M for Mass Spectrometry; the small coral peak on the right is the trace but decisive signal we are looking for.{{< /logo-note >}}
