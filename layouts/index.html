@@ -9,7 +9,7 @@
     {{- $peak := `<svg class="hl-peak" viewBox="0 0 100 16" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 14H38C43 14 45 2 50 2S57 14 62 14H100"/></svg>` -}}
     <h1>{{ range .Params.headline_lines }}<span>{{ . | htmlEscape | replaceRE `\[([^\]]+)\]` `<em class="hl-c">$1</em>` | replaceRE `\{([^}]+)\}` (printf `<em class="hl-r">$1%s</em>` $peak) | safeHTML }}</span>{{ end }}</h1>
     {{ with .Params.values }}<ul class="values">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
-    <p class="lead">{{ range .Params.lead_lines }}<span class="nb">{{ . }}</span>{{ end }}</p>
+    <p class="lead">{{ range $i, $l := .Params.lead_lines }}{{ if and $i (eq $lang "en") }} {{ end }}<span class="nb">{{ $l }}</span>{{ end }}</p>
     <div class="hero-actions">
       <a class="b1" href="{{ partial "link.html" "research" }}">{{ i18n "nav_research" }}</a>
       <a class="b2" href="{{ partial "link.html" "join" }}">{{ i18n "join_cta" }}</a>

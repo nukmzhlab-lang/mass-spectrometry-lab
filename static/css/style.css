@@ -193,3 +193,4 @@ html[lang^=en] .hx h1{font-size:clamp(2.1rem,6vw,4.8rem);line-height:1.18}html[l
 @media(max-width:900px){.ha .container{padding:40px 0 340px}}
 @media(max-width:560px){.hx h1{font-size:clamp(2.9rem,14vw,3.6rem)}html[lang^=en] .hx h1{font-size:clamp(1.8rem,8.6vw,2.6rem)}html[lang^=en] .hx h1 span{white-space:nowrap}
 .values{font-size:1rem;letter-spacing:.14em}.values li+li:before{margin:0 10px 3px 6px}.ha .lead{font-size:.95rem}html[lang^=en] .ha .lead .nb{display:inline}.mark-line{width:96px;height:22px}}
+.hl-peak{bottom:-.3em;height:.32em}.hx h1 span+span{margin-top:.04em}
