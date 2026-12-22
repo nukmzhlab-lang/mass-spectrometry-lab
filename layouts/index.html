@@ -28,7 +28,7 @@
 </div></section>
 
 <section class="sec s2a"><div class="container split2">
-  <img src="{{ printf "images/illustrations/aims-blueprint-%s.svg" (cond (eq $lang "en") "en" "zh") | relURL }}" alt="AIMS research blueprint" loading="lazy">
+  <img src="{{ printf "images/illustrations/aims-blueprint-%s.svg" (cond (eq $lang "en") "en" "zh") | relURL }}" alt="{{ cond (eq $lang "en") "Ambient ionization mass spectrometry (AIMS) research blueprint" "常壓游離質譜（AIMS）研究藍圖" }}" loading="lazy">
   <div><h2>{{ .Params.about_title }}</h2>{{ .Content }}
   <a class="more" href="{{ partial "link.html" "about" }}">{{ i18n "more" }}</a></div>
 </div></section>

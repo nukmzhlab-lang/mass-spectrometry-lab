@@ -11,9 +11,9 @@ description: 以質譜與分離化學為核心，推動新穎質譜技術從基�
 
 ## 研究藍圖 {icon="map"}
 
-{{< img "images/illustrations/aims-blueprint-zh.svg" "AIMS 研究藍圖" >}}
+{{< img "images/illustrations/aims-blueprint-zh.svg" "常壓游離質譜（AIMS）研究藍圖" >}}
 
-以 Sample-to-Answer 為核心，整合「智慧採樣、綠色前處理、快速分離、多模式游離、高效率離子傳輸、質譜偵測與 AI 資料判讀」，從關鍵分析技術開發，邁向 AI 輔助的自動化整合式快速質譜平台。
+AIMS 是常壓游離質譜（Ambient Ionization Mass Spectrometry）的縮寫。研究藍圖以 Sample-to-Answer 為核心，整合「智慧採樣、綠色前處理、快速分離、多模式游離、高效率離子傳輸、質譜偵測與 AI 資料判讀」，從關鍵分析技術開發，邁向 AI 輔助的自動化整合式快速質譜平台。
 
 ## 發展規劃 {icon="clock"}
 
