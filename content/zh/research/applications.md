@@ -1,5 +1,6 @@
 ---
 title: "真實場域應用"
+footer: "真實場域應用"
 short: "場域應用"
 kicker: "Real-world Applications"
 description: "將質譜平台應用於食品安全、毒藥物、生醫、刑事鑑識、材料與環境監測。"

@@ -1,5 +1,6 @@
 ---
 title: "新穎游離與離子傳輸技術"
+footer: "新穎游離技術"
 short: "游離與離子傳輸"
 kicker: "Ionization & Ion Transfer"
 description: "開發新穎游離源與高效率離子傳輸介面，提升質譜分析的靈敏度、穩定性與應用彈性。"

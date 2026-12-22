@@ -1,5 +1,6 @@
 ---
 title: "快速分離與整合式儀器開發"
+footer: "快速分離整合"
 short: "快速分離"
 kicker: "Fast Separation & Instrumentation"
 description: "結合短管柱 GC、LC 與 TLC 的快速分離，建立高通量、可自主製造的分析系統。"

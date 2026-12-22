@@ -115,3 +115,12 @@ a.news-item:hover strong{color:var(--blue)}
 .nav-ic{display:none}
 @media(max-width:900px){.navlinks a{display:flex;align-items:center;gap:12px}.nav-ic{display:block;flex:none;color:var(--coral)}.navlinks a.active .nav-ic{color:var(--navy)}}
 .pub-item .pub-note{margin:.35em 0 0;color:var(--muted);font-size:.92rem}.pubs.featured .pub-item{margin-bottom:20px}
+/* 頁尾：每行一個圖示，對齊一致 */
+.footer-head{display:block;color:#fff;font-size:1rem;margin-bottom:12px;letter-spacing:.02em}
+.footer-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.footer-list li,.footer-list a{display:flex;align-items:flex-start;gap:10px;line-height:1.5}
+.footer-list .ic{flex:none;width:18px;height:18px;margin-top:2px;color:var(--coral)}
+.footer-list a:hover span{color:#fff;text-decoration:underline}
+.footer-brand .footer-logo{margin:0}
+@media(max-width:900px){footer{padding:40px 0}.footer-grid{gap:26px}}
+.footer-grid{grid-template-columns:1fr 1fr 1.4fr}@media(max-width:900px){.footer-grid{grid-template-columns:1fr}}

@@ -1,5 +1,6 @@
 ---
 title: "AI 圖譜解析與自動化平台"
+footer: "AI 圖譜解析"
 short: "AI 與自動化"
 kicker: "AI & Automation"
 description: "以自動化與 AI 圖譜判讀串聯樣品處理、儀器分析與結果輸出，縮短由樣品到決策的流程。"

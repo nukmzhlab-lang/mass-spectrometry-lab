@@ -1,5 +1,6 @@
 ---
 title: "智慧取樣與樣品前處理"
+footer: "智慧取樣處理"
 short: "取樣與前處理"
 kicker: "Sampling & Sample Preparation"
 description: "整合取樣、濃縮與快速進樣，讓固體、液體、氣體與氣膠樣品都能直接分析。"
