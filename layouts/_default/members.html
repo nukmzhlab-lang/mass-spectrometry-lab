@@ -11,11 +11,12 @@
   </a>
   {{- end }}
 
-  {{- range $grp := slice (dict "role" "master" "k" "masters") (dict "role" "undergrad" "k" "undergrads") (dict "role" "assistant" "k" "assistants") }}
-    {{- $people := sort (where $current "role" $grp.role) "enroll_year" "asc" }}
+  {{- range $grp := slice (dict "role" "master" "k" "masters" "size" "lg") (dict "role" "undergrad" "k" "undergrads" "size" "sm") (dict "role" "assistant" "k" "assistants" "size" "lg") }}
+    {{- /* 年級高的在前（入學年早），同年級依中文姓名排序 */ -}}
+    {{- $people := sort (sort (where $current "role" $grp.role) "name_zh") "enroll_year" "asc" }}
     {{- if $people }}
     <h2 class="group-title">{{ i18n $grp.k }}</h2>
-    <div class="member-grid">
+    <div class="member-grid {{ $grp.size }}">
       {{- range $people }}{{ partial "member-card.html" (dict "m" . "lang" $lang) }}{{ end }}
     </div>
     {{- end }}

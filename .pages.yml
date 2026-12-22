@@ -22,7 +22,15 @@ content:
             - { value: undergrad, label: 專題生 }
             - { value: assistant, label: 研究助理 }
       - { name: enroll_year, label: 入學學年（西元，例如 2026）, type: number, required: true }
-      - { name: photo, label: 照片（直式 3:4）, type: image }
+      - { name: photo, label: 照片（生活照即可，網站會自動裁切：碩士生 4:5、專題生正方形）, type: image }
+      - name: photo_pos
+        label: 照片裁切時保留哪裡（臉在照片上方選「上」）
+        type: select
+        options:
+          values:
+            - { value: top, label: 上 }
+            - { value: center, label: 中 }
+            - { value: bottom, label: 下 }
       - { name: direction_zh, label: 實驗方向（中文一行）, type: string }
       - { name: direction_en, label: 實驗方向（英文一行）, type: string }
       - name: topics

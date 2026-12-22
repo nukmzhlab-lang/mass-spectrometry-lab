@@ -85,3 +85,16 @@ a.news-item:hover strong{color:var(--blue)}
 .resource-logo{width:64px;height:64px;border-radius:16px;display:block;margin-bottom:10px;box-shadow:0 6px 16px rgba(22,35,58,.15)}
 .group-note{color:var(--muted);max-width:820px;margin:-6px 0 18px}.group-note a{color:var(--blue);font-weight:700;text-decoration:underline}
 .cta .btn.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}.cta .btn.alt:hover{background:#fff;color:var(--navy)}.cta .actions{margin-top:0}
+
+/* 成員卡片：碩士生大卡（4:5），專題生小卡（1:1、一排四位） */
+.member-grid.lg{grid-template-columns:repeat(3,1fr);gap:24px}
+.member-grid.lg .member img{aspect-ratio:4/5}
+.member-grid.sm{grid-template-columns:repeat(4,1fr);gap:16px}
+.member-grid.sm .member{padding:10px}
+.member-grid.sm .member img{aspect-ratio:1/1}
+.member-grid.sm .member h3{font-size:1rem}
+.member-grid.sm .member .grade{font-size:.78rem;padding:1px 10px}
+.member-grid.sm .member .direction{font-size:.82rem;line-height:1.5}
+.member img.ph{object-fit:contain;padding:18%;background:var(--ice)}
+@media(max-width:900px){.member-grid.lg{grid-template-columns:1fr 1fr}.member-grid.sm{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.member-grid.lg{grid-template-columns:1fr 1fr;gap:14px}.member-grid.sm{grid-template-columns:1fr 1fr;gap:12px}}
