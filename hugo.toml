@@ -12,6 +12,8 @@ timeZone = "Asia/Taipei"
   phoneExt = "6722"
   orcid = "0000-0001-8370-8394"
   scholar = "https://scholar.google.com.tw/citations?user=EhdQ5A0AAAAJ"
+  # Google Search Console 驗證：拿到「HTML 標記」的 content 值後貼在這裡（例如 "abc123..."），留空就不輸出
+  googleSiteVerification = ""
   seeingMolecules = "https://minzong38-coder.github.io/seeing-molecules/"
   heroImage = "images/illustrations/hero.svg"
 
@@ -25,6 +27,7 @@ timeZone = "Asia/Taipei"
     [languages.zh-tw.params]
       description = "國立高雄大學應用化學系質譜技術創新與應用實驗室：發展簡單、快速、即時、可靠、綠色的整合式質譜技術，推進 Sample-to-Answer 真實場域分析。"
       department = "國立高雄大學 應用化學系"
+      seoBrand = "高雄大學質譜實驗室"
       address = "81148 高雄市楠梓區高雄大學路 700 號 國立高雄大學 應用化學系"
       # 頁尾與聯絡頁顯示用：第一行單位、第二行地址；每一段不會從中間斷開
       address_lines = [["國立高雄大學", "應用化學系"], ["81148 高雄市楠梓區", "高雄大學路 700 號"]]
@@ -37,6 +40,7 @@ timeZone = "Asia/Taipei"
     [languages.en.params]
       description = "Mass Spectrometry Technology Innovation and Applications Laboratory, Department of Applied Chemistry, National University of Kaohsiung."
       department = "Department of Applied Chemistry, National University of Kaohsiung"
+      seoBrand = "Mass Spectrometry Lab, NUK"
       address = "Department of Applied Chemistry, National University of Kaohsiung, No. 700, Kaohsiung University Rd., Nanzih District, Kaohsiung 81148, Taiwan"
       address_lines = [["Department of Applied Chemistry,", "National University of Kaohsiung"], ["No. 700, Kaohsiung University Rd.,", "Nanzih District,", "Kaohsiung 81148, Taiwan"]]
 

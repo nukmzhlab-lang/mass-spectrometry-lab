@@ -1,0 +1,36 @@
+{{- /* 結構化資料：首頁放實驗室（Organization），主持人頁放 Person。只用網站上已有的事實。 */ -}}
+{{- $en := eq site.Language.Lang "en" -}}
+{{- $lab := dict
+  "@type" "ResearchOrganization"
+  "@id" (printf "%s#lab" site.Home.Permalink)
+  "name" site.Title
+  "alternateName" (cond $en "質譜技術創新與應用實驗室" "Mass Spectrometry Technology Innovation and Applications Laboratory")
+  "url" site.Home.Permalink
+  "logo" ("images/logo/og-image.png" | absURL)
+  "email" site.Params.email
+  "telephone" site.Params.phone
+  "address" (dict "@type" "PostalAddress" "streetAddress" (cond $en "No. 700, Kaohsiung University Rd., Nanzih District" "高雄大學路 700 號") "addressLocality" (cond $en "Kaohsiung" "高雄市楠梓區") "postalCode" "81148" "addressCountry" "TW")
+  "parentOrganization" (dict "@type" "Organization" "name" (cond $en "Department of Applied Chemistry" "應用化學系") "parentOrganization" (dict "@type" "CollegeOrUniversity" "name" (cond $en "National University of Kaohsiung" "國立高雄大學")))
+  "knowsAbout" (cond $en (slice "Mass spectrometry" "Ambient ionization mass spectrometry" "Ionization source design" "Separation chemistry") (slice "質譜" "常壓游離質譜" "游離源設計" "分離化學"))
+  "sameAs" (slice (printf "https://orcid.org/%s" site.Params.orcid) site.Params.scholar)
+-}}
+{{- $pi := dict
+  "@type" "Person"
+  "@id" (printf "%s#pi" site.Home.Permalink)
+  "name" (cond $en "Min-Zong Huang" "黃明宗")
+  "alternateName" (cond $en "黃明宗" "Min-Zong Huang")
+  "jobTitle" (cond $en "Assistant Professor" "助理教授")
+  "worksFor" (dict "@id" (printf "%s#lab" site.Home.Permalink))
+  "affiliation" (dict "@type" "CollegeOrUniversity" "name" (cond $en "National University of Kaohsiung" "國立高雄大學"))
+  "alumniOf" (dict "@type" "CollegeOrUniversity" "name" (cond $en "National Sun Yat-sen University" "國立中山大學"))
+  "email" site.Params.email
+  "identifier" (printf "https://orcid.org/%s" site.Params.orcid)
+  "sameAs" (slice (printf "https://orcid.org/%s" site.Params.orcid) site.Params.scholar)
+-}}
+{{- if .IsHome }}
+{{- $lab = merge $lab (dict "employee" $pi) }}
+<script type="application/ld+json">{{ merge (dict "@context" "https://schema.org") $lab | jsonify | safeJS }}</script>
+{{- else if eq .Layout "pi" }}
+{{- $pi = merge $pi (dict "url" .Permalink "worksFor" $lab) }}
+<script type="application/ld+json">{{ merge (dict "@context" "https://schema.org") $pi | jsonify | safeJS }}</script>
+{{- end }}
