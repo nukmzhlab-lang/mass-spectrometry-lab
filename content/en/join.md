@@ -6,7 +6,7 @@ description: We welcome students passionate about analytical chemistry, instrume
 ## Why join us {icon="star"}
 
 {{< points >}}
-tool | Know the instrument | We design, machine and assemble our own ion sources and sampling devices, and the PI holds 13 patents. You will see what happens inside a mass spectrometer.
+tool | Know the instrument | We design, machine and assemble our own ion sources and sampling devices. You will see what happens inside a mass spectrometer.
 collaboration | Industry-relevant | The PI previously served as an industrial R&D manager. Our projects start from real analytical needs, and the training resembles industrial R&D.
 sprout | Real involvement | The lab was founded recently, so every member takes part in building instruments and methods from the ground up.
 {{< /points >}}
