@@ -196,3 +196,8 @@ html[lang^=en] .hx h1{font-size:clamp(2.1rem,6vw,4.8rem);line-height:1.18}html[l
 .hl-peak{bottom:-.3em;height:.32em}.hx h1 span+span{margin-top:.04em}
 @media(min-width:561px){html[lang^=en] .hx h1{font-size:clamp(2.1rem,4.1vw,3.5rem)}}
 @media(max-width:900px){.ha .art{width:720px;max-width:none;height:auto;left:auto;right:0;top:auto;bottom:0}}
+/* 成員卡：級別＋研究組別標籤 */
+.m-badges{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:.3em 0}
+.m-badges .grade{margin:0}.mgroup{display:inline-block;border-radius:999px;padding:2px 12px;font-weight:800;font-size:.85rem}
+.g-tech{background:#e3e8f1;color:var(--navy)}.g-method{background:#dff3f6;color:#1f7f8c}.g-app{background:#fde8e3;color:#c23f2a}
+.member .m-badges .grade{background:#f1ede4;color:#4a5568}

@@ -5,7 +5,7 @@ kicker: Principal Investigator
 name: Dr. Min-Zong Huang
 position: Assistant Professor, Department of Applied Chemistry, National University of Kaohsiung
 description: Mass spectrometry and separation chemistry, with a long-standing focus on the design, development, integration and fabrication of ionization sources.
-photo: ""
+photo: images/members/pi-huang.jpg
 ---
 ## Biography {icon="about"}
 
