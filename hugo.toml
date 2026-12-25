@@ -15,7 +15,7 @@ timeZone = "Asia/Taipei"
   # Google Search Console 驗證：拿到「HTML 標記」的 content 值後貼在這裡（例如 "abc123..."），留空就不輸出
   googleSiteVerification = ""
   seeingMolecules = "https://minzong38-coder.github.io/seeing-molecules/"
-  heroImage = "images/illustrations/hero.svg"
+  heroImage = "images/illustrations/hero-a.svg"
 
 [languages]
   [languages.zh-tw]

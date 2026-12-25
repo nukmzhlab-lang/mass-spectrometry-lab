@@ -31,6 +31,14 @@ content:
             - { value: top, label: 上 }
             - { value: center, label: 中 }
             - { value: bottom, label: 下 }
+      - name: group
+        label: 研究組別
+        type: select
+        options:
+          values:
+            - { value: tech, label: 技術開發 }
+            - { value: method, label: 方法開發 }
+            - { value: app, label: 分析應用 }
       - { name: direction_zh, label: 實驗方向（中文一行）, type: string }
       - { name: direction_en, label: 實驗方向（英文一行）, type: string }
       - name: topics

@@ -4,7 +4,7 @@
   {{- $pos := index (dict "top" "center 15%" "center" "center 40%" "bottom" "center 80%") ($m.photo_pos | default "center") | default "center 40%" }}
   <img class="{{ if not $m.photo }}ph{{ end }}" src="{{ ($m.photo | default "images/members/placeholder.svg") | relURL }}" alt="{{ $m.name_zh }}" loading="lazy" style="object-position:{{ $pos | safeCSS }}">
   <h3>{{ partial "tr" (dict "o" $m "k" "name" "lang" $lang) }}{{ if and (ne $lang "en") $m.name_en }} <small>{{ $m.name_en }}</small>{{ end }}</h3>
-  {{ with partial "grade.html" (dict "m" $m) }}<p class="grade">{{ . }}</p>{{ end }}
+  <div class="m-badges">{{ with partial "grade.html" (dict "m" $m) }}<span class="grade">{{ . }}</span>{{ end }}{{ with $m.group }}<span class="mgroup g-{{ . }}">{{ i18n (printf "group_%s" .) }}</span>{{ end }}</div>
   {{ with partial "tr" (dict "o" $m "k" "direction" "lang" $lang) }}<p class="direction">{{ . }}</p>{{ end }}
   {{ with $m.topics }}<div class="tags">{{ range . }}{{ with site.GetPage (printf "/research/%s" .) }}<a class="tag" href="{{ .RelPermalink }}">{{ .Params.short | default .Title }}</a>{{ end }}{{ end }}</div>{{ end }}
 </article>

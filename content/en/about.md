@@ -11,9 +11,9 @@ We emphasize addressing real-world needs through analytical technologies. Our pl
 
 ## Research blueprint {icon="map"}
 
-{{< img "images/illustrations/aims-blueprint-en.svg" "AIMS research blueprint" >}}
+{{< img "images/illustrations/aims-blueprint-en.svg" "Ambient ionization mass spectrometry (AIMS) research blueprint" >}}
 
-Centered on the sample-to-answer concept, we integrate smart sampling, green sample preparation, fast separation, multimode ionization, efficient ion transfer, mass spectrometric detection and AI-assisted data interpretation.
+AIMS stands for ambient ionization mass spectrometry. Centered on the sample-to-answer concept, we integrate smart sampling, green sample preparation, fast separation, multimode ionization, efficient ion transfer, mass spectrometric detection and AI-assisted data interpretation.
 
 ## Roadmap {icon="clock"}
 

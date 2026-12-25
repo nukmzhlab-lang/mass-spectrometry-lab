@@ -3,6 +3,7 @@
 # enroll_year：入學的「學年起始西元年」，例如 2026 年 9 月入學填 2026。
 #   級別（碩一、碩二、大三…）會依今天日期自動計算，每年 8 月自動升級。
 # graduated：畢業西元年。填了就會移到「校友」區，並顯示去向。
+# group：研究組別 tech（技術開發）、method（方法開發）、app（分析應用），會顯示成卡片上的彩色標籤
 # photo：照片（生活照即可），放在 static/images/members/，這裡填 images/members/檔名.jpg
 #   網站會固定比例裁切（碩士生 4:5、專題生正方形）。photo_pos：裁切保留 top / center / bottom，預設 center。
 # 範例（刪掉開頭的 # 即可使用）：
@@ -21,83 +22,95 @@
   name_en: ""
   role: master
   enroll_year: 2025
-  direction_zh: ""
+  group: tech
+  direction_zh: 常壓游離結合快速氣相層析之質譜技術開發與應用
   direction_en: ""
-  photo: ""
+  photo: images/members/chen-guan-lin.jpg
 - name_zh: 劉品安
   name_en: ""
   role: master
   enroll_year: 2026
-  direction_zh: ""
+  group: method
+  direction_zh: 微珠式樣品前處理結合常壓游離質譜之方法開發與應用
   direction_en: ""
-  photo: ""
+  photo: images/members/liu-pin-an.jpg
 - name_zh: 江宇倫
   name_en: ""
   role: master
   enroll_year: 2026
-  direction_zh: ""
+  group: tech
+  direction_zh: 感應加熱熱脫附電噴灑游離質譜（IHTD-TDESI）於聚合物熱裂解分析
   direction_en: ""
-  photo: ""
+  photo: images/members/jiang-yu-lun.jpg
 - name_zh: 許庭瑜
   name_en: ""
   role: master
   enroll_year: 2026
-  direction_zh: ""
+  group: method
+  direction_zh: 常壓游離質譜於文化資產分析之方法開發
   direction_en: ""
-  photo: ""
+  photo: images/members/hsu-ting-yu.jpg
 - name_zh: 高仕原
   name_en: ""
   role: master
   enroll_year: 2026
-  direction_zh: ""
+  group: tech
+  direction_zh: 毛細管電漿游離質譜技術於非極性樣品分析
   direction_en: ""
-  photo: ""
+  photo: images/members/kao-shih-yuan.jpg
 - name_zh: 吳思叡
   name_en: ""
   role: undergrad
   enroll_year: 2024
-  direction_zh: ""
+  group: app
+  direction_zh: 微珠預濃縮結合常壓游離質譜於環境汙染物分析
   direction_en: ""
-  photo: ""
+  photo: images/members/wu-si-rui.jpg
 - name_zh: 唐以諾
   name_en: ""
   role: undergrad
   enroll_year: 2024
-  direction_zh: ""
+  group: tech
+  direction_zh: 薄層層析（TLC）快速分離與質譜偵測介面開發
   direction_en: ""
-  photo: ""
+  photo: images/members/tang-yi-nuo.jpg
 - name_zh: 張凱閎
   name_en: ""
   role: undergrad
   enroll_year: 2024
-  direction_zh: ""
+  group: tech
+  direction_zh: 以電噴灑游離（ESI）為基礎的電控進樣系統開發
   direction_en: ""
-  photo: ""
+  photo: images/members/chang-kai-hong.jpg
 - name_zh: 施冠宇
   name_en: ""
   role: undergrad
   enroll_year: 2024
-  direction_zh: ""
+  group: tech
+  direction_zh: 微加熱熱脫附系統開發
   direction_en: ""
-  photo: ""
+  photo: images/members/shih-guan-yu.jpg
 - name_zh: 楊政儒
   name_en: ""
   role: undergrad
   enroll_year: 2024
-  direction_zh: ""
+  group: tech
+  direction_zh: 以電噴灑游離（ESI）為基礎的直接質譜檢測介面開發
   direction_en: ""
-  photo: ""
+  photo: images/members/yang-zheng-ru.jpg
 - name_zh: 詹歆婕
   name_en: ""
   role: undergrad
   enroll_year: 2024
-  direction_zh: ""
+  group: method
+  direction_zh: 揮發性化學物質即時鑑測方法開發
   direction_en: ""
-  photo: ""
+  photo: images/members/chan-hsin-chieh.jpg
 - name_zh: 陳舒圓
   name_en: ""
   role: undergrad
   enroll_year: 2024
-  direction_zh: ""
+  group: app
+  direction_zh: 常壓游離質譜於文化資產染料之快速鑑別與分析
   direction_en: ""
-  photo: ""
+  photo: images/members/chen-shu-yuan.jpg

@@ -5,7 +5,7 @@ kicker: Principal Investigator
 name: 黃明宗 博士
 position: 助理教授｜國立高雄大學應用化學系
 description: 專長為質譜與分離化學，長期投入質譜游離源的設計、開發、整合與製造。
-photo: ""
+photo: images/members/pi-huang.jpg
 ---
 ## 簡介 {icon="about"}
 

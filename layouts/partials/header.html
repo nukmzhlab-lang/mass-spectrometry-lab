@@ -12,7 +12,7 @@
 <a class="skip" href="#main">{{ i18n "skip" }}</a>
 <header class="topbar">
   <nav class="container" aria-label="Main">
-    <a class="brand" href="{{ "" | relLangURL }}"><img class="mark" src="{{ "images/logo/icon_color.svg" | relURL }}" alt="" width="44" height="44"><span>{{ cond (eq .Site.Language.Lang "en") "MS Technology Innovation & Applications Lab" .Site.Title }}<small>{{ cond (eq .Site.Language.Lang "en") "National University of Kaohsiung" "Mass Spectrometry Technology Innovation and Applications Laboratory" }}</small></span></a>
+    <a class="brand" href="{{ "" | relLangURL }}"><img class="mark" src="{{ "images/logo/icon_header.svg" | relURL }}" alt="" width="34" height="48"><span class="brand-text"><span class="brand-name">{{ cond (eq .Site.Language.Lang "en") "MS Technology Innovation & Applications Lab" .Site.Title }}</span><small class="brand-dept">{{ .Site.Params.department }}</small></span></a>
     <button class="menu" type="button" aria-label="{{ i18n "menu_open" }}" data-open="{{ i18n "menu_open" }}" data-close="{{ i18n "menu_close" }}" aria-expanded="false" aria-controls="site-nav">☰</button>
     <div class="navlinks" id="site-nav">
       {{- range $nav }}

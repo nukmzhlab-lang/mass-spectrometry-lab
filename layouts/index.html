@@ -1,51 +1,54 @@
 {{ define "main" }}
 {{- $lang := .Site.Language.Lang -}}
-<section class="hero">
-  <div class="container hero-inner">
-    <div class="hero-text">
-      <div class="kicker">{{ .Params.kicker }}</div>
-      <h1>{{ .Params.headline }}<span>{{ .Params.subline }}</span></h1>
-      <p>{{ .Description }}</p>
-      <div class="actions">
-        <a class="btn" href="{{ partial "link.html" "research" }}">{{ i18n "nav_research" }} →</a>
-        <a class="btn alt" href="{{ partial "link.html" "join" }}">{{ i18n "join_cta" }}</a>
-      </div>
+{{- /* 首屏：深色滿版，背景是電噴灑、結構式與質譜圖插圖（static/images/illustrations/hero-a.svg） */ -}}
+<section class="ha hx">
+  <img class="art" src="{{ .Site.Params.heroImage | relURL }}" alt="{{ .Params.hero_alt }}" width="1600" height="900">
+  <div class="container">
+    <div class="mark-row"><svg class="mark-line" viewBox="0 0 120 28" aria-hidden="true"><path d="M2 24H24C30 24 31 6 35 6S40 22 43 22 46 6 50 6 55 24 61 24H74C77 24 78 17 80 17S83 24 86 24H118" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M74 24C77 24 78 17 80 17S83 24 86 24" fill="none" stroke="#E8553D" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+    {{- /* 主標寫法：[字] 變青色；{字} 變珊瑚紅，下方加一條會升起小質譜峰的線 */ -}}
+    {{- $peak := `<svg class="hl-peak" viewBox="0 0 100 16" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 14H38C43 14 45 2 50 2S57 14 62 14H100"/></svg>` -}}
+    <h1>{{ range .Params.headline_lines }}<span>{{ . | htmlEscape | replaceRE `\[([^\]]+)\]` `<em class="hl-c">$1</em>` | replaceRE `\{([^}]+)\}` (printf `<em class="hl-r">$1%s</em>` $peak) | safeHTML }}</span>{{ end }}</h1>
+    {{ with .Params.values }}<ul class="values">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+    <p class="lead">{{ range $i, $l := .Params.lead_lines }}{{ if and $i (eq $lang "en") }} {{ end }}<span class="nb">{{ $l }}</span>{{ end }}</p>
+    <div class="hero-actions">
+      <a class="b1" href="{{ partial "link.html" "research" }}">{{ i18n "nav_research" }}</a>
+      <a class="b2" href="{{ partial "link.html" "join" }}">{{ i18n "join_cta" }}</a>
     </div>
-    <figure class="hero-figure"><img src="{{ .Site.Params.heroImage | relURL }}" alt="{{ .Params.hero_alt }}" width="1200" height="1030"></figure>
   </div>
 </section>
-<section><div class="container">
-  <div class="section-head"><div><div class="eyebrow">AIMS</div><h2>{{ i18n "research_focus" }}</h2></div><p>{{ .Params.research_intro }}</p></div>
-  <div class="grid3 topics">
-  {{- range $i, $p := where .Site.RegularPages "Section" "research" }}
-    <a class="card topic" href="{{ $p.RelPermalink }}">
-      {{ with $p.Params.image }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
-      <div class="num">0{{ add $i 1 }}</div><h3>{{ $p.Title }}</h3><p>{{ $p.Description }}</p>
-    </a>
+
+<section class="sec"><div class="container">
+  <h2>{{ i18n "research_focus" }}</h2>
+  <p class="sec-intro">{{ .Params.research_intro }}</p>
+  <div class="rflow">
+  {{- range $i, $p := sort (where (where .Site.RegularPages "Section" "research") "Kind" "page") "Weight" }}
+    <a href="{{ $p.RelPermalink }}"><span class="dot">{{ add $i 1 }}</span><h3>{{ $p.Title }}</h3><p>{{ $p.Description }}</p></a>
   {{- end }}
   </div>
 </div></section>
 
-<section class="soft"><div class="container split">
-  <div class="aims-figure"><img src="{{ printf "images/illustrations/aims-blueprint-%s.svg" (cond (eq $lang "en") "en" "zh") | relURL }}" alt="AIMS research blueprint" loading="lazy"></div>
-  <div><div class="eyebrow">Sample-to-Answer</div><h2>{{ .Params.about_title }}</h2>{{ .Content }}
-  <a class="more" href="{{ partial "link.html" "about" }}">{{ i18n "more" }} →</a></div>
+<section class="sec s2a"><div class="container split2">
+  <img src="{{ printf "images/illustrations/aims-blueprint-%s.svg" (cond (eq $lang "en") "en" "zh") | relURL }}" alt="{{ cond (eq $lang "en") "Ambient ionization mass spectrometry (AIMS) research blueprint" "常壓游離質譜（AIMS）研究藍圖" }}" loading="lazy">
+  <div><h2>{{ .Params.about_title }}</h2>{{ .Content }}
+  <a class="more" href="{{ partial "link.html" "about" }}">{{ i18n "more" }}</a></div>
 </div></section>
 
-<section><div class="container">
-  <div class="section-head"><div><div class="eyebrow">Publications</div><h2>{{ i18n "featured_pubs" }}</h2></div><p><a class="more" href="{{ partial "link.html" "publications" }}">{{ i18n "nav_publications" }} →</a></p></div>
+<section class="sec"><div class="container">
+  <h2>{{ i18n "featured_pubs" }}</h2>
+  <p class="sec-intro"><a class="more" href="{{ partial "link.html" "publications" }}">{{ i18n "nav_publications" }}</a></p>
   {{ partial "featured-pubs.html" . }}
 </div></section>
 
-<section class="soft"><div class="container">
-  <div class="section-head"><div><div class="eyebrow">News</div><h2>{{ i18n "latest_news" }}</h2></div><p><a class="more" href="{{ partial "link.html" "news" }}">{{ i18n "all_news" }} →</a></p></div>
-  <div class="news">{{ range first 3 (where .Site.RegularPages "Section" "news") }}
-    <a class="news-item" href="{{ .RelPermalink }}"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01" }}</time><div><strong>{{ .Title }}</strong>{{ with .Description }}<br><span class="muted">{{ . }}</span>{{ end }}</div><span class="arrow" aria-hidden="true">→</span></a>
-  {{ end }}</div>
+<section class="sec s2a"><div class="container">
+  <h2>{{ i18n "latest_news" }}</h2>
+  <p class="sec-intro"><a class="more" href="{{ partial "link.html" "news" }}">{{ i18n "all_news" }}</a></p>
+  {{ range first 3 (where .Site.RegularPages "Section" "news") }}
+  <a class="news-row" href="{{ .RelPermalink }}"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01" }}</time><span><strong>{{ .Title }}</strong>{{ with .Description }}<small>{{ . }}</small>{{ end }}</span></a>
+  {{ end }}
 </div></section>
 
-<section class="cta"><div class="container cta-inner">
-  <div><h2>{{ .Params.cta_title }}</h2><p>{{ .Params.cta_text }}</p></div>
-  <div class="actions"><a class="btn" href="{{ partial "link.html" "join" }}">{{ i18n "join_cta" }} →</a><a class="btn alt" href="{{ partial "link.html" "collaboration" }}">{{ i18n "nav_collab" }} →</a></div>
+<section class="sec cta-a"><div class="container">
+  <h2>{{ .Params.cta_title }}</h2><p>{{ .Params.cta_text }}</p>
+  <div class="hero-actions"><a class="b1" href="{{ partial "link.html" "join" }}">{{ i18n "join_cta" }}</a><a class="b2" href="{{ partial "link.html" "collaboration" }}">{{ i18n "nav_collab" }}</a></div>
 </div></section>
 {{ end }}

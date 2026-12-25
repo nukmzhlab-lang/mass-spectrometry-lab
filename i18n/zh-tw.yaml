@@ -51,3 +51,6 @@ nav_collab: 產學合作
 contact_phone: 聯絡電話
 contact_phone_display: 07-591-6722
 contact_phone_ext: （校內分機 {{ . }}）
+group_tech: 技術開發
+group_method: 方法開發
+group_app: 分析應用
