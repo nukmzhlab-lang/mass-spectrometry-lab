@@ -66,12 +66,12 @@
   },
   {
    "year": 2022,
-   "authors": "Cheng, S. Y.; Lin, H. J.; Lee, C. Y.; Huang, M. Z.; Shiea, J.*",
-   "title": "Gas Chromatography Combined with Flame-Induced Atmospheric Pressure Chemical Ionization Mass Spectrometry for the Analysis of Volatile Compounds",
+   "authors": "Cheng, S. C.; Lin, H. J.; Lee, C. Y.; Huang, M. Z.; Shiea, J.*",
+   "title": "Gas Chromatography Combined with Flame-Induced Atmospheric Pressure Chemical Ionization Mass Spectrometry for the Analysis of Fatty Acid Methyl Esters and Saturated Hydrocarbons",
    "journal": "Anal. Chim. Acta",
    "volume": "1200",
    "pages": "339611",
-   "doi": ""
+   "doi": "10.1016/j.aca.2022.339611"
   },
   {
    "year": 2022,
@@ -192,8 +192,8 @@
   },
   {
    "year": 2013,
-   "authors": "Kononikhin, A.; Huang, M. Z.; Popov, I.; Kukaev, E.; Boldyrev, A.; Spasskiy, A.; Leypunskiy, I.; Shiea, J.; Nikolaev, E.*",
-   "title": "Signal enhancement in electrospray laser desorption/ionization mass spectrometry by using black oxide coated metal target and relatively low laser fluence",
+   "authors": "Kononikhin, A.; Huang, M. Z.; Popov, I.; Kostyukevich, Y.; Kukaev, E.; Boldyrev, A.; Spasskiy, A.; Leypunskiy, I.; Shiea, J.; Nikolaev, E.*",
+   "title": "Signal enhancement in electrospray laser desorption/ionization mass spectrometry by using a black oxide-coated metal target and a relatively low laser fluence",
    "journal": "Eur. J. Mass Spectrom.",
    "volume": "19",
    "pages": "247–252",
@@ -201,7 +201,7 @@
   },
   {
    "year": 2012,
-   "authors": "Chen, S. C.; Huang, M. Z.; Wu, L. C.; Chou, C. C.; Cheng, N. C.; Jhang, S. S.; Shiea, J.*",
+   "authors": "Cheng, S. C.; Huang, M. Z.; Wu, L. C.; Chou, C. C.; Cheng, C. N.; Jhang, S. S.; Shiea, J.*",
    "title": "Building Blocks for the Development of an Interface for High-Throughput Thin Layer Chromatography/Ambient Mass Spectrometric Analysis: A Green Methodology",
    "journal": "Anal. Chem.",
    "volume": "84",
@@ -210,10 +210,10 @@
   },
   {
    "year": 2012,
-   "authors": "Huang, M. Z.; Jang, S. S.; Cho, Y. T.; Cheng, C. N.; Shiea, J.*",
-   "title": "Ambient Molecular Imaging by Electrospray Laser Desorption Ionization Mass Spectrometry",
+   "authors": "Huang, M. Z.; Cheng, S. C.; Jhang, S. S.; Chou, C. C.; Cheng, C. N.; Shiea, J.*; Popov, I. A.; Nikolaev, E. N.",
+   "title": "Ambient Molecular Imaging of Dry Fungus Surface by Electrospray Laser Desorption Ionization Mass Spectrometry",
    "journal": "Int. J. Mass Spectrom.",
-   "volume": "325",
+   "volume": "325-327",
    "pages": "172",
    "doi": "10.1016/j.ijms.2012.06.015"
   },
