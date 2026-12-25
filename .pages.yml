@@ -85,7 +85,8 @@ content:
       - { name: title, label: 標題, type: string, required: true }
       - { name: date, label: 日期, type: date, required: true }
       - { name: description, label: 一句話摘要, type: string }
-      - { name: image, label: 圖片, type: image }
+      - { name: image, label: 主圖（團體照）, type: image }
+      - { name: photos, label: 其他照片, type: image, list: true }
       - { name: body, label: 內文, type: rich-text }
 
   - name: news_en
@@ -99,7 +100,8 @@ content:
       - { name: title, label: Title, type: string, required: true }
       - { name: date, label: Date, type: date, required: true }
       - { name: description, label: Summary, type: string }
-      - { name: image, label: Image, type: image }
+      - { name: image, label: Main image, type: image }
+      - { name: photos, label: More photos, type: image, list: true }
       - { name: body, label: Body, type: rich-text }
 
   - name: instruments

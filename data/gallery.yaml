@@ -5,4 +5,28 @@
 #   date: 2026-09-15
 #   caption_zh: 2026 年實驗室合照
 #   caption_en: Lab photo, 2026
-[]
+- image: images/gallery/2026-xmas-group.jpg
+  kind: group
+  date: 2026-12-25
+  caption_zh: 2026 聖誕節交換禮物大合照
+  caption_en: 2026 Christmas gift exchange, group photo
+- image: images/gallery/2026-xmas-1.jpg
+  kind: activity
+  date: 2026-12-25
+  caption_zh: 聖誕節交換禮物
+  caption_en: Christmas gift exchange
+- image: images/gallery/2026-xmas-2.jpg
+  kind: activity
+  date: 2026-12-25
+  caption_zh: 聖誕節交換禮物
+  caption_en: Christmas gift exchange
+- image: images/gallery/2026-xmas-3.jpg
+  kind: activity
+  date: 2026-12-25
+  caption_zh: 聖誕節交換禮物
+  caption_en: Christmas gift exchange
+- image: images/gallery/2026-xmas-4.jpg
+  kind: activity
+  date: 2026-12-25
+  caption_zh: 聖誕節交換禮物
+  caption_en: Christmas gift exchange

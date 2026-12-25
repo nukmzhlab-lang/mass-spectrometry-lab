@@ -31,7 +31,7 @@
 
   {{- $gal := .Site.Data.gallery | default slice }}
   {{- if $gal }}
-  <h2 class="group-title">{{ partial "icon.html" (dict "k" "photo" "class" "h-ic") }}{{ i18n "gallery" }}</h2>
+  <h2 class="group-title" id="gallery">{{ partial "icon.html" (dict "k" "photo" "class" "h-ic") }}{{ i18n "gallery" }}</h2>
   <div class="gallery">
     {{- range sort (sort $gal "date" "desc") "kind" "desc" }}
     <figure class="{{ .kind }}"><img src="{{ .image | relURL }}" alt="{{ partial "tr" (dict "o" . "k" "caption" "lang" $lang) }}" loading="lazy"><figcaption>{{ partial "tr" (dict "o" . "k" "caption" "lang" $lang) }}</figcaption></figure>
