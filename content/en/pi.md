@@ -23,7 +23,7 @@ His work includes more than 30 international journal articles (in *Anal. Chem.*,
 
 - Assistant Professor, Department of Applied Chemistry, National University of Kaohsiung (2026–)
 - Postdoctoral Researcher / Assistant Research Fellow, Department of Chemistry, National Sun Yat-sen University (2008–2011, 2020–2022, 2024–2026)
-- Product Technology Manager, Shang-Wei Co., Ltd. (2022–2024)
+- Product Technology Manager, Sun-Way Co., Ltd. (2022–2024)
 - Postdoctoral Researcher, Research Center for Environmental Medicine, Kaohsiung Medical University (2020)
 - Technical Associate Director / R&D Director, Foxconn M Group (2015–2020)
 - MOST Assistant Research Scholar, Department of Chemistry, National Sun Yat-sen University (2011–2015)
