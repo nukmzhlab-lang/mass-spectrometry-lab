@@ -201,3 +201,8 @@ html[lang^=en] .hx h1{font-size:clamp(2.1rem,6vw,4.8rem);line-height:1.18}html[l
 .m-badges .grade{margin:0}.mgroup{display:inline-block;border-radius:999px;padding:2px 12px;font-weight:800;font-size:.85rem}
 .g-tech{background:#e3e8f1;color:var(--navy)}.g-method{background:#dff3f6;color:#1f7f8c}.g-app{background:#fde8e3;color:#c23f2a}
 .member .m-badges .grade{background:#f1ede4;color:#4a5568}
+/* 團體照／活動照：團體照滿版 16:9，活動照 4:5 一排四張（平板、手機兩張） */
+.gallery{grid-template-columns:repeat(4,1fr)}.gallery figure.group{grid-column:1/-1}.gallery figure.group img{aspect-ratio:16/9}.gallery figure.activity img{aspect-ratio:4/5}
+.gallery figure.activity figcaption{font-size:.82rem}.news-photos{margin:22px 0 8px}.news-photos.gallery img{aspect-ratio:4/5}
+@media(max-width:900px){.gallery{grid-template-columns:1fr 1fr}.gallery figure.group{grid-column:1/-1}}
+@media(max-width:560px){.gallery{grid-template-columns:1fr 1fr;gap:10px}.gallery figure.group{grid-column:1/-1}}

@@ -19,7 +19,7 @@
 #   destination_zh:
 #   destination_en:
 - name_zh: 陳冠霖
-  name_en: ""
+  name_en: Guan-Lin Chen
   role: master
   enroll_year: 2025
   group: tech
@@ -27,7 +27,7 @@
   direction_en: ""
   photo: images/members/chen-guan-lin.jpg
 - name_zh: 劉品安
-  name_en: ""
+  name_en: Pin-An Liu
   role: master
   enroll_year: 2026
   group: method
@@ -35,7 +35,7 @@
   direction_en: ""
   photo: images/members/liu-pin-an.jpg
 - name_zh: 江宇倫
-  name_en: ""
+  name_en: Yu-Lun Jiang
   role: master
   enroll_year: 2026
   group: tech
@@ -43,7 +43,7 @@
   direction_en: ""
   photo: images/members/jiang-yu-lun.jpg
 - name_zh: 許庭瑜
-  name_en: ""
+  name_en: Ting-Yu Xu
   role: master
   enroll_year: 2026
   group: method
@@ -51,7 +51,7 @@
   direction_en: ""
   photo: images/members/hsu-ting-yu.jpg
 - name_zh: 高仕原
-  name_en: ""
+  name_en: Shi-Yuan Gao
   role: master
   enroll_year: 2026
   group: tech
@@ -59,7 +59,7 @@
   direction_en: ""
   photo: images/members/kao-shih-yuan.jpg
 - name_zh: 吳思叡
-  name_en: ""
+  name_en: Si-Rui Wu
   role: undergrad
   enroll_year: 2024
   group: app
@@ -67,7 +67,7 @@
   direction_en: ""
   photo: images/members/wu-si-rui.jpg
 - name_zh: 唐以諾
-  name_en: ""
+  name_en: Yi-Nuo Tang
   role: undergrad
   enroll_year: 2024
   group: tech
@@ -75,7 +75,7 @@
   direction_en: ""
   photo: images/members/tang-yi-nuo.jpg
 - name_zh: 張凱閎
-  name_en: ""
+  name_en: Kai-Hong Zhang
   role: undergrad
   enroll_year: 2024
   group: tech
@@ -83,7 +83,7 @@
   direction_en: ""
   photo: images/members/chang-kai-hong.jpg
 - name_zh: 施冠宇
-  name_en: ""
+  name_en: Guan-Yu Shi
   role: undergrad
   enroll_year: 2024
   group: tech
@@ -91,7 +91,7 @@
   direction_en: ""
   photo: images/members/shih-guan-yu.jpg
 - name_zh: 楊政儒
-  name_en: ""
+  name_en: Zheng-Ru Yang
   role: undergrad
   enroll_year: 2024
   group: tech
@@ -99,7 +99,7 @@
   direction_en: ""
   photo: images/members/yang-zheng-ru.jpg
 - name_zh: 詹歆婕
-  name_en: ""
+  name_en: Xin-Jie Zhan
   role: undergrad
   enroll_year: 2024
   group: method
@@ -107,7 +107,7 @@
   direction_en: ""
   photo: images/members/chan-hsin-chieh.jpg
 - name_zh: 陳舒圓
-  name_en: ""
+  name_en: Shu-Yuan Chen
   role: undergrad
   enroll_year: 2024
   group: app

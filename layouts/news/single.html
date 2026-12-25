@@ -1,8 +1,9 @@
 {{ define "main" }}
 <section class="page-hero"><div class="container"><div class="kicker">{{ .Date.Format "2006.01.02" }}</div><h1>{{ .Title }}</h1></div></section>
 <section><div class="container content narrow">
-  {{ with .Params.image }}<img class="rounded" src="{{ . | relURL }}" alt="">{{ end }}
+  {{ with .Params.image }}<img class="rounded" src="{{ . | relURL }}" alt="{{ $.Title }}">{{ end }}
   {{ .Content }}
+  {{- with .Params.photos }}<div class="gallery news-photos">{{ range . }}<figure class="activity"><img src="{{ . | relURL }}" alt="{{ $.Title }}" loading="lazy"></figure>{{ end }}</div>{{ end }}
   <p><a class="more" href="{{ partial "link.html" "news" }}">← {{ i18n "all_news" }}</a></p>
 </div></section>
 {{ end }}
