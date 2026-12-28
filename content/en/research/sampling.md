@@ -9,6 +9,6 @@ image: "images/illustrations/sampling.svg"
 
 Real samples often come with complex matrices and very low analyte levels. We develop sampling probes that work directly with solid, liquid, gaseous and aerosol samples, and combine them with green preparation techniques such as solid-phase extraction (SPE), solid-phase microextraction (SPME) and stir bar sorptive extraction (SBSE), so that preconcentration and clean-up happen during sampling.
 
-For example, SPME probes coated with HLB-WAX combined with thermal desorption ionization enable rapid detection of per- and polyfluoroalkyl substances (PFAS) at ppb to ppt levels.
+For example, SPME combined with ambient ionization MS enables rapid determination of trace phenolic compounds in water, and has been applied to high-throughput pharmacokinetic assays.
 
 **Keywords:** sampling probes, SPE / SPME / SBSE, microbead preconcentration, green sample preparation
