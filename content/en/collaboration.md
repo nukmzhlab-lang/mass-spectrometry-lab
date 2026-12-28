@@ -6,7 +6,7 @@ description: From ion sources and sampling devices to integrated analytical plat
 ## What we offer {icon="tool"}
 
 {{< points >}}
-eye | Method development | Fast MS methods with minimal sample preparation for food safety, the environment (for example PFAS in water), toxicology and drugs, and biomedical samples.
+eye | Method development | Fast MS methods with minimal sample preparation for food safety, the environment (for example trace phenols in water), toxicology and drugs, and biomedical samples.
 ionization | Custom devices | Design, machining and testing of dedicated ion sources, sampling probes and sample introduction interfaces for your samples and settings.
 ai-automation | Integrated platforms | Sampling, sample preparation, fast separation and MS detection combined into one system with automated workflows.
 teaching | Consulting & training | MS and chromatography consulting, instrument selection, and in-house training courses.
