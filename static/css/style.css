@@ -10,7 +10,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offse
 .menu{cursor:pointer;color:var(--navy)}
 .navlinks{gap:18px;font-size:.9rem}.navlinks a{white-space:nowrap}
 .navlinks a.lang{border:1px solid var(--line);border-radius:999px;padding:6px 14px;align-self:center;color:var(--blue)}
-@media(max-width:1320px){.menu{display:block}.navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:18px 4%;flex-direction:column;align-items:flex-start;box-shadow:var(--shadow)}.navlinks.open{display:flex}.navlinks a{padding:7px 0}.navlinks a.lang{padding:6px 14px}}
+@media(max-width:900px){.menu{display:block}.navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:18px 4%;flex-direction:column;align-items:flex-start;box-shadow:var(--shadow)}.navlinks.open{display:flex}.navlinks a{padding:7px 0}.navlinks a.lang{padding:6px 14px}}
 .hero-inner{display:grid;grid-template-columns:1.3fr .9fr;gap:48px;align-items:center;max-width:none}
 .hero h1{font-size:clamp(2.2rem,4.6vw,4.2rem);line-height:1.12;letter-spacing:-.02em}
 .hero-figure{margin:0}.hero-figure img{width:100%;height:auto;border-radius:24px;box-shadow:0 30px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.15)}
@@ -207,3 +207,7 @@ html[lang^=en] .hx h1{font-size:clamp(2.1rem,6vw,4.8rem);line-height:1.18}html[l
 @media(max-width:900px){.gallery{grid-template-columns:1fr 1fr}.gallery figure.group{grid-column:1/-1}}
 @media(max-width:560px){.gallery{grid-template-columns:1fr 1fr;gap:10px}.gallery figure.group{grid-column:1/-1}}
 .gallery figure.group img{aspect-ratio:auto}.gallery figure.activity img,.news-photos.gallery img{aspect-ratio:1/1}.gallery figure.activity figcaption{display:none}
+/* 電腦版選單直接展開；900px 以下（手機、直立平板）才用下拉式。
+   中文 1200px 以上排成一行，較窄時選單排到標誌下方第二行；英文選單較長，電腦版一律兩行。 */
+@media(min-width:901px) and (max-width:1199px){nav{flex-wrap:wrap;row-gap:0;padding-top:12px}.navlinks{width:100%;justify-content:space-between;margin-top:8px;border-top:1px solid var(--line)}.navlinks a{padding:10px 0 12px}.navlinks a.lang{padding:4px 14px}}
+@media(min-width:1200px){html[lang^=en] nav{flex-wrap:wrap;row-gap:0;padding-top:12px}html[lang^=en] .navlinks{width:100%;justify-content:space-between;margin-top:8px;border-top:1px solid var(--line)}html[lang^=en] .navlinks a{padding:10px 0 12px}html[lang^=en] .navlinks a.lang{padding:4px 14px}}
