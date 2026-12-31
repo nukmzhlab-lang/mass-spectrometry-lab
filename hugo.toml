@@ -14,6 +14,8 @@ timeZone = "Asia/Taipei"
   scholar = "https://scholar.google.com.tw/citations?user=EhdQ5A0AAAAJ"
   # Google Search Console 驗證：拿到「HTML 標記」的 content 值後貼在這裡（例如 "abc123..."），留空就不輸出
   googleSiteVerification = ""
+  # 瀏覽人次統計（GoatCounter）：網站代碼，後台為 https://<代碼>.goatcounter.com；留空就停止統計
+  goatcounter = "mzhuang-lab"
   seeingMolecules = "https://minzong38-coder.github.io/seeing-molecules/"
   heroImage = "images/illustrations/hero-a.svg"
 

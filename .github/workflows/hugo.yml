@@ -49,6 +49,12 @@ jobs:
         run: |
           BASE="${{ steps.pages.outputs.base_url }}"
           hugo --gc --minify ${BASE:+--baseURL "$BASE/"}
+      - name: Report visitor counter coverage
+        run: |
+          echo "All pages: $(find public -name '*.html' | wc -l)"
+          echo "Pages with counter: $(grep -rl --include='*.html' 'gc.zgo.at/count.js' public | wc -l)"
+          echo "Pages without counter:"; grep -rL --include='*.html' 'gc.zgo.at/count.js' public || true
+          for f in public/index.html public/en/index.html; do grep -o '<script[^>]*goatcounter[^>]*>' "$f" || true; done
       - name: Build preview (pull requests only)
         if: github.event_name == 'pull_request'
         env:
