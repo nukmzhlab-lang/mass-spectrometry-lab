@@ -1,0 +1,4 @@
+{{- /* 瀏覽人次統計（GoatCounter）：代碼設在 hugo.toml 的 params.goatcounter。PR 預覽（preview.invalid）與本機 hugo server 不輸出，避免灌水 */ -}}
+{{- with site.Params.goatcounter }}{{ if not (or hugo.IsServer (in site.BaseURL "preview.invalid")) }}
+<script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{{- end }}{{ end }}
